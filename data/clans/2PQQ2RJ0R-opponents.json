@@ -1,34 +1,29 @@
 {
-  "season": "2026-11-01",
-  "collected_at": "2026-11-08T13:28:40+03:00",
+  "season": "2026-12-01",
+  "collected_at": "2026-12-02T11:47:42+03:00",
   "columns": [
     {
       "own": true,
       "day": null,
       "name": "Masters of War",
-      "total_stars": 539,
+      "total_stars": 0,
       "played": false,
       "state": "roster",
       "members": [
         {
-          "th": 18,
+          "th": 19,
           "stars": null,
           "name": "█■ONE SOUL■█"
         },
         {
           "th": 17,
           "stars": null,
-          "name": "ᴍʀܔＹＡＵＪＩ`"
+          "name": "UluĞBeĶ"
         },
         {
-          "th": 16,
+          "th": 17,
           "stars": null,
-          "name": "Darkness Angel"
-        },
-        {
-          "th": 16,
-          "stars": null,
-          "name": "『BS』ＥＬＥＧＡＮＴＩＫ`"
+          "name": "SDvioret"
         },
         {
           "th": 16,
@@ -38,22 +33,17 @@
         {
           "th": 16,
           "stars": null,
-          "name": "SDvioret"
-        },
-        {
-          "th": 15,
-          "stars": null,
           "name": "☆МеХаНиК☆"
         },
         {
-          "th": 15,
-          "stars": null,
-          "name": "Na -ｋｕｒａｚｈｅ♥️"
-        },
-        {
-          "th": 15,
+          "th": 16,
           "stars": null,
           "name": "vouse.9slvm"
+        },
+        {
+          "th": 16,
+          "stars": null,
+          "name": "WinRar"
         },
         {
           "th": 15,
@@ -63,32 +53,12 @@
         {
           "th": 15,
           "stars": null,
+          "name": "Na -ｋｕｒａｚｈｅ♥️"
+        },
+        {
+          "th": 15,
+          "stars": null,
           "name": "☆ Ex3eM ☆"
-        },
-        {
-          "th": 15,
-          "stars": null,
-          "name": "WinRar"
-        },
-        {
-          "th": 15,
-          "stars": null,
-          "name": "КРАКЕН"
-        },
-        {
-          "th": 14,
-          "stars": null,
-          "name": "乂❤Ｓｅｖｉｌｌｅ"
-        },
-        {
-          "th": 14,
-          "stars": null,
-          "name": "❄︎nostradamus❄︎"
-        },
-        {
-          "th": 14,
-          "stars": null,
-          "name": "weak."
         },
         {
           "th": 14,
@@ -98,7 +68,22 @@
         {
           "th": 14,
           "stars": null,
-          "name": "pelmen57ì"
+          "name": "Алтын"
+        },
+        {
+          "th": 14,
+          "stars": null,
+          "name": "vairysha"
+        },
+        {
+          "th": 14,
+          "stars": null,
+          "name": "GlD0FOR"
+        },
+        {
+          "th": 14,
+          "stars": null,
+          "name": "xfazen-"
         },
         {
           "th": 14,
@@ -111,864 +96,85 @@
           "name": "Никита рус"
         },
         {
-          "th": 13,
-          "stars": null,
-          "name": "Алтын"
-        },
-        {
-          "th": 13,
-          "stars": null,
-          "name": "vairysha"
-        },
-        {
-          "th": 13,
+          "th": 14,
           "stars": null,
           "name": "Мин Татар Малае"
         },
         {
-          "th": 13,
+          "th": 14,
           "stars": null,
-          "name": "☢️кент☢️"
+          "name": "SaNiA"
         },
         {
           "th": 13,
           "stars": null,
-          "name": "nikita"
+          "name": "T3MXXZ"
         },
         {
           "th": 12,
           "stars": null,
-          "name": "Креативный"
+          "name": "♂️ S E K A ♂️"
         },
         {
           "th": 12,
           "stars": null,
-          "name": "Bylbeka!!!"
+          "name": "JetMix"
+        },
+        {
+          "th": 13,
+          "stars": null,
+          "name": "Aferist"
         },
         {
           "th": 12,
           "stars": null,
-          "name": "Qwerty"
+          "name": "[VIP]¥a£"
         },
         {
-          "th": 11,
+          "th": 12,
           "stars": null,
           "name": "youko"
         },
         {
-          "th": 11,
+          "th": 12,
+          "stars": null,
+          "name": "al1sher"
+        },
+        {
+          "th": 12,
+          "stars": null,
+          "name": "Hyper_Beast"
+        },
+        {
+          "th": 12,
           "stars": null,
           "name": "qqyuoqq"
+        },
+        {
+          "th": 11,
+          "stars": null,
+          "name": "DRAMA"
+        },
+        {
+          "th": 11,
+          "stars": null,
+          "name": "непобедимый"
         }
       ]
     },
     {
       "day": 1,
-      "name": "ışıldaak",
-      "total_stars": 182,
-      "played": true,
-      "state": "warEnded",
-      "members": [
-        {
-          "th": 17,
-          "stars": 3
-        },
-        {
-          "th": 15,
-          "stars": 2
-        },
-        {
-          "th": 14,
-          "stars": 3
-        },
-        {
-          "th": 13,
-          "stars": 3
-        },
-        {
-          "th": 13,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 13,
-          "stars": 0
-        },
-        {
-          "th": 11,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 11,
-          "stars": 3
-        },
-        {
-          "th": 11,
-          "stars": 3
-        },
-        {
-          "th": 11,
-          "stars": 3
-        },
-        {
-          "th": 11,
-          "stars": 3
-        },
-        {
-          "th": 11,
-          "stars": 3
-        },
-        {
-          "th": 11,
-          "stars": 3
-        },
-        {
-          "th": 11,
-          "stars": 3
-        },
-        {
-          "th": 11,
-          "stars": 3
-        },
-        {
-          "th": 11,
-          "stars": 3
-        },
-        {
-          "th": 11,
-          "stars": 3
-        },
-        {
-          "th": 11,
-          "stars": 3
-        },
-        {
-          "th": 11,
-          "stars": 3
-        },
-        {
-          "th": 11,
-          "stars": 3
-        },
-        {
-          "th": 11,
-          "stars": 3
-        },
-        {
-          "th": 11,
-          "stars": 3
-        },
-        {
-          "th": 11,
-          "stars": 3
-        },
-        {
-          "th": 11,
-          "stars": 3
-        },
-        {
-          "th": 11,
-          "stars": 3
-        }
-      ]
-    },
-    {
-      "day": 2,
-      "name": "ACB CLASHER",
-      "total_stars": 436,
-      "played": true,
-      "state": "warEnded",
-      "members": [
-        {
-          "th": 18,
-          "stars": 2
-        },
-        {
-          "th": 18,
-          "stars": 2
-        },
-        {
-          "th": 17,
-          "stars": 3
-        },
-        {
-          "th": 17,
-          "stars": 2
-        },
-        {
-          "th": 17,
-          "stars": 2
-        },
-        {
-          "th": 15,
-          "stars": 0
-        },
-        {
-          "th": 14,
-          "stars": 3
-        },
-        {
-          "th": 14,
-          "stars": 3
-        },
-        {
-          "th": 14,
-          "stars": 3
-        },
-        {
-          "th": 15,
-          "stars": 3
-        },
-        {
-          "th": 13,
-          "stars": 3
-        },
-        {
-          "th": 13,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 11,
-          "stars": 3
-        },
-        {
-          "th": 11,
-          "stars": 3
-        },
-        {
-          "th": 11,
-          "stars": 3
-        },
-        {
-          "th": 11,
-          "stars": 3
-        },
-        {
-          "th": 11,
-          "stars": 3
-        },
-        {
-          "th": 11,
-          "stars": 3
-        },
-        {
-          "th": 11,
-          "stars": 3
-        },
-        {
-          "th": 11,
-          "stars": 3
-        }
-      ]
-    },
-    {
-      "day": 3,
-      "name": "transformer",
-      "total_stars": 160,
-      "played": true,
-      "state": "warEnded",
-      "members": [
-        {
-          "th": 18,
-          "stars": 3
-        },
-        {
-          "th": 17,
-          "stars": 3
-        },
-        {
-          "th": 17,
-          "stars": 3
-        },
-        {
-          "th": 15,
-          "stars": 3
-        },
-        {
-          "th": 15,
-          "stars": 3
-        },
-        {
-          "th": 15,
-          "stars": 3
-        },
-        {
-          "th": 15,
-          "stars": 3
-        },
-        {
-          "th": 15,
-          "stars": 3
-        },
-        {
-          "th": 14,
-          "stars": 3
-        },
-        {
-          "th": 14,
-          "stars": 3
-        },
-        {
-          "th": 15,
-          "stars": 3
-        },
-        {
-          "th": 14,
-          "stars": 3
-        },
-        {
-          "th": 14,
-          "stars": 3
-        },
-        {
-          "th": 15,
-          "stars": 3
-        },
-        {
-          "th": 14,
-          "stars": 3
-        },
-        {
-          "th": 14,
-          "stars": 3
-        },
-        {
-          "th": 14,
-          "stars": 3
-        },
-        {
-          "th": 15,
-          "stars": 3
-        },
-        {
-          "th": 14,
-          "stars": 3
-        },
-        {
-          "th": 14,
-          "stars": 3
-        },
-        {
-          "th": 15,
-          "stars": 2
-        },
-        {
-          "th": 13,
-          "stars": 1
-        },
-        {
-          "th": 15,
-          "stars": 3
-        },
-        {
-          "th": 14,
-          "stars": 3
-        },
-        {
-          "th": 13,
-          "stars": 3
-        },
-        {
-          "th": 14,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 2
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 10,
-          "stars": 3
-        }
-      ]
-    },
-    {
-      "day": 4,
-      "name": "Gió Lạnh ĐầuMùa",
-      "total_stars": 186,
-      "played": true,
-      "state": "warEnded",
-      "members": [
-        {
-          "th": 16,
-          "stars": 3
-        },
-        {
-          "th": 17,
-          "stars": 3
-        },
-        {
-          "th": 15,
-          "stars": 3
-        },
-        {
-          "th": 13,
-          "stars": 3
-        },
-        {
-          "th": 13,
-          "stars": 3
-        },
-        {
-          "th": 13,
-          "stars": 3
-        },
-        {
-          "th": 13,
-          "stars": 3
-        },
-        {
-          "th": 13,
-          "stars": 3
-        },
-        {
-          "th": 13,
-          "stars": 3
-        },
-        {
-          "th": 13,
-          "stars": 3
-        },
-        {
-          "th": 13,
-          "stars": 3
-        },
-        {
-          "th": 14,
-          "stars": 3
-        },
-        {
-          "th": 13,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 13,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 13,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 0
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 1
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 13,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 3
-        }
-      ]
-    },
-    {
-      "day": 5,
-      "name": "ogi to barru",
-      "total_stars": 274,
-      "played": true,
-      "state": "warEnded",
-      "members": [
-        {
-          "th": 18,
-          "stars": 2
-        },
-        {
-          "th": 17,
-          "stars": 3
-        },
-        {
-          "th": 15,
-          "stars": 3
-        },
-        {
-          "th": 14,
-          "stars": 3
-        },
-        {
-          "th": 13,
-          "stars": 3
-        },
-        {
-          "th": 13,
-          "stars": 3
-        },
-        {
-          "th": 14,
-          "stars": 3
-        },
-        {
-          "th": 14,
-          "stars": 3
-        },
-        {
-          "th": 14,
-          "stars": 3
-        },
-        {
-          "th": 13,
-          "stars": 3
-        },
-        {
-          "th": 13,
-          "stars": 3
-        },
-        {
-          "th": 13,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 0
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 13,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 11,
-          "stars": 3
-        },
-        {
-          "th": 11,
-          "stars": 3
-        },
-        {
-          "th": 12,
-          "stars": 3
-        },
-        {
-          "th": 11,
-          "stars": 3
-        },
-        {
-          "th": 11,
-          "stars": 3
-        },
-        {
-          "th": 11,
-          "stars": 3
-        },
-        {
-          "th": 11,
-          "stars": 3
-        },
-        {
-          "th": 10,
-          "stars": 3
-        },
-        {
-          "th": 9,
-          "stars": 3
-        }
-      ]
-    },
-    {
-      "day": 6,
-      "name": "my friends",
-      "total_stars": 174,
-      "played": true,
-      "state": "inWar",
-      "members": [
-        {
-          "th": 18,
-          "stars": 0
-        },
-        {
-          "th": 18,
-          "stars": 3
-        },
-        {
-          "th": 18,
-          "stars": 1
-        },
-        {
-          "th": 18,
-          "stars": 1
-        },
-        {
-          "th": 18,
-          "stars": 2
-        },
-        {
-          "th": 18,
-          "stars": 1
-        },
-        {
-          "th": 18,
-          "stars": 2
-        },
-        {
-          "th": 18,
-          "stars": 3
-        },
-        {
-          "th": 18,
-          "stars": 0
-        },
-        {
-          "th": 18,
-          "stars": 0
-        },
-        {
-          "th": 17,
-          "stars": 2
-        },
-        {
-          "th": 17,
-          "stars": 2
-        },
-        {
-          "th": 17,
-          "stars": 3
-        },
-        {
-          "th": 16,
-          "stars": 2
-        },
-        {
-          "th": 16,
-          "stars": 2
-        },
-        {
-          "th": 16,
-          "stars": 2
-        },
-        {
-          "th": 16,
-          "stars": 0
-        },
-        {
-          "th": 16,
-          "stars": 3
-        },
-        {
-          "th": 16,
-          "stars": 1
-        },
-        {
-          "th": 17,
-          "stars": 3
-        },
-        {
-          "th": 9,
-          "stars": 3
-        },
-        {
-          "th": 8,
-          "stars": 3
-        },
-        {
-          "th": 8,
-          "stars": 3
-        },
-        {
-          "th": 8,
-          "stars": 3
-        },
-        {
-          "th": 7,
-          "stars": 3
-        },
-        {
-          "th": 7,
-          "stars": 3
-        },
-        {
-          "th": 7,
-          "stars": 3
-        },
-        {
-          "th": 7,
-          "stars": 3
-        },
-        {
-          "th": 7,
-          "stars": 3
-        },
-        {
-          "th": 7,
-          "stars": 3
-        }
-      ]
-    },
-    {
-      "day": 7,
-      "name": "The Brutes",
-      "total_stars": 351,
+      "name": "Nerv Nicht",
+      "total_stars": 0,
       "played": false,
       "state": "preparation",
       "members": [
         {
-          "th": 18,
-          "stars": null
-        },
-        {
-          "th": 18,
-          "stars": null
-        },
-        {
           "th": 17,
           "stars": null
         },
         {
-          "th": 17,
-          "stars": null
-        },
-        {
-          "th": 17,
-          "stars": null
-        },
-        {
-          "th": 17,
-          "stars": null
-        },
-        {
-          "th": 16,
+          "th": 19,
           "stars": null
         },
         {
@@ -988,19 +194,15 @@
           "stars": null
         },
         {
-          "th": 15,
+          "th": 14,
           "stars": null
         },
         {
-          "th": 15,
+          "th": 14,
           "stars": null
         },
         {
-          "th": 17,
-          "stars": null
-        },
-        {
-          "th": 15,
+          "th": 14,
           "stars": null
         },
         {
@@ -1029,6 +231,631 @@
         },
         {
           "th": 13,
+          "stars": null
+        },
+        {
+          "th": 13,
+          "stars": null
+        },
+        {
+          "th": 13,
+          "stars": null
+        },
+        {
+          "th": 13,
+          "stars": null
+        },
+        {
+          "th": 13,
+          "stars": null
+        },
+        {
+          "th": 13,
+          "stars": null
+        },
+        {
+          "th": 13,
+          "stars": null
+        },
+        {
+          "th": 13,
+          "stars": null
+        },
+        {
+          "th": 13,
+          "stars": null
+        },
+        {
+          "th": 13,
+          "stars": null
+        },
+        {
+          "th": 13,
+          "stars": null
+        },
+        {
+          "th": 12,
+          "stars": null
+        },
+        {
+          "th": 12,
+          "stars": null
+        },
+        {
+          "th": 11,
+          "stars": null
+        },
+        {
+          "th": 10,
+          "stars": null
+        }
+      ]
+    },
+    {
+      "day": null,
+      "name": "l’Alliance",
+      "total_stars": 0,
+      "played": false,
+      "state": "unknown",
+      "members": [
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 17,
+          "stars": null
+        },
+        {
+          "th": 17,
+          "stars": null
+        },
+        {
+          "th": 17,
+          "stars": null
+        },
+        {
+          "th": 16,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 14,
+          "stars": null
+        },
+        {
+          "th": 14,
+          "stars": null
+        },
+        {
+          "th": 14,
+          "stars": null
+        },
+        {
+          "th": 14,
+          "stars": null
+        },
+        {
+          "th": 14,
+          "stars": null
+        },
+        {
+          "th": 14,
+          "stars": null
+        },
+        {
+          "th": 14,
+          "stars": null
+        },
+        {
+          "th": 14,
+          "stars": null
+        },
+        {
+          "th": 14,
+          "stars": null
+        },
+        {
+          "th": 14,
+          "stars": null
+        },
+        {
+          "th": 14,
+          "stars": null
+        },
+        {
+          "th": 14,
+          "stars": null
+        },
+        {
+          "th": 14,
+          "stars": null
+        },
+        {
+          "th": 13,
+          "stars": null
+        },
+        {
+          "th": 13,
+          "stars": null
+        },
+        {
+          "th": 12,
+          "stars": null
+        },
+        {
+          "th": 12,
+          "stars": null
+        }
+      ]
+    },
+    {
+      "day": null,
+      "name": "(주)부산사람들",
+      "total_stars": 0,
+      "played": false,
+      "state": "unknown",
+      "members": [
+        {
+          "th": 19,
+          "stars": null
+        },
+        {
+          "th": 19,
+          "stars": null
+        },
+        {
+          "th": 19,
+          "stars": null
+        },
+        {
+          "th": 19,
+          "stars": null
+        },
+        {
+          "th": 19,
+          "stars": null
+        },
+        {
+          "th": 19,
+          "stars": null
+        },
+        {
+          "th": 19,
+          "stars": null
+        },
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 17,
+          "stars": null
+        },
+        {
+          "th": 17,
+          "stars": null
+        },
+        {
+          "th": 17,
+          "stars": null
+        },
+        {
+          "th": 17,
+          "stars": null
+        },
+        {
+          "th": 16,
+          "stars": null
+        },
+        {
+          "th": 16,
+          "stars": null
+        },
+        {
+          "th": 16,
+          "stars": null
+        },
+        {
+          "th": 16,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 16,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 14,
+          "stars": null
+        },
+        {
+          "th": 13,
+          "stars": null
+        }
+      ]
+    },
+    {
+      "day": null,
+      "name": "SigmaBoy",
+      "total_stars": 0,
+      "played": false,
+      "state": "unknown",
+      "members": [
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 17,
+          "stars": null
+        },
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 17,
+          "stars": null
+        },
+        {
+          "th": 16,
+          "stars": null
+        },
+        {
+          "th": 16,
+          "stars": null
+        },
+        {
+          "th": 16,
+          "stars": null
+        },
+        {
+          "th": 16,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 14,
+          "stars": null
+        },
+        {
+          "th": 14,
+          "stars": null
+        },
+        {
+          "th": 14,
+          "stars": null
+        },
+        {
+          "th": 14,
+          "stars": null
+        },
+        {
+          "th": 14,
+          "stars": null
+        },
+        {
+          "th": 14,
+          "stars": null
+        },
+        {
+          "th": 14,
+          "stars": null
+        },
+        {
+          "th": 13,
+          "stars": null
+        },
+        {
+          "th": 13,
+          "stars": null
+        },
+        {
+          "th": 13,
+          "stars": null
+        },
+        {
+          "th": 13,
+          "stars": null
+        },
+        {
+          "th": 13,
+          "stars": null
+        },
+        {
+          "th": 12,
+          "stars": null
+        },
+        {
+          "th": 12,
+          "stars": null
+        },
+        {
+          "th": 13,
+          "stars": null
+        },
+        {
+          "th": 12,
+          "stars": null
+        },
+        {
+          "th": 11,
+          "stars": null
+        }
+      ]
+    },
+    {
+      "day": null,
+      "name": "any army",
+      "total_stars": 0,
+      "played": false,
+      "state": "unknown",
+      "members": [
+        {
+          "th": 19,
+          "stars": null
+        },
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 17,
+          "stars": null
+        },
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 17,
+          "stars": null
+        },
+        {
+          "th": 16,
+          "stars": null
+        },
+        {
+          "th": 19,
+          "stars": null
+        },
+        {
+          "th": 16,
+          "stars": null
+        },
+        {
+          "th": 16,
+          "stars": null
+        },
+        {
+          "th": 16,
+          "stars": null
+        },
+        {
+          "th": 16,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 14,
+          "stars": null
+        },
+        {
+          "th": 14,
+          "stars": null
+        },
+        {
+          "th": 14,
+          "stars": null
+        },
+        {
+          "th": 13,
+          "stars": null
+        },
+        {
+          "th": 13,
+          "stars": null
+        },
+        {
+          "th": 14,
+          "stars": null
+        },
+        {
+          "th": 13,
+          "stars": null
+        },
+        {
+          "th": 12,
+          "stars": null
+        }
+      ]
+    },
+    {
+      "day": null,
+      "name": "3СТО СПАРТАНЦЕВ",
+      "total_stars": 0,
+      "played": false,
+      "state": "unknown",
+      "members": [
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 17,
+          "stars": null
+        },
+        {
+          "th": 16,
+          "stars": null
+        },
+        {
+          "th": 16,
+          "stars": null
+        },
+        {
+          "th": 14,
+          "stars": null
+        },
+        {
+          "th": 14,
+          "stars": null
+        },
+        {
+          "th": 13,
+          "stars": null
+        },
+        {
+          "th": 13,
+          "stars": null
+        },
+        {
+          "th": 13,
+          "stars": null
+        },
+        {
+          "th": 14,
           "stars": null
         },
         {
@@ -1048,7 +875,39 @@
           "stars": null
         },
         {
+          "th": 11,
+          "stars": null
+        },
+        {
+          "th": 11,
+          "stars": null
+        },
+        {
+          "th": 11,
+          "stars": null
+        },
+        {
+          "th": 11,
+          "stars": null
+        },
+        {
+          "th": 11,
+          "stars": null
+        },
+        {
+          "th": 11,
+          "stars": null
+        },
+        {
           "th": 10,
+          "stars": null
+        },
+        {
+          "th": 10,
+          "stars": null
+        },
+        {
+          "th": 11,
           "stars": null
         },
         {
@@ -1060,7 +919,148 @@
           "stars": null
         },
         {
+          "th": 9,
+          "stars": null
+        },
+        {
+          "th": 8,
+          "stars": null
+        },
+        {
           "th": 7,
+          "stars": null
+        },
+        {
+          "th": 7,
+          "stars": null
+        }
+      ]
+    },
+    {
+      "day": null,
+      "name": "Frogs",
+      "total_stars": 0,
+      "played": false,
+      "state": "unknown",
+      "members": [
+        {
+          "th": 19,
+          "stars": null
+        },
+        {
+          "th": 19,
+          "stars": null
+        },
+        {
+          "th": 16,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 16,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 14,
+          "stars": null
+        },
+        {
+          "th": 16,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 14,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 16,
+          "stars": null
+        },
+        {
+          "th": 13,
+          "stars": null
+        },
+        {
+          "th": 13,
+          "stars": null
+        },
+        {
+          "th": 13,
+          "stars": null
+        },
+        {
+          "th": 11,
+          "stars": null
+        },
+        {
+          "th": 9,
+          "stars": null
+        },
+        {
+          "th": 8,
+          "stars": null
+        },
+        {
+          "th": 8,
+          "stars": null
+        },
+        {
+          "th": 8,
+          "stars": null
+        },
+        {
+          "th": 8,
+          "stars": null
+        },
+        {
+          "th": 9,
+          "stars": null
+        },
+        {
+          "th": 7,
+          "stars": null
+        },
+        {
+          "th": 7,
+          "stars": null
+        },
+        {
+          "th": 5,
           "stars": null
         }
       ]
