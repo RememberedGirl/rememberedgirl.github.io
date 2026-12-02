@@ -1,6 +1,6 @@
 {
   "season": "2026-12-01",
-  "collected_at": "2026-12-02T11:47:21+03:00",
+  "collected_at": "2026-12-02T12:03:26+03:00",
   "columns": [
     {
       "own": true,
@@ -41,24 +41,14 @@
           "name": "SkOrPiOn"
         },
         {
-          "th": 14,
-          "stars": null,
-          "name": "курсед"
-        },
-        {
-          "th": 13,
-          "stars": null,
-          "name": "m.mir-yusupov_"
-        },
-        {
-          "th": 13,
-          "stars": null,
-          "name": "Yzilman 09"
-        },
-        {
           "th": 13,
           "stars": null,
           "name": "☢️кент☢️"
+        },
+        {
+          "th": 13,
+          "stars": null,
+          "name": "nikita"
         },
         {
           "th": 13,
@@ -68,7 +58,7 @@
         {
           "th": 13,
           "stars": null,
-          "name": "Еutнаnаsia"
+          "name": "семён"
         },
         {
           "th": 15,
@@ -76,14 +66,24 @@
           "name": "Санёчек"
         },
         {
-          "th": 15,
-          "stars": null,
-          "name": "K1rZa"
-        },
-        {
           "th": 14,
           "stars": null,
           "name": "scr"
+        },
+        {
+          "th": 13,
+          "stars": null,
+          "name": "Машенька"
+        },
+        {
+          "th": 11,
+          "stars": null,
+          "name": "DarK_Knight"
+        },
+        {
+          "th": 11,
+          "stars": null,
+          "name": "Cent"
         }
       ]
     },

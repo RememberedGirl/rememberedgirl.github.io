@@ -1,6 +1,6 @@
 {
   "season": "2026-12-01",
-  "collected_at": "2026-12-02T11:47:42+03:00",
+  "collected_at": "2026-12-02T12:03:42+03:00",
   "columns": [
     {
       "own": true,
@@ -287,6 +287,135 @@
         },
         {
           "th": 10,
+          "stars": null
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "name": "any army",
+      "total_stars": 0,
+      "played": false,
+      "state": "preparation",
+      "members": [
+        {
+          "th": 19,
+          "stars": null
+        },
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 17,
+          "stars": null
+        },
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 17,
+          "stars": null
+        },
+        {
+          "th": 16,
+          "stars": null
+        },
+        {
+          "th": 19,
+          "stars": null
+        },
+        {
+          "th": 16,
+          "stars": null
+        },
+        {
+          "th": 16,
+          "stars": null
+        },
+        {
+          "th": 16,
+          "stars": null
+        },
+        {
+          "th": 16,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 14,
+          "stars": null
+        },
+        {
+          "th": 14,
+          "stars": null
+        },
+        {
+          "th": 14,
+          "stars": null
+        },
+        {
+          "th": 13,
+          "stars": null
+        },
+        {
+          "th": 13,
+          "stars": null
+        },
+        {
+          "th": 14,
+          "stars": null
+        },
+        {
+          "th": 13,
+          "stars": null
+        },
+        {
+          "th": 12,
           "stars": null
         }
       ]
@@ -680,135 +809,6 @@
     },
     {
       "day": null,
-      "name": "any army",
-      "total_stars": 0,
-      "played": false,
-      "state": "unknown",
-      "members": [
-        {
-          "th": 19,
-          "stars": null
-        },
-        {
-          "th": 18,
-          "stars": null
-        },
-        {
-          "th": 18,
-          "stars": null
-        },
-        {
-          "th": 18,
-          "stars": null
-        },
-        {
-          "th": 18,
-          "stars": null
-        },
-        {
-          "th": 18,
-          "stars": null
-        },
-        {
-          "th": 17,
-          "stars": null
-        },
-        {
-          "th": 18,
-          "stars": null
-        },
-        {
-          "th": 18,
-          "stars": null
-        },
-        {
-          "th": 17,
-          "stars": null
-        },
-        {
-          "th": 16,
-          "stars": null
-        },
-        {
-          "th": 19,
-          "stars": null
-        },
-        {
-          "th": 16,
-          "stars": null
-        },
-        {
-          "th": 16,
-          "stars": null
-        },
-        {
-          "th": 16,
-          "stars": null
-        },
-        {
-          "th": 16,
-          "stars": null
-        },
-        {
-          "th": 15,
-          "stars": null
-        },
-        {
-          "th": 15,
-          "stars": null
-        },
-        {
-          "th": 15,
-          "stars": null
-        },
-        {
-          "th": 15,
-          "stars": null
-        },
-        {
-          "th": 15,
-          "stars": null
-        },
-        {
-          "th": 15,
-          "stars": null
-        },
-        {
-          "th": 14,
-          "stars": null
-        },
-        {
-          "th": 14,
-          "stars": null
-        },
-        {
-          "th": 14,
-          "stars": null
-        },
-        {
-          "th": 13,
-          "stars": null
-        },
-        {
-          "th": 13,
-          "stars": null
-        },
-        {
-          "th": 14,
-          "stars": null
-        },
-        {
-          "th": 13,
-          "stars": null
-        },
-        {
-          "th": 12,
-          "stars": null
-        }
-      ]
-    },
-    {
-      "day": null,
       "name": "3СТО СПАРТАНЦЕВ",
       "total_stars": 0,
       "played": false,
@@ -939,7 +939,7 @@
     {
       "day": null,
       "name": "Frogs",
-      "total_stars": 0,
+      "total_stars": 5,
       "played": false,
       "state": "unknown",
       "members": [
@@ -956,7 +956,7 @@
           "stars": null
         },
         {
-          "th": 15,
+          "th": 16,
           "stars": null
         },
         {
@@ -1060,7 +1060,7 @@
           "stars": null
         },
         {
-          "th": 5,
+          "th": 6,
           "stars": null
         }
       ]

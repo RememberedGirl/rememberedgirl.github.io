@@ -1,7 +1,7 @@
 {
   "version": 1,
   "clan_name": "Blushing snow",
-  "generated": "02.12.2026, 11:50 МСК",
+  "generated": "02.12.2026, 12:04 МСК",
   "season": "2026-12",
   "players": [
     {
@@ -3074,7 +3074,7 @@
       "army": {
         "weight": 1312,
         "with_potions": 2226,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,243,248)",
         "potion_color": "rgb(255,182,211)"
       },
@@ -3728,7 +3728,7 @@
       "army": {
         "weight": 1156,
         "with_potions": 2616,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,253,254)",
         "potion_color": "rgb(255,156,195)"
       },
@@ -3765,6 +3765,21 @@
         }
       },
       "wars": [
+        {
+          "war_id": "0d15a1efe2d3bfcd",
+          "kind": "CWL",
+          "end": "2026-12-03T22:45:00+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-03",
+          "opponent": "Bangil.zone",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 1,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        },
         {
           "war_id": "366d3b7b9a096693",
           "kind": "CW",
@@ -4767,7 +4782,7 @@
       "army": {
         "weight": 936,
         "with_potions": 1800,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,211,228)"
       },
@@ -6090,7 +6105,7 @@
       "army": {
         "weight": 1028,
         "with_potions": 1554,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,227,238)"
       },
@@ -10494,7 +10509,7 @@
       "army": {
         "weight": 1114,
         "with_potions": 1556,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,227,238)"
       },
@@ -13232,7 +13247,7 @@
       "army": {
         "weight": 1861,
         "with_potions": 3852,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,207,226)",
         "potion_color": "rgb(255,74,145)"
       },
@@ -14731,7 +14746,7 @@
       "army": {
         "weight": 920,
         "with_potions": 2170,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,186,213)"
       },
@@ -17384,7 +17399,7 @@
       "army": {
         "weight": 1680,
         "with_potions": 1866,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,219,233)",
         "potion_color": "rgb(255,206,225)"
       },
@@ -18102,7 +18117,7 @@
       "army": {
         "weight": 2161,
         "with_potions": 2857,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,187,213)",
         "potion_color": "rgb(255,140,185)"
       },
@@ -20305,7 +20320,7 @@
       "army": {
         "weight": 1504,
         "with_potions": 1804,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,230,240)",
         "potion_color": "rgb(255,210,228)"
       },
@@ -22473,7 +22488,7 @@
       "army": {
         "weight": 2213,
         "with_potions": 5577,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,183,211)",
         "potion_color": "rgb(214,23,146)"
       },
@@ -23220,7 +23235,7 @@
       "army": {
         "weight": 3128,
         "with_potions": 4510,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,122,174)",
         "potion_color": "rgb(255,31,119)"
       },
@@ -25015,7 +25030,7 @@
       "army": {
         "weight": 3331,
         "with_potions": 3796,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,109,166)",
         "potion_color": "rgb(255,78,147)"
       },
@@ -25899,7 +25914,7 @@
       "army": {
         "weight": 3189,
         "with_potions": 3812,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,118,172)",
         "potion_color": "rgb(255,77,147)"
       },
@@ -26728,7 +26743,7 @@
       "army": {
         "weight": 1788,
         "with_potions": 3903,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,211,229)",
         "potion_color": "rgb(255,71,143)"
       },
@@ -27266,7 +27281,7 @@
       "army": {
         "weight": 1635,
         "with_potions": 4415,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,222,235)",
         "potion_color": "rgb(255,37,123)"
       },
@@ -27840,7 +27855,7 @@
           "town_hall": 15,
           "league": "Witch League 17",
           "donated": 219,
-          "received": 280
+          "received": 310
         },
         {
           "date": "2026-12-01",
@@ -28139,7 +28154,7 @@
       "army": {
         "weight": 1684,
         "with_potions": 2412,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,218,233)",
         "potion_color": "rgb(255,170,203)"
       },
@@ -29109,7 +29124,7 @@
       "army": {
         "weight": 2396,
         "with_potions": 2826,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,171,204)",
         "potion_color": "rgb(255,142,187)"
       },
@@ -29746,7 +29761,7 @@
       "army": {
         "weight": 3162,
         "with_potions": 4230,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,120,173)",
         "potion_color": "rgb(255,49,130)"
       },
@@ -30284,7 +30299,7 @@
       "army": {
         "weight": 1632,
         "with_potions": 4445,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,222,235)",
         "potion_color": "rgb(255,35,121)"
       },
@@ -30321,21 +30336,6 @@
         }
       },
       "wars": [
-        {
-          "war_id": "0d15a1efe2d3bfcd",
-          "kind": "CWL",
-          "end": "2026-12-03T22:45:00+03:00",
-          "month": "2026-12",
-          "date_label": "2026-12-03",
-          "opponent": "Bangil.zone",
-          "state": "preparation",
-          "ended": false,
-          "attacks": 0,
-          "allowed": 1,
-          "stars": 0,
-          "clan_stars": 0,
-          "attack_rows": []
-        },
         {
           "war_id": "cd7ec0bf32f8e06b",
           "kind": "CW",
@@ -30911,7 +30911,7 @@
       "army": {
         "weight": 3404,
         "with_potions": 3704,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,104,163)",
         "potion_color": "rgb(255,84,151)"
       },
@@ -30948,6 +30948,21 @@
         }
       },
       "wars": [
+        {
+          "war_id": "0d15a1efe2d3bfcd",
+          "kind": "CWL",
+          "end": "2026-12-03T22:45:00+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-03",
+          "opponent": "Bangil.zone",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 1,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        },
         {
           "war_id": "62e55a509096768a",
           "kind": "CWL",
@@ -31837,7 +31852,7 @@
       "army": {
         "weight": 2819,
         "with_potions": 3342,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,143,187)",
         "potion_color": "rgb(255,108,166)"
       },
@@ -32275,7 +32290,7 @@
       "army": {
         "weight": 1792,
         "with_potions": 1852,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,211,228)",
         "potion_color": "rgb(255,207,226)"
       },
@@ -33534,7 +33549,7 @@
       "army": {
         "weight": 1532,
         "with_potions": 2220,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,228,239)",
         "potion_color": "rgb(255,183,211)"
       },
@@ -33571,6 +33586,21 @@
         }
       },
       "wars": [
+        {
+          "war_id": "0d15a1efe2d3bfcd",
+          "kind": "CWL",
+          "end": "2026-12-03T22:45:00+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-03",
+          "opponent": "Bangil.zone",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 1,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        },
         {
           "war_id": "366d3b7b9a096693",
           "kind": "CW",
@@ -34062,7 +34092,7 @@
       "army": {
         "weight": 3382,
         "with_potions": 4350,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,105,164)",
         "potion_color": "rgb(255,41,125)"
       },
@@ -34650,7 +34680,7 @@
       "army": {
         "weight": 2422,
         "with_potions": 2422,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,169,203)",
         "potion_color": "rgb(255,169,203)"
       },
@@ -34687,6 +34717,21 @@
         }
       },
       "wars": [
+        {
+          "war_id": "0d15a1efe2d3bfcd",
+          "kind": "CWL",
+          "end": "2026-12-03T22:45:00+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-03",
+          "opponent": "Bangil.zone",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 1,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        },
         {
           "war_id": "366d3b7b9a096693",
           "kind": "CW",
@@ -40057,7 +40102,7 @@
       "army": {
         "weight": 1722,
         "with_potions": 1862,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,216,231)",
         "potion_color": "rgb(255,206,226)"
       },
@@ -40361,7 +40406,7 @@
       "army": {
         "weight": 4699,
         "with_potions": 5291,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(247,30,124)",
         "potion_color": "rgb(225,25,139)"
       },
@@ -40889,7 +40934,7 @@
       "army": {
         "weight": 2458,
         "with_potions": 5269,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,167,201)",
         "potion_color": "rgb(225,25,139)"
       },
@@ -41163,7 +41208,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 8,
+          "changes": 9,
           "comparisons": 12,
           "known": true
         }
@@ -41202,7 +41247,7 @@
       "army": {
         "weight": 3900,
         "with_potions": 4376,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,71,143)",
         "potion_color": "rgb(255,39,124)"
       },
@@ -41532,7 +41577,7 @@
           "date": "2026-12-02",
           "town_hall": 14,
           "league": "Witch League 17",
-          "donated": 93,
+          "donated": 123,
           "received": 0
         },
         {
@@ -41704,7 +41749,7 @@
       "army": {
         "weight": 2403,
         "with_potions": 3916,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,171,204)",
         "potion_color": "rgb(255,70,143)"
       },
@@ -41741,21 +41786,6 @@
         }
       },
       "wars": [
-        {
-          "war_id": "0d15a1efe2d3bfcd",
-          "kind": "CWL",
-          "end": "2026-12-03T22:45:00+03:00",
-          "month": "2026-12",
-          "date_label": "2026-12-03",
-          "opponent": "Bangil.zone",
-          "state": "preparation",
-          "ended": false,
-          "attacks": 0,
-          "allowed": 1,
-          "stars": 0,
-          "clan_stars": 0,
-          "attack_rows": []
-        },
         {
           "war_id": "f96e1dbe74bcf538",
           "kind": "CW",
@@ -41998,7 +42028,7 @@
       "army": {
         "weight": 2544,
         "with_potions": 3091,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,161,198)",
         "potion_color": "rgb(255,125,176)"
       },
@@ -42312,7 +42342,7 @@
       "army": {
         "weight": 1620,
         "with_potions": 1796,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,223,235)",
         "potion_color": "rgb(255,211,228)"
       },
@@ -43268,7 +43298,7 @@
       "army": {
         "weight": 3276,
         "with_potions": 3718,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,112,168)",
         "potion_color": "rgb(255,83,151)"
       },
@@ -43551,7 +43581,7 @@
       "army": {
         "weight": 598,
         "with_potions": 2812,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,143,187)"
       },
@@ -43940,7 +43970,7 @@
       "army": {
         "weight": 4485,
         "with_potions": 5291,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,32,120)",
         "potion_color": "rgb(225,25,139)"
       },
@@ -44132,7 +44162,7 @@
       "army": {
         "weight": 3006,
         "with_potions": 4062,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,130,179)",
         "potion_color": "rgb(255,60,137)"
       },
@@ -44576,7 +44606,7 @@
       "army": {
         "weight": 2857,
         "with_potions": 3702,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,140,185)",
         "potion_color": "rgb(255,84,151)"
       },
@@ -44612,23 +44642,7 @@
           "success": 0
         }
       },
-      "wars": [
-        {
-          "war_id": "0d15a1efe2d3bfcd",
-          "kind": "CWL",
-          "end": "2026-12-03T22:45:00+03:00",
-          "month": "2026-12",
-          "date_label": "2026-12-03",
-          "opponent": "Bangil.zone",
-          "state": "preparation",
-          "ended": false,
-          "attacks": 0,
-          "allowed": 1,
-          "stars": 0,
-          "clan_stars": 0,
-          "attack_rows": []
-        }
-      ],
+      "wars": [],
       "development": [
         {
           "date": "2026-12-02",
@@ -44815,7 +44829,7 @@
       "army": {
         "weight": 3618,
         "with_potions": 3834,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,90,155)",
         "potion_color": "rgb(255,75,146)"
       },
@@ -44851,23 +44865,7 @@
           "success": 0
         }
       },
-      "wars": [
-        {
-          "war_id": "0d15a1efe2d3bfcd",
-          "kind": "CWL",
-          "end": "2026-12-03T22:45:00+03:00",
-          "month": "2026-12",
-          "date_label": "2026-12-03",
-          "opponent": "Bangil.zone",
-          "state": "preparation",
-          "ended": false,
-          "attacks": 0,
-          "allowed": 1,
-          "stars": 0,
-          "clan_stars": 0,
-          "attack_rows": []
-        }
-      ],
+      "wars": [],
       "development": [
         {
           "date": "2026-12-02",
@@ -44978,7 +44976,7 @@
       "army": {
         "weight": 2624,
         "with_potions": 3586,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,156,195)",
         "potion_color": "rgb(255,92,156)"
       },
@@ -45296,7 +45294,7 @@
       "army": {
         "weight": 3081,
         "with_potions": 3546,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,125,176)",
         "potion_color": "rgb(255,95,158)"
       },
@@ -45420,7 +45418,7 @@
       "army": {
         "weight": 3523,
         "with_potions": 3748,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,96,159)",
         "potion_color": "rgb(255,81,149)"
       },
@@ -45456,23 +45454,7 @@
           "success": 0
         }
       },
-      "wars": [
-        {
-          "war_id": "0d15a1efe2d3bfcd",
-          "kind": "CWL",
-          "end": "2026-12-03T22:45:00+03:00",
-          "month": "2026-12",
-          "date_label": "2026-12-03",
-          "opponent": "Bangil.zone",
-          "state": "preparation",
-          "ended": false,
-          "attacks": 0,
-          "allowed": 1,
-          "stars": 0,
-          "clan_stars": 0,
-          "attack_rows": []
-        }
-      ],
+      "wars": [],
       "development": [
         {
           "date": "2026-12-02",
@@ -45560,7 +45542,7 @@
       "army": {
         "weight": 3479,
         "with_potions": 3798,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,99,160)",
         "potion_color": "rgb(255,78,147)"
       },
@@ -45679,7 +45661,7 @@
       "army": {
         "weight": 4554,
         "with_potions": 5303,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(253,31,120)",
         "potion_color": "rgb(224,25,139)"
       },
@@ -45798,7 +45780,7 @@
       "army": {
         "weight": 3702,
         "with_potions": 4432,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,84,151)",
         "potion_color": "rgb(255,36,122)"
       },
@@ -45917,7 +45899,7 @@
       "army": {
         "weight": 3374,
         "with_potions": 3786,
-        "updated": "2026-12-02 11:26",
+        "updated": "2026-12-02 12:02",
         "color": "rgb(255,106,165)",
         "potion_color": "rgb(255,79,148)"
       },
@@ -45953,7 +45935,23 @@
           "success": 0
         }
       },
-      "wars": [],
+      "wars": [
+        {
+          "war_id": "0d15a1efe2d3bfcd",
+          "kind": "CWL",
+          "end": "2026-12-03T22:45:00+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-03",
+          "opponent": "Bangil.zone",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 1,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        }
+      ],
       "development": [
         {
           "date": "2026-12-02",
