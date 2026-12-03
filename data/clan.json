@@ -1,7 +1,7 @@
 {
   "version": 1,
   "clan_name": "Blushing snow",
-  "generated": "02.12.2026, 12:04 МСК",
+  "generated": "03.12.2026, 21:42 МСК",
   "season": "2026-12",
   "players": [
     {
@@ -1256,7 +1256,7 @@
         },
         "donations": {
           "changes": 5,
-          "comparisons": 16,
+          "comparisons": 15,
           "known": true
         }
       },
@@ -1850,7 +1850,7 @@
         },
         "donations": {
           "changes": 0,
-          "comparisons": 2,
+          "comparisons": 1,
           "known": false
         }
       },
@@ -3019,7 +3019,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 7,
+          "changes": 6,
           "comparisons": 25,
           "known": true
         }
@@ -3074,7 +3074,7 @@
       "army": {
         "weight": 1312,
         "with_potions": 2226,
-        "updated": "2026-12-02 12:02",
+        "updated": "2026-12-03 21:37",
         "color": "rgb(255,243,248)",
         "potion_color": "rgb(255,182,211)"
       },
@@ -3084,7 +3084,7 @@
       "active": true,
       "town_hall": 11,
       "league": 7,
-      "days": 45,
+      "days": 46,
       "first_seen": "2026-10-18",
       "stats": {
         "CW": {
@@ -3379,6 +3379,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 11,
+          "league": "Archer League 7",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-02",
           "town_hall": 11,
@@ -3726,9 +3733,9 @@
         "history": []
       },
       "army": {
-        "weight": 1156,
-        "with_potions": 2616,
-        "updated": "2026-12-02 12:02",
+        "weight": 1164,
+        "with_potions": 2622,
+        "updated": "2026-12-03 21:37",
         "color": "rgb(255,253,254)",
         "potion_color": "rgb(255,156,195)"
       },
@@ -3738,7 +3745,7 @@
       "active": true,
       "town_hall": 13,
       "league": 11,
-      "days": 45,
+      "days": 46,
       "first_seen": "2026-10-18",
       "stats": {
         "CW": {
@@ -3766,12 +3773,12 @@
       },
       "wars": [
         {
-          "war_id": "0d15a1efe2d3bfcd",
+          "war_id": "d0dd1ebde2a8f509",
           "kind": "CWL",
-          "end": "2026-12-03T22:45:00+03:00",
+          "end": "2026-12-04T22:49:11+03:00",
           "month": "2026-12",
-          "date_label": "2026-12-03",
-          "opponent": "Bangil.zone",
+          "date_label": "2026-12-04",
+          "opponent": "The Legends",
           "state": "preparation",
           "ended": false,
           "attacks": 0,
@@ -3779,6 +3786,31 @@
           "stars": 0,
           "clan_stars": 0,
           "attack_rows": []
+        },
+        {
+          "war_id": "0d15a1efe2d3bfcd",
+          "kind": "CWL",
+          "end": "2026-12-03T22:45:00+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-03",
+          "opponent": "Bangil.zone",
+          "state": "inWar",
+          "ended": false,
+          "attacks": 1,
+          "allowed": 1,
+          "stars": 3,
+          "clan_stars": 3,
+          "attack_rows": [
+            {
+              "stars": 3,
+              "destruction": 100.0,
+              "own_th": 13,
+              "target_th": 12,
+              "target_name": "CBN",
+              "contribution": 3,
+              "mirror": 0
+            }
+          ]
         },
         {
           "war_id": "366d3b7b9a096693",
@@ -4400,6 +4432,13 @@
       ],
       "development": [
         {
+          "date": "2026-12-03",
+          "town_hall": 13,
+          "league": "Wizard League 11",
+          "donated": 0,
+          "received": 0
+        },
+        {
           "date": "2026-12-02",
           "town_hall": 13,
           "league": "Wizard League 11",
@@ -4780,9 +4819,9 @@
         ]
       },
       "army": {
-        "weight": 936,
+        "weight": 956,
         "with_potions": 1800,
-        "updated": "2026-12-02 12:02",
+        "updated": "2026-12-03 21:37",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,211,228)"
       },
@@ -4792,7 +4831,7 @@
       "active": true,
       "town_hall": 11,
       "league": 6,
-      "days": 45,
+      "days": 46,
       "first_seen": "2026-10-18",
       "stats": {
         "CW": {
@@ -5106,6 +5145,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 11,
+          "league": "Barbarian League 6",
+          "donated": 0,
+          "received": 132
+        },
         {
           "date": "2026-12-02",
           "town_hall": 11,
@@ -6103,9 +6149,9 @@
         ]
       },
       "army": {
-        "weight": 1028,
+        "weight": 1038,
         "with_potions": 1554,
-        "updated": "2026-12-02 12:02",
+        "updated": "2026-12-03 21:37",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,227,238)"
       },
@@ -6115,7 +6161,7 @@
       "active": true,
       "town_hall": 10,
       "league": 5,
-      "days": 45,
+      "days": 46,
       "first_seen": "2026-10-18",
       "stats": {
         "CW": {
@@ -6142,6 +6188,46 @@
         }
       },
       "wars": [
+        {
+          "war_id": "d0dd1ebde2a8f509",
+          "kind": "CWL",
+          "end": "2026-12-04T22:49:11+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-04",
+          "opponent": "The Legends",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 1,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        },
+        {
+          "war_id": "0d15a1efe2d3bfcd",
+          "kind": "CWL",
+          "end": "2026-12-03T22:45:00+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-03",
+          "opponent": "Bangil.zone",
+          "state": "inWar",
+          "ended": false,
+          "attacks": 1,
+          "allowed": 1,
+          "stars": 3,
+          "clan_stars": 3,
+          "attack_rows": [
+            {
+              "stars": 3,
+              "destruction": 100.0,
+              "own_th": 10,
+              "target_th": 9,
+              "target_name": "ABAH",
+              "contribution": 3,
+              "mirror": 0
+            }
+          ]
+        },
         {
           "war_id": "366d3b7b9a096693",
           "kind": "CW",
@@ -6688,6 +6774,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 10,
+          "league": "Barbarian League 5",
+          "donated": 114,
+          "received": 29
+        },
         {
           "date": "2026-12-02",
           "town_hall": 10,
@@ -7348,7 +7441,7 @@
         },
         "donations": {
           "changes": 8,
-          "comparisons": 18,
+          "comparisons": 17,
           "known": true
         }
       },
@@ -8257,8 +8350,8 @@
           "total": 0
         },
         "donations": {
-          "changes": 3,
-          "comparisons": 3,
+          "changes": 2,
+          "comparisons": 2,
           "known": false
         }
       },
@@ -8688,7 +8781,7 @@
         },
         "donations": {
           "changes": 1,
-          "comparisons": 11,
+          "comparisons": 10,
           "known": true
         }
       },
@@ -10509,7 +10602,7 @@
       "army": {
         "weight": 1114,
         "with_potions": 1556,
-        "updated": "2026-12-02 12:02",
+        "updated": "2026-12-03 21:37",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,227,238)"
       },
@@ -10519,7 +10612,7 @@
       "active": true,
       "town_hall": 10,
       "league": 6,
-      "days": 45,
+      "days": 46,
       "first_seen": "2026-10-18",
       "stats": {
         "CW": {
@@ -10956,6 +11049,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 10,
+          "league": "Barbarian League 6",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-02",
           "town_hall": 10,
@@ -12187,8 +12287,8 @@
           "total": 0
         },
         "donations": {
-          "changes": 10,
-          "comparisons": 17,
+          "changes": 9,
+          "comparisons": 16,
           "known": true
         }
       },
@@ -13245,10 +13345,10 @@
         ]
       },
       "army": {
-        "weight": 1861,
+        "weight": 1863,
         "with_potions": 3852,
-        "updated": "2026-12-02 12:02",
-        "color": "rgb(255,207,226)",
+        "updated": "2026-12-03 21:37",
+        "color": "rgb(255,206,225)",
         "potion_color": "rgb(255,74,145)"
       },
       "role": "coLeader",
@@ -13257,7 +13357,7 @@
       "active": true,
       "town_hall": 14,
       "league": 15,
-      "days": 45,
+      "days": 46,
       "first_seen": "2026-10-18",
       "stats": {
         "CW": {
@@ -13285,12 +13385,12 @@
       },
       "wars": [
         {
-          "war_id": "0d15a1efe2d3bfcd",
+          "war_id": "d0dd1ebde2a8f509",
           "kind": "CWL",
-          "end": "2026-12-03T22:45:00+03:00",
+          "end": "2026-12-04T22:49:11+03:00",
           "month": "2026-12",
-          "date_label": "2026-12-03",
-          "opponent": "Bangil.zone",
+          "date_label": "2026-12-04",
+          "opponent": "The Legends",
           "state": "preparation",
           "ended": false,
           "attacks": 0,
@@ -13298,6 +13398,31 @@
           "stars": 0,
           "clan_stars": 0,
           "attack_rows": []
+        },
+        {
+          "war_id": "0d15a1efe2d3bfcd",
+          "kind": "CWL",
+          "end": "2026-12-03T22:45:00+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-03",
+          "opponent": "Bangil.zone",
+          "state": "inWar",
+          "ended": false,
+          "attacks": 1,
+          "allowed": 1,
+          "stars": 3,
+          "clan_stars": 3,
+          "attack_rows": [
+            {
+              "stars": 3,
+              "destruction": 100.0,
+              "own_th": 14,
+              "target_th": 11,
+              "target_name": "kiva xd",
+              "contribution": 3,
+              "mirror": 0
+            }
+          ]
         },
         {
           "war_id": "366d3b7b9a096693",
@@ -14020,6 +14145,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 14,
+          "league": "Valkyrie League 15",
+          "donated": 352,
+          "received": 183
+        },
         {
           "date": "2026-12-02",
           "town_hall": 14,
@@ -14746,7 +14878,7 @@
       "army": {
         "weight": 920,
         "with_potions": 2170,
-        "updated": "2026-12-02 12:02",
+        "updated": "2026-12-03 21:37",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,186,213)"
       },
@@ -14756,7 +14888,7 @@
       "active": true,
       "town_hall": 12,
       "league": 8,
-      "days": 45,
+      "days": 46,
       "first_seen": "2026-10-18",
       "stats": {
         "CW": {
@@ -15099,6 +15231,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 12,
+          "league": "Archer League 8",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-02",
           "town_hall": 12,
@@ -15979,7 +16118,7 @@
         },
         "donations": {
           "changes": 8,
-          "comparisons": 15,
+          "comparisons": 14,
           "known": true
         }
       },
@@ -16950,7 +17089,7 @@
         },
         "donations": {
           "changes": 0,
-          "comparisons": 3,
+          "comparisons": 2,
           "known": false
         }
       },
@@ -17397,10 +17536,10 @@
         ]
       },
       "army": {
-        "weight": 1680,
+        "weight": 1700,
         "with_potions": 1866,
-        "updated": "2026-12-02 12:02",
-        "color": "rgb(255,219,233)",
+        "updated": "2026-12-03 21:37",
+        "color": "rgb(255,217,232)",
         "potion_color": "rgb(255,206,225)"
       },
       "role": "admin",
@@ -17409,7 +17548,7 @@
       "active": true,
       "town_hall": 10,
       "league": 5,
-      "days": 42,
+      "days": 44,
       "first_seen": "2026-10-20",
       "stats": {
         "CW": {
@@ -17766,6 +17905,13 @@
       ],
       "development": [
         {
+          "date": "2026-12-03",
+          "town_hall": 10,
+          "league": "Barbarian League 5",
+          "donated": 0,
+          "received": 0
+        },
+        {
           "date": "2026-12-02",
           "town_hall": 10,
           "league": "Barbarian League 5",
@@ -18070,7 +18216,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 12,
+          "changes": 11,
           "comparisons": 25,
           "known": true
         }
@@ -18117,7 +18263,7 @@
       "army": {
         "weight": 2161,
         "with_potions": 2857,
-        "updated": "2026-12-02 12:02",
+        "updated": "2026-12-03 21:37",
         "color": "rgb(255,187,213)",
         "potion_color": "rgb(255,140,185)"
       },
@@ -18127,7 +18273,7 @@
       "active": true,
       "town_hall": 12,
       "league": 8,
-      "days": 41,
+      "days": 43,
       "first_seen": "2026-10-21",
       "stats": {
         "CW": {
@@ -18409,6 +18555,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 12,
+          "league": "Archer League 8",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-02",
           "town_hall": 12,
@@ -20318,11 +20471,11 @@
         ]
       },
       "army": {
-        "weight": 1504,
-        "with_potions": 1804,
-        "updated": "2026-12-02 12:02",
-        "color": "rgb(255,230,240)",
-        "potion_color": "rgb(255,210,228)"
+        "weight": 1524,
+        "with_potions": 1824,
+        "updated": "2026-12-03 21:37",
+        "color": "rgb(255,229,239)",
+        "potion_color": "rgb(255,209,227)"
       },
       "role": "admin",
       "slug": "334d825055bac9bf",
@@ -20330,7 +20483,7 @@
       "active": true,
       "town_hall": 10,
       "league": 8,
-      "days": 38,
+      "days": 40,
       "first_seen": "2026-10-24",
       "stats": {
         "CW": {
@@ -20603,6 +20756,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 10,
+          "league": "Archer League 8",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-02",
           "town_hall": 10,
@@ -21228,7 +21388,7 @@
         },
         "donations": {
           "changes": 0,
-          "comparisons": 2,
+          "comparisons": 1,
           "known": false
         }
       },
@@ -22458,8 +22618,8 @@
           "total": 1
         },
         "donations": {
-          "changes": 7,
-          "comparisons": 8,
+          "changes": 8,
+          "comparisons": 9,
           "known": true
         }
       },
@@ -22486,9 +22646,9 @@
         "history": []
       },
       "army": {
-        "weight": 2213,
+        "weight": 2217,
         "with_potions": 5577,
-        "updated": "2026-12-02 12:02",
+        "updated": "2026-12-03 21:37",
         "color": "rgb(255,183,211)",
         "potion_color": "rgb(214,23,146)"
       },
@@ -22498,7 +22658,7 @@
       "active": true,
       "town_hall": 16,
       "league": 21,
-      "days": 37,
+      "days": 39,
       "first_seen": "2026-10-25",
       "stats": {
         "CW": {
@@ -22526,12 +22686,12 @@
       },
       "wars": [
         {
-          "war_id": "0d15a1efe2d3bfcd",
+          "war_id": "d0dd1ebde2a8f509",
           "kind": "CWL",
-          "end": "2026-12-03T22:45:00+03:00",
+          "end": "2026-12-04T22:49:11+03:00",
           "month": "2026-12",
-          "date_label": "2026-12-03",
-          "opponent": "Bangil.zone",
+          "date_label": "2026-12-04",
+          "opponent": "The Legends",
           "state": "preparation",
           "ended": false,
           "attacks": 0,
@@ -22539,6 +22699,31 @@
           "stars": 0,
           "clan_stars": 0,
           "attack_rows": []
+        },
+        {
+          "war_id": "0d15a1efe2d3bfcd",
+          "kind": "CWL",
+          "end": "2026-12-03T22:45:00+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-03",
+          "opponent": "Bangil.zone",
+          "state": "inWar",
+          "ended": false,
+          "attacks": 1,
+          "allowed": 1,
+          "stars": 3,
+          "clan_stars": 3,
+          "attack_rows": [
+            {
+              "stars": 3,
+              "destruction": 100.0,
+              "own_th": 16,
+              "target_th": 14,
+              "target_name": "H X K Y.",
+              "contribution": 3,
+              "mirror": 0
+            }
+          ]
         },
         {
           "war_id": "366d3b7b9a096693",
@@ -22712,6 +22897,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 16,
+          "league": "Golem League 21",
+          "donated": 379,
+          "received": 175
+        },
         {
           "date": "2026-12-02",
           "town_hall": 16,
@@ -23181,7 +23373,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 8,
+          "changes": 9,
           "comparisons": 25,
           "known": true
         }
@@ -23233,11 +23425,11 @@
         ]
       },
       "army": {
-        "weight": 3128,
-        "with_potions": 4510,
-        "updated": "2026-12-02 12:02",
-        "color": "rgb(255,122,174)",
-        "potion_color": "rgb(255,31,119)"
+        "weight": 3156,
+        "with_potions": 4536,
+        "updated": "2026-12-03 21:37",
+        "color": "rgb(255,120,173)",
+        "potion_color": "rgb(254,31,120)"
       },
       "role": "admin",
       "slug": "2518927023cf74c9",
@@ -23245,7 +23437,7 @@
       "active": true,
       "town_hall": 14,
       "league": 14,
-      "days": 37,
+      "days": 38,
       "first_seen": "2026-10-25",
       "stats": {
         "CW": {
@@ -23658,6 +23850,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 14,
+          "league": "Valkyrie League 14",
+          "donated": 10,
+          "received": 6
+        },
         {
           "date": "2026-12-02",
           "town_hall": 14,
@@ -24504,7 +24703,7 @@
         },
         "donations": {
           "changes": 0,
-          "comparisons": 5,
+          "comparisons": 4,
           "known": false
         }
       },
@@ -25030,7 +25229,7 @@
       "army": {
         "weight": 3331,
         "with_potions": 3796,
-        "updated": "2026-12-02 12:02",
+        "updated": "2026-12-03 21:37",
         "color": "rgb(255,109,166)",
         "potion_color": "rgb(255,78,147)"
       },
@@ -25040,7 +25239,7 @@
       "active": true,
       "town_hall": 13,
       "league": 12,
-      "days": 36,
+      "days": 37,
       "first_seen": "2026-10-27",
       "stats": {
         "CW": {
@@ -25133,6 +25332,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 13,
+          "league": "Wizard League 12",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-02",
           "town_hall": 13,
@@ -25875,7 +26081,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 5,
+          "changes": 4,
           "comparisons": 25,
           "known": true
         }
@@ -25914,7 +26120,7 @@
       "army": {
         "weight": 3189,
         "with_potions": 3812,
-        "updated": "2026-12-02 12:02",
+        "updated": "2026-12-03 21:37",
         "color": "rgb(255,118,172)",
         "potion_color": "rgb(255,77,147)"
       },
@@ -25924,7 +26130,7 @@
       "active": true,
       "town_hall": 13,
       "league": 14,
-      "days": 35,
+      "days": 37,
       "first_seen": "2026-10-27",
       "stats": {
         "CW": {
@@ -25958,7 +26164,7 @@
           "month": "2026-12",
           "date_label": "2026-12-03",
           "opponent": "Bangil.zone",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
           "attacks": 0,
           "allowed": 1,
@@ -26177,6 +26383,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 13,
+          "league": "Valkyrie League 14",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-02",
           "town_hall": 13,
@@ -26673,8 +26886,8 @@
           "total": 1
         },
         "donations": {
-          "changes": 18,
-          "comparisons": 22,
+          "changes": 19,
+          "comparisons": 23,
           "known": true
         }
       },
@@ -26743,7 +26956,7 @@
       "army": {
         "weight": 1788,
         "with_potions": 3903,
-        "updated": "2026-12-02 12:02",
+        "updated": "2026-12-03 21:37",
         "color": "rgb(255,211,229)",
         "potion_color": "rgb(255,71,143)"
       },
@@ -26753,7 +26966,7 @@
       "active": true,
       "town_hall": 15,
       "league": 17,
-      "days": 34,
+      "days": 36,
       "first_seen": "2026-10-28",
       "stats": {
         "CW": {
@@ -26781,12 +26994,12 @@
       },
       "wars": [
         {
-          "war_id": "0d15a1efe2d3bfcd",
+          "war_id": "d0dd1ebde2a8f509",
           "kind": "CWL",
-          "end": "2026-12-03T22:45:00+03:00",
+          "end": "2026-12-04T22:49:11+03:00",
           "month": "2026-12",
-          "date_label": "2026-12-03",
-          "opponent": "Bangil.zone",
+          "date_label": "2026-12-04",
+          "opponent": "The Legends",
           "state": "preparation",
           "ended": false,
           "attacks": 0,
@@ -26794,6 +27007,31 @@
           "stars": 0,
           "clan_stars": 0,
           "attack_rows": []
+        },
+        {
+          "war_id": "0d15a1efe2d3bfcd",
+          "kind": "CWL",
+          "end": "2026-12-03T22:45:00+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-03",
+          "opponent": "Bangil.zone",
+          "state": "inWar",
+          "ended": false,
+          "attacks": 1,
+          "allowed": 1,
+          "stars": 3,
+          "clan_stars": 3,
+          "attack_rows": [
+            {
+              "stars": 3,
+              "destruction": 100.0,
+              "own_th": 15,
+              "target_th": 14,
+              "target_name": "Ridwan15",
+              "contribution": 3,
+              "mirror": 0
+            }
+          ]
         },
         {
           "war_id": "366d3b7b9a096693",
@@ -27052,6 +27290,13 @@
       ],
       "development": [
         {
+          "date": "2026-12-03",
+          "town_hall": 15,
+          "league": "Witch League 17",
+          "donated": 0,
+          "received": 139
+        },
+        {
           "date": "2026-12-02",
           "town_hall": 15,
           "league": "Witch League 17",
@@ -27279,10 +27524,10 @@
         "history": []
       },
       "army": {
-        "weight": 1635,
+        "weight": 1637,
         "with_potions": 4415,
-        "updated": "2026-12-02 12:02",
-        "color": "rgb(255,222,235)",
+        "updated": "2026-12-03 21:37",
+        "color": "rgb(255,221,235)",
         "potion_color": "rgb(255,37,123)"
       },
       "role": "leader",
@@ -27291,7 +27536,7 @@
       "active": true,
       "town_hall": 15,
       "league": 17,
-      "days": 34,
+      "days": 36,
       "first_seen": "2026-10-28",
       "stats": {
         "CW": {
@@ -27319,12 +27564,12 @@
       },
       "wars": [
         {
-          "war_id": "0d15a1efe2d3bfcd",
+          "war_id": "d0dd1ebde2a8f509",
           "kind": "CWL",
-          "end": "2026-12-03T22:45:00+03:00",
+          "end": "2026-12-04T22:49:11+03:00",
           "month": "2026-12",
-          "date_label": "2026-12-03",
-          "opponent": "Bangil.zone",
+          "date_label": "2026-12-04",
+          "opponent": "The Legends",
           "state": "preparation",
           "ended": false,
           "attacks": 0,
@@ -27332,6 +27577,31 @@
           "stars": 0,
           "clan_stars": 0,
           "attack_rows": []
+        },
+        {
+          "war_id": "0d15a1efe2d3bfcd",
+          "kind": "CWL",
+          "end": "2026-12-03T22:45:00+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-03",
+          "opponent": "Bangil.zone",
+          "state": "inWar",
+          "ended": false,
+          "attacks": 1,
+          "allowed": 1,
+          "stars": 3,
+          "clan_stars": 3,
+          "attack_rows": [
+            {
+              "stars": 3,
+              "destruction": 100.0,
+              "own_th": 15,
+              "target_th": 12,
+              "target_name": "mas.afif",
+              "contribution": 3,
+              "mirror": 0
+            }
+          ]
         },
         {
           "war_id": "366d3b7b9a096693",
@@ -27851,6 +28121,13 @@
       ],
       "development": [
         {
+          "date": "2026-12-03",
+          "town_hall": 15,
+          "league": "Witch League 17",
+          "donated": 263,
+          "received": 310
+        },
+        {
           "date": "2026-12-02",
           "town_hall": 15,
           "league": "Witch League 17",
@@ -28154,7 +28431,7 @@
       "army": {
         "weight": 1684,
         "with_potions": 2412,
-        "updated": "2026-12-02 12:02",
+        "updated": "2026-12-03 21:37",
         "color": "rgb(255,218,233)",
         "potion_color": "rgb(255,170,203)"
       },
@@ -28164,7 +28441,7 @@
       "active": true,
       "town_hall": 11,
       "league": 8,
-      "days": 34,
+      "days": 36,
       "first_seen": "2026-10-28",
       "stats": {
         "CW": {
@@ -28573,6 +28850,13 @@
       ],
       "development": [
         {
+          "date": "2026-12-03",
+          "town_hall": 11,
+          "league": "Archer League 8",
+          "donated": 46,
+          "received": 0
+        },
+        {
           "date": "2026-12-02",
           "town_hall": 11,
           "league": "Archer League 8",
@@ -28815,7 +29099,7 @@
         },
         "donations": {
           "changes": 2,
-          "comparisons": 12,
+          "comparisons": 11,
           "known": true
         }
       },
@@ -29069,7 +29353,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 13,
+          "changes": 12,
           "comparisons": 25,
           "known": true
         }
@@ -29122,11 +29406,11 @@
         ]
       },
       "army": {
-        "weight": 2396,
-        "with_potions": 2826,
-        "updated": "2026-12-02 12:02",
-        "color": "rgb(255,171,204)",
-        "potion_color": "rgb(255,142,187)"
+        "weight": 2411,
+        "with_potions": 2871,
+        "updated": "2026-12-03 21:37",
+        "color": "rgb(255,170,203)",
+        "potion_color": "rgb(255,139,185)"
       },
       "role": "admin",
       "slug": "45f76f53ef5b4bbf",
@@ -29134,7 +29418,7 @@
       "active": true,
       "town_hall": 12,
       "league": 8,
-      "days": 34,
+      "days": 36,
       "first_seen": "2026-10-28",
       "stats": {
         "CW": {
@@ -29458,6 +29742,13 @@
       ],
       "development": [
         {
+          "date": "2026-12-03",
+          "town_hall": 12,
+          "league": "Archer League 8",
+          "donated": 0,
+          "received": 0
+        },
+        {
           "date": "2026-12-02",
           "town_hall": 12,
           "league": "Archer League 8",
@@ -29761,7 +30052,7 @@
       "army": {
         "weight": 3162,
         "with_potions": 4230,
-        "updated": "2026-12-02 12:02",
+        "updated": "2026-12-03 21:37",
         "color": "rgb(255,120,173)",
         "potion_color": "rgb(255,49,130)"
       },
@@ -29771,7 +30062,7 @@
       "active": true,
       "town_hall": 14,
       "league": 15,
-      "days": 34,
+      "days": 36,
       "first_seen": "2026-10-28",
       "stats": {
         "CW": {
@@ -30021,6 +30312,13 @@
       ],
       "development": [
         {
+          "date": "2026-12-03",
+          "town_hall": 14,
+          "league": "Valkyrie League 15",
+          "donated": 5,
+          "received": 0
+        },
+        {
           "date": "2026-12-02",
           "town_hall": 14,
           "league": "Valkyrie League 15",
@@ -30269,7 +30567,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 12,
+          "changes": 13,
           "comparisons": 25,
           "known": true
         }
@@ -30299,7 +30597,7 @@
       "army": {
         "weight": 1632,
         "with_potions": 4445,
-        "updated": "2026-12-02 12:02",
+        "updated": "2026-12-03 21:37",
         "color": "rgb(255,222,235)",
         "potion_color": "rgb(255,35,121)"
       },
@@ -30309,7 +30607,7 @@
       "active": true,
       "town_hall": 15,
       "league": 17,
-      "days": 34,
+      "days": 36,
       "first_seen": "2026-10-28",
       "stats": {
         "CW": {
@@ -30640,6 +30938,13 @@
       ],
       "development": [
         {
+          "date": "2026-12-03",
+          "town_hall": 15,
+          "league": "Witch League 17",
+          "donated": 28,
+          "received": 0
+        },
+        {
           "date": "2026-12-02",
           "town_hall": 15,
           "league": "Witch League 17",
@@ -30881,7 +31186,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 3,
+          "changes": 4,
           "comparisons": 25,
           "known": true
         }
@@ -30911,7 +31216,7 @@
       "army": {
         "weight": 3404,
         "with_potions": 3704,
-        "updated": "2026-12-02 12:02",
+        "updated": "2026-12-03 21:37",
         "color": "rgb(255,104,163)",
         "potion_color": "rgb(255,84,151)"
       },
@@ -30921,7 +31226,7 @@
       "active": true,
       "town_hall": 13,
       "league": 0,
-      "days": 34,
+      "days": 36,
       "first_seen": "2026-10-28",
       "stats": {
         "CW": {
@@ -30949,12 +31254,12 @@
       },
       "wars": [
         {
-          "war_id": "0d15a1efe2d3bfcd",
+          "war_id": "d0dd1ebde2a8f509",
           "kind": "CWL",
-          "end": "2026-12-03T22:45:00+03:00",
+          "end": "2026-12-04T22:49:11+03:00",
           "month": "2026-12",
-          "date_label": "2026-12-03",
-          "opponent": "Bangil.zone",
+          "date_label": "2026-12-04",
+          "opponent": "The Legends",
           "state": "preparation",
           "ended": false,
           "attacks": 0,
@@ -30962,6 +31267,31 @@
           "stars": 0,
           "clan_stars": 0,
           "attack_rows": []
+        },
+        {
+          "war_id": "0d15a1efe2d3bfcd",
+          "kind": "CWL",
+          "end": "2026-12-03T22:45:00+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-03",
+          "opponent": "Bangil.zone",
+          "state": "inWar",
+          "ended": false,
+          "attacks": 1,
+          "allowed": 1,
+          "stars": 3,
+          "clan_stars": 3,
+          "attack_rows": [
+            {
+              "stars": 3,
+              "destruction": 100.0,
+              "own_th": 13,
+              "target_th": 13,
+              "target_name": "Ngacenky",
+              "contribution": 3,
+              "mirror": 0
+            }
+          ]
         },
         {
           "war_id": "62e55a509096768a",
@@ -31174,6 +31504,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 13,
+          "league": "Unranked",
+          "donated": 67,
+          "received": 0
+        },
         {
           "date": "2026-12-02",
           "town_hall": 13,
@@ -31424,7 +31761,7 @@
         },
         "donations": {
           "changes": 0,
-          "comparisons": 16,
+          "comparisons": 15,
           "known": true
         }
       },
@@ -31822,7 +32159,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 14,
+          "changes": 13,
           "comparisons": 25,
           "known": true
         }
@@ -31850,10 +32187,10 @@
         "history": []
       },
       "army": {
-        "weight": 2819,
+        "weight": 2835,
         "with_potions": 3342,
-        "updated": "2026-12-02 12:02",
-        "color": "rgb(255,143,187)",
+        "updated": "2026-12-03 21:37",
+        "color": "rgb(255,142,186)",
         "potion_color": "rgb(255,108,166)"
       },
       "role": "admin",
@@ -31862,7 +32199,7 @@
       "active": true,
       "town_hall": 13,
       "league": 0,
-      "days": 34,
+      "days": 36,
       "first_seen": "2026-10-28",
       "stats": {
         "CW": {
@@ -31889,6 +32226,21 @@
         }
       },
       "wars": [
+        {
+          "war_id": "d0dd1ebde2a8f509",
+          "kind": "CWL",
+          "end": "2026-12-04T22:49:11+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-04",
+          "opponent": "The Legends",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 1,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        },
         {
           "war_id": "cd7ec0bf32f8e06b",
           "kind": "CW",
@@ -32011,6 +32363,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 13,
+          "league": "Unranked",
+          "donated": 2,
+          "received": 0
+        },
         {
           "date": "2026-12-02",
           "town_hall": 13,
@@ -32288,10 +32647,10 @@
         "history": []
       },
       "army": {
-        "weight": 1792,
+        "weight": 1812,
         "with_potions": 1852,
-        "updated": "2026-12-02 12:02",
-        "color": "rgb(255,211,228)",
+        "updated": "2026-12-03 21:37",
+        "color": "rgb(255,210,228)",
         "potion_color": "rgb(255,207,226)"
       },
       "role": "member",
@@ -32300,7 +32659,7 @@
       "active": true,
       "town_hall": 10,
       "league": 6,
-      "days": 34,
+      "days": 35,
       "first_seen": "2026-10-29",
       "stats": {
         "CW": {
@@ -32569,6 +32928,13 @@
       ],
       "development": [
         {
+          "date": "2026-12-03",
+          "town_hall": 10,
+          "league": "Barbarian League 6",
+          "donated": 0,
+          "received": 0
+        },
+        {
           "date": "2026-12-02",
           "town_hall": 10,
           "league": "Barbarian League 6",
@@ -32810,8 +33176,8 @@
           "total": 0
         },
         "donations": {
-          "changes": 1,
-          "comparisons": 5,
+          "changes": 0,
+          "comparisons": 4,
           "known": false
         }
       },
@@ -33181,7 +33547,7 @@
         },
         "donations": {
           "changes": 6,
-          "comparisons": 8,
+          "comparisons": 7,
           "known": true
         }
       },
@@ -33519,7 +33885,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 7,
+          "changes": 6,
           "comparisons": 24,
           "known": true
         }
@@ -33547,11 +33913,11 @@
         "history": []
       },
       "army": {
-        "weight": 1532,
-        "with_potions": 2220,
-        "updated": "2026-12-02 12:02",
-        "color": "rgb(255,228,239)",
-        "potion_color": "rgb(255,183,211)"
+        "weight": 1548,
+        "with_potions": 2226,
+        "updated": "2026-12-03 21:37",
+        "color": "rgb(255,227,238)",
+        "potion_color": "rgb(255,182,211)"
       },
       "role": "admin",
       "slug": "778eba7ac3f55b96",
@@ -33559,7 +33925,7 @@
       "active": true,
       "town_hall": 11,
       "league": 6,
-      "days": 34,
+      "days": 35,
       "first_seen": "2026-10-29",
       "stats": {
         "CW": {
@@ -33586,21 +33952,6 @@
         }
       },
       "wars": [
-        {
-          "war_id": "0d15a1efe2d3bfcd",
-          "kind": "CWL",
-          "end": "2026-12-03T22:45:00+03:00",
-          "month": "2026-12",
-          "date_label": "2026-12-03",
-          "opponent": "Bangil.zone",
-          "state": "preparation",
-          "ended": false,
-          "attacks": 0,
-          "allowed": 1,
-          "stars": 0,
-          "clan_stars": 0,
-          "attack_rows": []
-        },
         {
           "war_id": "366d3b7b9a096693",
           "kind": "CW",
@@ -33827,6 +34178,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 11,
+          "league": "Barbarian League 6",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-02",
           "town_hall": 11,
@@ -34092,7 +34450,7 @@
       "army": {
         "weight": 3382,
         "with_potions": 4350,
-        "updated": "2026-12-02 12:02",
+        "updated": "2026-12-03 21:37",
         "color": "rgb(255,105,164)",
         "potion_color": "rgb(255,41,125)"
       },
@@ -34102,7 +34460,7 @@
       "active": true,
       "town_hall": 14,
       "league": 15,
-      "days": 33,
+      "days": 35,
       "first_seen": "2026-10-29",
       "stats": {
         "CW": {
@@ -34330,6 +34688,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 14,
+          "league": "Valkyrie League 15",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-02",
           "town_hall": 14,
@@ -34650,7 +35015,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 6,
+          "changes": 5,
           "comparisons": 22,
           "known": true
         }
@@ -34680,7 +35045,7 @@
       "army": {
         "weight": 2422,
         "with_potions": 2422,
-        "updated": "2026-12-02 12:02",
+        "updated": "2026-12-03 21:37",
         "color": "rgb(255,169,203)",
         "potion_color": "rgb(255,169,203)"
       },
@@ -34690,7 +35055,7 @@
       "active": true,
       "town_hall": 11,
       "league": 9,
-      "days": 33,
+      "days": 35,
       "first_seen": "2026-10-29",
       "stats": {
         "CW": {
@@ -34718,12 +35083,12 @@
       },
       "wars": [
         {
-          "war_id": "0d15a1efe2d3bfcd",
+          "war_id": "d0dd1ebde2a8f509",
           "kind": "CWL",
-          "end": "2026-12-03T22:45:00+03:00",
+          "end": "2026-12-04T22:49:11+03:00",
           "month": "2026-12",
-          "date_label": "2026-12-03",
-          "opponent": "Bangil.zone",
+          "date_label": "2026-12-04",
+          "opponent": "The Legends",
           "state": "preparation",
           "ended": false,
           "attacks": 0,
@@ -34731,6 +35096,31 @@
           "stars": 0,
           "clan_stars": 0,
           "attack_rows": []
+        },
+        {
+          "war_id": "0d15a1efe2d3bfcd",
+          "kind": "CWL",
+          "end": "2026-12-03T22:45:00+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-03",
+          "opponent": "Bangil.zone",
+          "state": "inWar",
+          "ended": false,
+          "attacks": 1,
+          "allowed": 1,
+          "stars": 3,
+          "clan_stars": 3,
+          "attack_rows": [
+            {
+              "stars": 3,
+              "destruction": 100.0,
+              "own_th": 11,
+              "target_th": 11,
+              "target_name": "MY•troublezy",
+              "contribution": 3,
+              "mirror": 0
+            }
+          ]
         },
         {
           "war_id": "366d3b7b9a096693",
@@ -35086,6 +35476,13 @@
       ],
       "development": [
         {
+          "date": "2026-12-03",
+          "town_hall": 11,
+          "league": "Archer League 9",
+          "donated": 0,
+          "received": 0
+        },
+        {
           "date": "2026-12-02",
           "town_hall": 11,
           "league": "Archer League 9",
@@ -35328,7 +35725,7 @@
         },
         "donations": {
           "changes": 1,
-          "comparisons": 6,
+          "comparisons": 5,
           "known": false
         }
       },
@@ -35698,7 +36095,7 @@
         },
         "donations": {
           "changes": 5,
-          "comparisons": 15,
+          "comparisons": 14,
           "known": true
         }
       },
@@ -36440,9 +36837,9 @@
           "total": 0
         },
         "donations": {
-          "changes": 7,
-          "comparisons": 7,
-          "known": true
+          "changes": 6,
+          "comparisons": 6,
+          "known": false
         }
       },
       "games": {
@@ -36778,8 +37175,8 @@
           "total": 0
         },
         "donations": {
-          "changes": 8,
-          "comparisons": 8,
+          "changes": 7,
+          "comparisons": 7,
           "known": true
         }
       },
@@ -37286,7 +37683,7 @@
         },
         "donations": {
           "changes": 4,
-          "comparisons": 14,
+          "comparisons": 13,
           "known": true
         }
       },
@@ -37789,9 +38186,9 @@
           "total": 0
         },
         "donations": {
-          "changes": 6,
-          "comparisons": 7,
-          "known": true
+          "changes": 5,
+          "comparisons": 6,
+          "known": false
         }
       },
       "games": {
@@ -38111,8 +38508,8 @@
           "total": 0
         },
         "donations": {
-          "changes": 6,
-          "comparisons": 20,
+          "changes": 5,
+          "comparisons": 19,
           "known": true
         }
       },
@@ -38617,8 +39014,8 @@
           "total": 0
         },
         "donations": {
-          "changes": 12,
-          "comparisons": 15,
+          "changes": 11,
+          "comparisons": 14,
           "known": true
         }
       },
@@ -38914,7 +39311,7 @@
         },
         "donations": {
           "changes": 8,
-          "comparisons": 17,
+          "comparisons": 16,
           "known": true
         }
       },
@@ -39208,7 +39605,7 @@
         },
         "donations": {
           "changes": 0,
-          "comparisons": 11,
+          "comparisons": 10,
           "known": true
         }
       },
@@ -40048,7 +40445,7 @@
         },
         "donations": {
           "changes": 6,
-          "comparisons": 21,
+          "comparisons": 22,
           "known": true
         }
       },
@@ -40102,7 +40499,7 @@
       "army": {
         "weight": 1722,
         "with_potions": 1862,
-        "updated": "2026-12-02 12:02",
+        "updated": "2026-12-03 21:37",
         "color": "rgb(255,216,231)",
         "potion_color": "rgb(255,206,226)"
       },
@@ -40112,7 +40509,7 @@
       "active": true,
       "town_hall": 10,
       "league": 7,
-      "days": 25,
+      "days": 27,
       "first_seen": "2026-11-06",
       "stats": {
         "CW": {
@@ -40190,6 +40587,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 10,
+          "league": "Archer League 7",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-02",
           "town_hall": 10,
@@ -40377,7 +40781,7 @@
         },
         "donations": {
           "changes": 0,
-          "comparisons": 20,
+          "comparisons": 21,
           "known": true
         }
       },
@@ -40404,9 +40808,9 @@
         "history": []
       },
       "army": {
-        "weight": 4699,
+        "weight": 4701,
         "with_potions": 5291,
-        "updated": "2026-12-02 12:02",
+        "updated": "2026-12-03 21:37",
         "color": "rgb(247,30,124)",
         "potion_color": "rgb(225,25,139)"
       },
@@ -40416,7 +40820,7 @@
       "active": true,
       "town_hall": 15,
       "league": 0,
-      "days": 24,
+      "days": 25,
       "first_seen": "2026-11-08",
       "stats": {
         "CW": {
@@ -40444,6 +40848,13 @@
       },
       "wars": [],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 15,
+          "league": "Unranked",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-02",
           "town_hall": 15,
@@ -40905,7 +41316,7 @@
         },
         "donations": {
           "changes": 6,
-          "comparisons": 14,
+          "comparisons": 15,
           "known": true
         }
       },
@@ -40932,11 +41343,11 @@
         "history": []
       },
       "army": {
-        "weight": 2458,
-        "with_potions": 5269,
-        "updated": "2026-12-02 12:02",
-        "color": "rgb(255,167,201)",
-        "potion_color": "rgb(225,25,139)"
+        "weight": 2478,
+        "with_potions": 5329,
+        "updated": "2026-12-03 21:37",
+        "color": "rgb(255,166,201)",
+        "potion_color": "rgb(223,25,140)"
       },
       "role": "member",
       "slug": "132e9dd279d8fedf",
@@ -40944,7 +41355,7 @@
       "active": true,
       "town_hall": 16,
       "league": 20,
-      "days": 17,
+      "days": 19,
       "first_seen": "2026-11-14",
       "stats": {
         "CW": {
@@ -41071,6 +41482,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 16,
+          "league": "Golem League 20",
+          "donated": 0,
+          "received": 7
+        },
         {
           "date": "2026-12-02",
           "town_hall": 16,
@@ -41208,8 +41626,8 @@
           "total": 1
         },
         "donations": {
-          "changes": 9,
-          "comparisons": 12,
+          "changes": 10,
+          "comparisons": 13,
           "known": true
         }
       },
@@ -41245,10 +41663,10 @@
         ]
       },
       "army": {
-        "weight": 3900,
-        "with_potions": 4376,
-        "updated": "2026-12-02 12:02",
-        "color": "rgb(255,71,143)",
+        "weight": 3908,
+        "with_potions": 4384,
+        "updated": "2026-12-03 21:37",
+        "color": "rgb(255,70,143)",
         "potion_color": "rgb(255,39,124)"
       },
       "role": "coLeader",
@@ -41257,7 +41675,7 @@
       "active": true,
       "town_hall": 14,
       "league": 17,
-      "days": 17,
+      "days": 19,
       "first_seen": "2026-11-14",
       "stats": {
         "CW": {
@@ -41285,12 +41703,12 @@
       },
       "wars": [
         {
-          "war_id": "0d15a1efe2d3bfcd",
+          "war_id": "d0dd1ebde2a8f509",
           "kind": "CWL",
-          "end": "2026-12-03T22:45:00+03:00",
+          "end": "2026-12-04T22:49:11+03:00",
           "month": "2026-12",
-          "date_label": "2026-12-03",
-          "opponent": "Bangil.zone",
+          "date_label": "2026-12-04",
+          "opponent": "The Legends",
           "state": "preparation",
           "ended": false,
           "attacks": 0,
@@ -41298,6 +41716,31 @@
           "stars": 0,
           "clan_stars": 0,
           "attack_rows": []
+        },
+        {
+          "war_id": "0d15a1efe2d3bfcd",
+          "kind": "CWL",
+          "end": "2026-12-03T22:45:00+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-03",
+          "opponent": "Bangil.zone",
+          "state": "inWar",
+          "ended": false,
+          "attacks": 1,
+          "allowed": 1,
+          "stars": 3,
+          "clan_stars": 3,
+          "attack_rows": [
+            {
+              "stars": 3,
+              "destruction": 100.0,
+              "own_th": 14,
+              "target_th": 15,
+              "target_name": "Skull_Boy.id",
+              "contribution": 3,
+              "mirror": 1
+            }
+          ]
         },
         {
           "war_id": "366d3b7b9a096693",
@@ -41574,6 +42017,13 @@
       ],
       "development": [
         {
+          "date": "2026-12-03",
+          "town_hall": 14,
+          "league": "Witch League 17",
+          "donated": 171,
+          "received": 48
+        },
+        {
           "date": "2026-12-02",
           "town_hall": 14,
           "league": "Witch League 17",
@@ -41711,7 +42161,7 @@
         },
         "donations": {
           "changes": 8,
-          "comparisons": 14,
+          "comparisons": 15,
           "known": true
         }
       },
@@ -41749,7 +42199,7 @@
       "army": {
         "weight": 2403,
         "with_potions": 3916,
-        "updated": "2026-12-02 12:02",
+        "updated": "2026-12-03 21:37",
         "color": "rgb(255,171,204)",
         "potion_color": "rgb(255,70,143)"
       },
@@ -41759,7 +42209,7 @@
       "active": true,
       "town_hall": 14,
       "league": 14,
-      "days": 17,
+      "days": 19,
       "first_seen": "2026-11-14",
       "stats": {
         "CW": {
@@ -41837,6 +42287,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 14,
+          "league": "Valkyrie League 14",
+          "donated": 9,
+          "received": 0
+        },
         {
           "date": "2026-12-02",
           "town_hall": 14,
@@ -41975,7 +42432,7 @@
         },
         "donations": {
           "changes": 11,
-          "comparisons": 14,
+          "comparisons": 15,
           "known": true
         }
       },
@@ -42026,9 +42483,9 @@
         ]
       },
       "army": {
-        "weight": 2544,
+        "weight": 2546,
         "with_potions": 3091,
-        "updated": "2026-12-02 12:02",
+        "updated": "2026-12-03 21:37",
         "color": "rgb(255,161,198)",
         "potion_color": "rgb(255,125,176)"
       },
@@ -42038,7 +42495,7 @@
       "active": true,
       "town_hall": 12,
       "league": 10,
-      "days": 17,
+      "days": 19,
       "first_seen": "2026-11-14",
       "stats": {
         "CW": {
@@ -42175,6 +42632,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 12,
+          "league": "Wizard League 10",
+          "donated": 96,
+          "received": 0
+        },
         {
           "date": "2026-12-02",
           "town_hall": 12,
@@ -42313,7 +42777,7 @@
         },
         "donations": {
           "changes": 0,
-          "comparisons": 15,
+          "comparisons": 16,
           "known": true
         }
       },
@@ -42340,10 +42804,10 @@
         "history": []
       },
       "army": {
-        "weight": 1620,
+        "weight": 1622,
         "with_potions": 1796,
-        "updated": "2026-12-02 12:02",
-        "color": "rgb(255,223,235)",
+        "updated": "2026-12-03 21:37",
+        "color": "rgb(255,222,235)",
         "potion_color": "rgb(255,211,228)"
       },
       "role": "coLeader",
@@ -42352,7 +42816,7 @@
       "active": true,
       "town_hall": 10,
       "league": 8,
-      "days": 17,
+      "days": 19,
       "first_seen": "2026-11-14",
       "stats": {
         "CW": {
@@ -42619,6 +43083,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 10,
+          "league": "Archer League 8",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-02",
           "town_hall": 10,
@@ -43269,7 +43740,7 @@
         },
         "donations": {
           "changes": 0,
-          "comparisons": 10,
+          "comparisons": 11,
           "known": true
         }
       },
@@ -43298,7 +43769,7 @@
       "army": {
         "weight": 3276,
         "with_potions": 3718,
-        "updated": "2026-12-02 12:02",
+        "updated": "2026-12-03 21:37",
         "color": "rgb(255,112,168)",
         "potion_color": "rgb(255,83,151)"
       },
@@ -43308,7 +43779,7 @@
       "active": true,
       "town_hall": 13,
       "league": 13,
-      "days": 12,
+      "days": 13,
       "first_seen": "2026-11-20",
       "stats": {
         "CW": {
@@ -43336,6 +43807,13 @@
       },
       "wars": [],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 13,
+          "league": "Valkyrie League 13",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-02",
           "town_hall": 13,
@@ -43552,7 +44030,7 @@
         },
         "donations": {
           "changes": 2,
-          "comparisons": 9,
+          "comparisons": 10,
           "known": true
         }
       },
@@ -43581,7 +44059,7 @@
       "army": {
         "weight": 598,
         "with_potions": 2812,
-        "updated": "2026-12-02 12:02",
+        "updated": "2026-12-03 21:37",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,143,187)"
       },
@@ -43591,7 +44069,7 @@
       "active": true,
       "town_hall": 13,
       "league": 11,
-      "days": 12,
+      "days": 13,
       "first_seen": "2026-11-20",
       "stats": {
         "CW": {
@@ -43695,6 +44173,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 13,
+          "league": "Wizard League 11",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-02",
           "town_hall": 13,
@@ -43936,7 +44421,7 @@
         },
         "donations": {
           "changes": 1,
-          "comparisons": 7,
+          "comparisons": 8,
           "known": true
         }
       },
@@ -43970,7 +44455,7 @@
       "army": {
         "weight": 4485,
         "with_potions": 5291,
-        "updated": "2026-12-02 12:02",
+        "updated": "2026-12-03 21:37",
         "color": "rgb(255,32,120)",
         "potion_color": "rgb(225,25,139)"
       },
@@ -43980,7 +44465,7 @@
       "active": true,
       "town_hall": 15,
       "league": 22,
-      "days": 9,
+      "days": 10,
       "first_seen": "2026-11-23",
       "stats": {
         "CW": {
@@ -44024,6 +44509,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 15,
+          "league": "P.E.K.K.A League 22",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-02",
           "town_hall": 15,
@@ -44112,8 +44604,8 @@
           "total": 0
         },
         "donations": {
-          "changes": 5,
-          "comparisons": 7,
+          "changes": 6,
+          "comparisons": 8,
           "known": true
         }
       },
@@ -44160,10 +44652,10 @@
         ]
       },
       "army": {
-        "weight": 3006,
-        "with_potions": 4062,
-        "updated": "2026-12-02 12:02",
-        "color": "rgb(255,130,179)",
+        "weight": 3045,
+        "with_potions": 4066,
+        "updated": "2026-12-03 21:37",
+        "color": "rgb(255,128,178)",
         "potion_color": "rgb(255,60,137)"
       },
       "role": "admin",
@@ -44172,7 +44664,7 @@
       "active": true,
       "town_hall": 14,
       "league": 12,
-      "days": 9,
+      "days": 10,
       "first_seen": "2026-11-23",
       "stats": {
         "CW": {
@@ -44200,12 +44692,12 @@
       },
       "wars": [
         {
-          "war_id": "0d15a1efe2d3bfcd",
+          "war_id": "d0dd1ebde2a8f509",
           "kind": "CWL",
-          "end": "2026-12-03T22:45:00+03:00",
+          "end": "2026-12-04T22:49:11+03:00",
           "month": "2026-12",
-          "date_label": "2026-12-03",
-          "opponent": "Bangil.zone",
+          "date_label": "2026-12-04",
+          "opponent": "The Legends",
           "state": "preparation",
           "ended": false,
           "attacks": 0,
@@ -44213,6 +44705,31 @@
           "stars": 0,
           "clan_stars": 0,
           "attack_rows": []
+        },
+        {
+          "war_id": "0d15a1efe2d3bfcd",
+          "kind": "CWL",
+          "end": "2026-12-03T22:45:00+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-03",
+          "opponent": "Bangil.zone",
+          "state": "inWar",
+          "ended": false,
+          "attacks": 1,
+          "allowed": 1,
+          "stars": 3,
+          "clan_stars": 3,
+          "attack_rows": [
+            {
+              "stars": 3,
+              "destruction": 100.0,
+              "own_th": 14,
+              "target_th": 14,
+              "target_name": "Zets``ID",
+              "contribution": 3,
+              "mirror": 0
+            }
+          ]
         },
         {
           "war_id": "d29c2be9ab5d6a8f",
@@ -44284,6 +44801,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 14,
+          "league": "Wizard League 12",
+          "donated": 32,
+          "received": 231
+        },
         {
           "date": "2026-12-02",
           "town_hall": 14,
@@ -44581,8 +45105,8 @@
         },
         "donations": {
           "changes": 0,
-          "comparisons": 6,
-          "known": false
+          "comparisons": 7,
+          "known": true
         }
       },
       "games": {
@@ -44606,7 +45130,7 @@
       "army": {
         "weight": 2857,
         "with_potions": 3702,
-        "updated": "2026-12-02 12:02",
+        "updated": "2026-12-03 21:37",
         "color": "rgb(255,140,185)",
         "potion_color": "rgb(255,84,151)"
       },
@@ -44616,7 +45140,7 @@
       "active": true,
       "town_hall": 13,
       "league": 15,
-      "days": 6,
+      "days": 7,
       "first_seen": "2026-11-26",
       "stats": {
         "CW": {
@@ -44644,6 +45168,13 @@
       },
       "wars": [],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 13,
+          "league": "Valkyrie League 15",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-02",
           "town_hall": 13,
@@ -44804,7 +45335,7 @@
         },
         "donations": {
           "changes": 1,
-          "comparisons": 4,
+          "comparisons": 5,
           "known": false
         }
       },
@@ -44829,7 +45360,7 @@
       "army": {
         "weight": 3618,
         "with_potions": 3834,
-        "updated": "2026-12-02 12:02",
+        "updated": "2026-12-03 21:37",
         "color": "rgb(255,90,155)",
         "potion_color": "rgb(255,75,146)"
       },
@@ -44839,7 +45370,7 @@
       "active": true,
       "town_hall": 13,
       "league": 13,
-      "days": 5,
+      "days": 6,
       "first_seen": "2026-11-27",
       "stats": {
         "CW": {
@@ -44867,6 +45398,13 @@
       },
       "wars": [],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 13,
+          "league": "Valkyrie League 13",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-02",
           "town_hall": 13,
@@ -44935,7 +45473,7 @@
         },
         "donations": {
           "changes": 1,
-          "comparisons": 5,
+          "comparisons": 6,
           "known": false
         }
       },
@@ -44974,10 +45512,10 @@
         ]
       },
       "army": {
-        "weight": 2624,
+        "weight": 2639,
         "with_potions": 3586,
-        "updated": "2026-12-02 12:02",
-        "color": "rgb(255,156,195)",
+        "updated": "2026-12-03 21:37",
+        "color": "rgb(255,155,194)",
         "potion_color": "rgb(255,92,156)"
       },
       "role": "admin",
@@ -44986,7 +45524,7 @@
       "active": true,
       "town_hall": 13,
       "league": 12,
-      "days": 5,
+      "days": 6,
       "first_seen": "2026-11-27",
       "stats": {
         "CW": {
@@ -45014,6 +45552,13 @@
       },
       "wars": [],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 13,
+          "league": "Wizard League 12",
+          "donated": 30,
+          "received": 0
+        },
         {
           "date": "2026-12-02",
           "town_hall": 13,
@@ -45269,7 +45814,7 @@
         },
         "donations": {
           "changes": 0,
-          "comparisons": 4,
+          "comparisons": 5,
           "known": false
         }
       },
@@ -45294,7 +45839,7 @@
       "army": {
         "weight": 3081,
         "with_potions": 3546,
-        "updated": "2026-12-02 12:02",
+        "updated": "2026-12-03 21:37",
         "color": "rgb(255,125,176)",
         "potion_color": "rgb(255,95,158)"
       },
@@ -45304,7 +45849,7 @@
       "active": true,
       "town_hall": 13,
       "league": 0,
-      "days": 3,
+      "days": 5,
       "first_seen": "2026-11-28",
       "stats": {
         "CW": {
@@ -45332,6 +45877,13 @@
       },
       "wars": [],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 13,
+          "league": "Unranked",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-02",
           "town_hall": 13,
@@ -45393,7 +45945,7 @@
         },
         "donations": {
           "changes": 0,
-          "comparisons": 3,
+          "comparisons": 4,
           "known": false
         }
       },
@@ -45418,7 +45970,7 @@
       "army": {
         "weight": 3523,
         "with_potions": 3748,
-        "updated": "2026-12-02 12:02",
+        "updated": "2026-12-03 21:37",
         "color": "rgb(255,96,159)",
         "potion_color": "rgb(255,81,149)"
       },
@@ -45428,7 +45980,7 @@
       "active": true,
       "town_hall": 13,
       "league": 0,
-      "days": 3,
+      "days": 5,
       "first_seen": "2026-11-28",
       "stats": {
         "CW": {
@@ -45456,6 +46008,13 @@
       },
       "wars": [],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 13,
+          "league": "Unranked",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-02",
           "town_hall": 13,
@@ -45517,7 +46076,7 @@
         },
         "donations": {
           "changes": 0,
-          "comparisons": 1,
+          "comparisons": 2,
           "known": false
         }
       },
@@ -45542,7 +46101,7 @@
       "army": {
         "weight": 3479,
         "with_potions": 3798,
-        "updated": "2026-12-02 12:02",
+        "updated": "2026-12-03 21:37",
         "color": "rgb(255,99,160)",
         "potion_color": "rgb(255,78,147)"
       },
@@ -45552,7 +46111,7 @@
       "active": true,
       "town_hall": 13,
       "league": 11,
-      "days": 0,
+      "days": 2,
       "first_seen": "2026-12-01",
       "stats": {
         "CW": {
@@ -45580,12 +46139,12 @@
       },
       "wars": [
         {
-          "war_id": "0d15a1efe2d3bfcd",
+          "war_id": "d0dd1ebde2a8f509",
           "kind": "CWL",
-          "end": "2026-12-03T22:45:00+03:00",
+          "end": "2026-12-04T22:49:11+03:00",
           "month": "2026-12",
-          "date_label": "2026-12-03",
-          "opponent": "Bangil.zone",
+          "date_label": "2026-12-04",
+          "opponent": "The Legends",
           "state": "preparation",
           "ended": false,
           "attacks": 0,
@@ -45593,9 +46152,41 @@
           "stars": 0,
           "clan_stars": 0,
           "attack_rows": []
+        },
+        {
+          "war_id": "0d15a1efe2d3bfcd",
+          "kind": "CWL",
+          "end": "2026-12-03T22:45:00+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-03",
+          "opponent": "Bangil.zone",
+          "state": "inWar",
+          "ended": false,
+          "attacks": 1,
+          "allowed": 1,
+          "stars": 3,
+          "clan_stars": 3,
+          "attack_rows": [
+            {
+              "stars": 3,
+              "destruction": 100.0,
+              "own_th": 13,
+              "target_th": 13,
+              "target_name": "mas.afif",
+              "contribution": 3,
+              "mirror": 0
+            }
+          ]
         }
       ],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 13,
+          "league": "Wizard League 11",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-02",
           "town_hall": 13,
@@ -45635,8 +46226,8 @@
           "total": 0
         },
         "donations": {
-          "changes": 0,
-          "comparisons": 1,
+          "changes": 1,
+          "comparisons": 2,
           "known": false
         }
       },
@@ -45661,7 +46252,7 @@
       "army": {
         "weight": 4554,
         "with_potions": 5303,
-        "updated": "2026-12-02 12:02",
+        "updated": "2026-12-03 21:37",
         "color": "rgb(253,31,120)",
         "potion_color": "rgb(224,25,139)"
       },
@@ -45671,7 +46262,7 @@
       "active": true,
       "town_hall": 15,
       "league": 0,
-      "days": 0,
+      "days": 2,
       "first_seen": "2026-12-01",
       "stats": {
         "CW": {
@@ -45699,12 +46290,12 @@
       },
       "wars": [
         {
-          "war_id": "0d15a1efe2d3bfcd",
+          "war_id": "d0dd1ebde2a8f509",
           "kind": "CWL",
-          "end": "2026-12-03T22:45:00+03:00",
+          "end": "2026-12-04T22:49:11+03:00",
           "month": "2026-12",
-          "date_label": "2026-12-03",
-          "opponent": "Bangil.zone",
+          "date_label": "2026-12-04",
+          "opponent": "The Legends",
           "state": "preparation",
           "ended": false,
           "attacks": 0,
@@ -45712,9 +46303,41 @@
           "stars": 0,
           "clan_stars": 0,
           "attack_rows": []
+        },
+        {
+          "war_id": "0d15a1efe2d3bfcd",
+          "kind": "CWL",
+          "end": "2026-12-03T22:45:00+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-03",
+          "opponent": "Bangil.zone",
+          "state": "inWar",
+          "ended": false,
+          "attacks": 1,
+          "allowed": 1,
+          "stars": 2,
+          "clan_stars": 2,
+          "attack_rows": [
+            {
+              "stars": 2,
+              "destruction": 80.0,
+              "own_th": 15,
+              "target_th": 18,
+              "target_name": "Agnas",
+              "contribution": 2,
+              "mirror": 0
+            }
+          ]
         }
       ],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 15,
+          "league": "Unranked",
+          "donated": 158,
+          "received": 0
+        },
         {
           "date": "2026-12-02",
           "town_hall": 15,
@@ -45755,7 +46378,7 @@
         },
         "donations": {
           "changes": 0,
-          "comparisons": 1,
+          "comparisons": 2,
           "known": false
         }
       },
@@ -45780,7 +46403,7 @@
       "army": {
         "weight": 3702,
         "with_potions": 4432,
-        "updated": "2026-12-02 12:02",
+        "updated": "2026-12-03 21:37",
         "color": "rgb(255,84,151)",
         "potion_color": "rgb(255,36,122)"
       },
@@ -45790,7 +46413,7 @@
       "active": true,
       "town_hall": 14,
       "league": 0,
-      "days": 0,
+      "days": 2,
       "first_seen": "2026-12-01",
       "stats": {
         "CW": {
@@ -45818,12 +46441,12 @@
       },
       "wars": [
         {
-          "war_id": "0d15a1efe2d3bfcd",
+          "war_id": "d0dd1ebde2a8f509",
           "kind": "CWL",
-          "end": "2026-12-03T22:45:00+03:00",
+          "end": "2026-12-04T22:49:11+03:00",
           "month": "2026-12",
-          "date_label": "2026-12-03",
-          "opponent": "Bangil.zone",
+          "date_label": "2026-12-04",
+          "opponent": "The Legends",
           "state": "preparation",
           "ended": false,
           "attacks": 0,
@@ -45831,9 +46454,41 @@
           "stars": 0,
           "clan_stars": 0,
           "attack_rows": []
+        },
+        {
+          "war_id": "0d15a1efe2d3bfcd",
+          "kind": "CWL",
+          "end": "2026-12-03T22:45:00+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-03",
+          "opponent": "Bangil.zone",
+          "state": "inWar",
+          "ended": false,
+          "attacks": 1,
+          "allowed": 1,
+          "stars": 2,
+          "clan_stars": 2,
+          "attack_rows": [
+            {
+              "stars": 2,
+              "destruction": 51.0,
+              "own_th": 14,
+              "target_th": 17,
+              "target_name": "Rydwnz!!",
+              "contribution": 2,
+              "mirror": 0
+            }
+          ]
         }
       ],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 14,
+          "league": "Unranked",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-02",
           "town_hall": 14,
@@ -45874,7 +46529,7 @@
         },
         "donations": {
           "changes": 0,
-          "comparisons": 1,
+          "comparisons": 2,
           "known": false
         }
       },
@@ -45899,7 +46554,7 @@
       "army": {
         "weight": 3374,
         "with_potions": 3786,
-        "updated": "2026-12-02 12:02",
+        "updated": "2026-12-03 21:37",
         "color": "rgb(255,106,165)",
         "potion_color": "rgb(255,79,148)"
       },
@@ -45909,7 +46564,7 @@
       "active": true,
       "town_hall": 13,
       "league": 0,
-      "days": 0,
+      "days": 2,
       "first_seen": "2026-12-01",
       "stats": {
         "CW": {
@@ -45937,12 +46592,12 @@
       },
       "wars": [
         {
-          "war_id": "0d15a1efe2d3bfcd",
+          "war_id": "d0dd1ebde2a8f509",
           "kind": "CWL",
-          "end": "2026-12-03T22:45:00+03:00",
+          "end": "2026-12-04T22:49:11+03:00",
           "month": "2026-12",
-          "date_label": "2026-12-03",
-          "opponent": "Bangil.zone",
+          "date_label": "2026-12-04",
+          "opponent": "The Legends",
           "state": "preparation",
           "ended": false,
           "attacks": 0,
@@ -45950,9 +46605,41 @@
           "stars": 0,
           "clan_stars": 0,
           "attack_rows": []
+        },
+        {
+          "war_id": "0d15a1efe2d3bfcd",
+          "kind": "CWL",
+          "end": "2026-12-03T22:45:00+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-03",
+          "opponent": "Bangil.zone",
+          "state": "inWar",
+          "ended": false,
+          "attacks": 1,
+          "allowed": 1,
+          "stars": 3,
+          "clan_stars": 3,
+          "attack_rows": [
+            {
+              "stars": 3,
+              "destruction": 100.0,
+              "own_th": 13,
+              "target_th": 13,
+              "target_name": "X E O N",
+              "contribution": 3,
+              "mirror": 0
+            }
+          ]
         }
       ],
       "development": [
+        {
+          "date": "2026-12-03",
+          "town_hall": 13,
+          "league": "Unranked",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-02",
           "town_hall": 13,
