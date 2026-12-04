@@ -1,15 +1,20 @@
 {
   "season": "2026-12-01",
-  "collected_at": "2026-12-03T21:42:08+03:00",
+  "collected_at": "2026-12-04T18:43:02+03:00",
   "columns": [
     {
       "own": true,
       "day": null,
       "name": "Blushing snow",
-      "total_stars": 40,
+      "total_stars": 77,
       "played": false,
       "state": "roster",
       "members": [
+        {
+          "th": 15,
+          "stars": null,
+          "name": "Soldat09"
+        },
         {
           "th": 15,
           "stars": null,
@@ -79,20 +84,15 @@
           "th": 11,
           "stars": null,
           "name": "DarK_Knight"
-        },
-        {
-          "th": 10,
-          "stars": null,
-          "name": "маугли"
         }
       ]
     },
     {
       "day": 1,
       "name": "Bangil.zone",
-      "total_stars": 1,
+      "total_stars": 8,
       "played": true,
-      "state": "inWar",
+      "state": "warEnded",
       "members": [
         {
           "th": 18,
@@ -159,78 +159,78 @@
     {
       "day": 2,
       "name": "The Legends",
-      "total_stars": 44,
-      "played": false,
-      "state": "preparation",
+      "total_stars": 78,
+      "played": true,
+      "state": "inWar",
       "members": [
         {
           "th": 17,
-          "stars": null
+          "stars": 2
         },
         {
           "th": 17,
-          "stars": null
+          "stars": 2
         },
         {
           "th": 17,
-          "stars": null
+          "stars": 0
         },
         {
           "th": 17,
-          "stars": null
+          "stars": 0
         },
         {
           "th": 18,
-          "stars": null
+          "stars": 0
         },
         {
           "th": 16,
-          "stars": null
+          "stars": 2
         },
         {
           "th": 17,
-          "stars": null
+          "stars": 2
         },
         {
           "th": 15,
-          "stars": null
+          "stars": 2
         },
         {
           "th": 15,
-          "stars": null
+          "stars": 2
         },
         {
           "th": 15,
-          "stars": null
+          "stars": 3
         },
         {
           "th": 13,
-          "stars": null
+          "stars": 3
         },
         {
           "th": 13,
-          "stars": null
+          "stars": 3
         },
         {
           "th": 13,
-          "stars": null
+          "stars": 3
         },
         {
           "th": 13,
-          "stars": null
+          "stars": 1
         },
         {
           "th": 12,
-          "stars": null
+          "stars": 2
         }
       ]
     },
     {
-      "day": null,
+      "day": 3,
       "name": "DOOMS~WORRIRS",
-      "total_stars": 16,
+      "total_stars": 38,
       "played": false,
-      "state": "unknown",
+      "state": "preparation",
       "members": [
         {
           "th": 15,
@@ -297,7 +297,7 @@
     {
       "day": null,
       "name": "sadat",
-      "total_stars": 8,
+      "total_stars": 50,
       "played": false,
       "state": "unknown",
       "members": [
@@ -358,7 +358,7 @@
           "stars": null
         },
         {
-          "th": 10,
+          "th": 8,
           "stars": null
         }
       ]
@@ -366,7 +366,7 @@
     {
       "day": null,
       "name": "PNF",
-      "total_stars": 18,
+      "total_stars": 42,
       "played": false,
       "state": "unknown",
       "members": [
@@ -403,15 +403,7 @@
           "stars": null
         },
         {
-          "th": 13,
-          "stars": null
-        },
-        {
-          "th": 13,
-          "stars": null
-        },
-        {
-          "th": 13,
+          "th": 12,
           "stars": null
         },
         {
@@ -427,6 +419,14 @@
           "stars": null
         },
         {
+          "th": 11,
+          "stars": null
+        },
+        {
+          "th": 11,
+          "stars": null
+        },
+        {
           "th": 9,
           "stars": null
         }
@@ -435,7 +435,7 @@
     {
       "day": null,
       "name": "LEGENDARIOS",
-      "total_stars": 21,
+      "total_stars": 46,
       "played": false,
       "state": "unknown",
       "members": [
@@ -504,7 +504,7 @@
     {
       "day": null,
       "name": "Ciruela",
-      "total_stars": 8,
+      "total_stars": 34,
       "played": false,
       "state": "unknown",
       "members": [
