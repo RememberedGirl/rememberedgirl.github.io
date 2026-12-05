@@ -1,7 +1,7 @@
 {
   "version": 1,
   "clan_name": "Blushing snow",
-  "generated": "05.12.2026, 02:58 МСК",
+  "generated": "05.12.2026, 13:42 МСК",
   "season": "2026-12",
   "players": [
     {
@@ -1256,7 +1256,7 @@
         },
         "donations": {
           "changes": 5,
-          "comparisons": 14,
+          "comparisons": 13,
           "known": true
         }
       },
@@ -3000,15 +3000,15 @@
       "removal": {
         "CWL": {
           "missed": 2,
-          "total": 6
+          "total": 5
         },
         "CW": {
           "missed": 0,
           "total": 0
         },
         "average": {
-          "value": 1.5,
-          "attacks": 4
+          "value": 2.0,
+          "attacks": 3
         },
         "raids": {
           "missed": 2,
@@ -3019,7 +3019,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 5,
+          "changes": 4,
           "comparisons": 25,
           "known": true
         }
@@ -3074,7 +3074,7 @@
       "army": {
         "weight": 1312,
         "with_potions": 2226,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,243,248)",
         "potion_color": "rgb(255,182,211)"
       },
@@ -3700,15 +3700,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 8
+          "total": 7
         },
         "CW": {
           "missed": 0,
           "total": 7
         },
         "average": {
-          "value": 2.590909090909091,
-          "attacks": 22
+          "value": 2.619047619047619,
+          "attacks": 21
         },
         "raids": {
           "missed": 4,
@@ -3747,9 +3747,9 @@
         "history": []
       },
       "army": {
-        "weight": 1164,
-        "with_potions": 2622,
-        "updated": "2026-12-05 00:07",
+        "weight": 1166,
+        "with_potions": 2624,
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,253,254)",
         "potion_color": "rgb(255,156,195)"
       },
@@ -3810,11 +3810,21 @@
           "opponent": "DOOMS~WORRIRS",
           "state": "inWar",
           "ended": false,
-          "attacks": 0,
+          "attacks": 1,
           "allowed": 1,
-          "stars": 0,
-          "clan_stars": 0,
-          "attack_rows": []
+          "stars": 3,
+          "clan_stars": 3,
+          "attack_rows": [
+            {
+              "stars": 3,
+              "destruction": 100.0,
+              "own_th": 13,
+              "target_th": 11,
+              "target_name": "mohit",
+              "contribution": 3,
+              "mirror": 0
+            }
+          ]
         },
         {
           "war_id": "d0dd1ebde2a8f509",
@@ -4489,7 +4499,7 @@
           "date": "2026-12-05",
           "town_hall": 13,
           "league": "Wizard League 11",
-          "donated": 0,
+          "donated": 108,
           "received": 0
         },
         {
@@ -4832,25 +4842,25 @@
         ]
       },
       "raids": {
-        "total_loot": 37901,
-        "total_attacks": 30,
+        "total_loot": 45978,
+        "total_attacks": 35,
         "count": 6,
         "latest": {
           "start": "2026-12-04T10:00:00+03:00",
           "end": "2026-12-07T10:00:00+03:00",
           "date_label": "2026-12-04",
-          "attacks": 1,
-          "loot": 1590,
-          "allowed": 5
+          "attacks": 6,
+          "loot": 9667,
+          "allowed": 6
         },
         "history": [
           {
             "start": "2026-12-04T10:00:00+03:00",
             "end": "2026-12-07T10:00:00+03:00",
             "date_label": "2026-12-04",
-            "attacks": 1,
-            "loot": 1590,
-            "allowed": 5
+            "attacks": 6,
+            "loot": 9667,
+            "allowed": 6
           },
           {
             "start": "2026-11-27T10:00:00+03:00",
@@ -4895,9 +4905,9 @@
         ]
       },
       "army": {
-        "weight": 978,
+        "weight": 988,
         "with_potions": 1806,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,210,228)"
       },
@@ -5226,7 +5236,7 @@
           "town_hall": 11,
           "league": "Barbarian League 6",
           "donated": 0,
-          "received": 168
+          "received": 198
         },
         {
           "date": "2026-12-04",
@@ -6249,7 +6259,7 @@
       "army": {
         "weight": 1060,
         "with_potions": 1816,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,210,227)"
       },
@@ -7577,8 +7587,8 @@
           "total": 0
         },
         "donations": {
-          "changes": 7,
-          "comparisons": 16,
+          "changes": 6,
+          "comparisons": 15,
           "known": true
         }
       },
@@ -8890,8 +8900,8 @@
     {
       "removal": {
         "CWL": {
-          "missed": 3,
-          "total": 4
+          "missed": 2,
+          "total": 3
         },
         "CW": {
           "missed": 0,
@@ -8910,8 +8920,8 @@
           "total": 0
         },
         "donations": {
-          "changes": 1,
-          "comparisons": 9,
+          "changes": 0,
+          "comparisons": 8,
           "known": true
         }
       },
@@ -10685,7 +10695,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 4,
+          "changes": 3,
           "comparisons": 24,
           "known": true
         }
@@ -10732,7 +10742,7 @@
       "army": {
         "weight": 1116,
         "with_potions": 1556,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,227,238)"
       },
@@ -12432,7 +12442,7 @@
         },
         "donations": {
           "changes": 9,
-          "comparisons": 15,
+          "comparisons": 14,
           "known": true
         }
       },
@@ -13433,15 +13443,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 8
+          "total": 7
         },
         "CW": {
           "missed": 0,
           "total": 10
         },
         "average": {
-          "value": 2.4642857142857144,
-          "attacks": 28
+          "value": 2.4814814814814814,
+          "attacks": 27
         },
         "raids": {
           "missed": 4,
@@ -13452,7 +13462,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 19,
+          "changes": 18,
           "comparisons": 21,
           "known": true
         }
@@ -13491,7 +13501,7 @@
       "army": {
         "weight": 1863,
         "with_potions": 3852,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,206,225)",
         "potion_color": "rgb(255,74,145)"
       },
@@ -15023,7 +15033,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 4,
+          "changes": 3,
           "comparisons": 25,
           "known": true
         }
@@ -15086,7 +15096,7 @@
       "army": {
         "weight": 922,
         "with_potions": 2170,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,186,213)"
       },
@@ -16320,7 +16330,7 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 6
+          "total": 5
         },
         "CW": {
           "missed": 0,
@@ -16328,7 +16338,7 @@
         },
         "average": {
           "value": 2.0,
-          "attacks": 12
+          "attacks": 11
         },
         "raids": {
           "missed": 3,
@@ -16339,8 +16349,8 @@
           "total": 0
         },
         "donations": {
-          "changes": 8,
-          "comparisons": 13,
+          "changes": 7,
+          "comparisons": 12,
           "known": true
         }
       },
@@ -17283,8 +17293,8 @@
     {
       "removal": {
         "CWL": {
-          "missed": 1,
-          "total": 2
+          "missed": 0,
+          "total": 1
         },
         "CW": {
           "missed": 0,
@@ -17304,7 +17314,7 @@
         },
         "donations": {
           "changes": 0,
-          "comparisons": 1,
+          "comparisons": 0,
           "known": false
         }
       },
@@ -17683,7 +17693,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 12,
+          "changes": 11,
           "comparisons": 25,
           "known": true
         }
@@ -17746,7 +17756,7 @@
       "army": {
         "weight": 1710,
         "with_potions": 1866,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,217,232)",
         "potion_color": "rgb(255,206,225)"
       },
@@ -17756,7 +17766,7 @@
       "active": true,
       "town_hall": 10,
       "league": 5,
-      "days": 45,
+      "days": 46,
       "first_seen": "2026-10-20",
       "stats": {
         "CW": {
@@ -18419,7 +18429,7 @@
       "removal": {
         "CWL": {
           "missed": 2,
-          "total": 6
+          "total": 5
         },
         "CW": {
           "missed": 0,
@@ -18427,7 +18437,7 @@
         },
         "average": {
           "value": 2.0,
-          "attacks": 4
+          "attacks": 3
         },
         "raids": {
           "missed": 3,
@@ -18438,7 +18448,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 10,
+          "changes": 9,
           "comparisons": 25,
           "known": true
         }
@@ -18485,7 +18495,7 @@
       "army": {
         "weight": 2161,
         "with_potions": 2857,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,187,213)",
         "potion_color": "rgb(255,140,185)"
       },
@@ -18495,7 +18505,7 @@
       "active": true,
       "town_hall": 12,
       "league": 8,
-      "days": 44,
+      "days": 45,
       "first_seen": "2026-10-21",
       "stats": {
         "CW": {
@@ -20639,7 +20649,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 3,
+          "changes": 2,
           "comparisons": 25,
           "known": true
         }
@@ -20717,7 +20727,7 @@
       "army": {
         "weight": 1524,
         "with_potions": 1824,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,229,239)",
         "potion_color": "rgb(255,209,227)"
       },
@@ -20727,7 +20737,7 @@
       "active": true,
       "town_hall": 10,
       "league": 8,
-      "days": 41,
+      "days": 42,
       "first_seen": "2026-10-24",
       "stats": {
         "CW": {
@@ -20778,11 +20788,21 @@
           "opponent": "DOOMS~WORRIRS",
           "state": "inWar",
           "ended": false,
-          "attacks": 0,
+          "attacks": 1,
           "allowed": 1,
-          "stars": 0,
-          "clan_stars": 0,
-          "attack_rows": []
+          "stars": 3,
+          "clan_stars": 3,
+          "attack_rows": [
+            {
+              "stars": 3,
+              "destruction": 100.0,
+              "own_th": 10,
+              "target_th": 10,
+              "target_name": "Harry 0007",
+              "contribution": 3,
+              "mirror": 0
+            }
+          ]
         },
         {
           "war_id": "366d3b7b9a096693",
@@ -22906,8 +22926,8 @@
           "total": 1
         },
         "donations": {
-          "changes": 8,
-          "comparisons": 9,
+          "changes": 9,
+          "comparisons": 10,
           "known": true
         }
       },
@@ -22934,11 +22954,11 @@
         "history": []
       },
       "army": {
-        "weight": 2228,
-        "with_potions": 5583,
-        "updated": "2026-12-05 00:07",
-        "color": "rgb(255,182,211)",
-        "potion_color": "rgb(213,23,147)"
+        "weight": 2235,
+        "with_potions": 5635,
+        "updated": "2026-12-05 13:40",
+        "color": "rgb(255,182,210)",
+        "potion_color": "rgb(211,23,148)"
       },
       "role": "leader",
       "slug": "2248e4ced2fd5d73",
@@ -22997,11 +23017,21 @@
           "opponent": "DOOMS~WORRIRS",
           "state": "inWar",
           "ended": false,
-          "attacks": 0,
+          "attacks": 1,
           "allowed": 1,
-          "stars": 0,
-          "clan_stars": 0,
-          "attack_rows": []
+          "stars": 3,
+          "clan_stars": 3,
+          "attack_rows": [
+            {
+              "stars": 3,
+              "destruction": 100.0,
+              "own_th": 16,
+              "target_th": 15,
+              "target_name": "Ak mandy",
+              "contribution": 3,
+              "mirror": 0
+            }
+          ]
         },
         {
           "war_id": "d0dd1ebde2a8f509",
@@ -23230,7 +23260,7 @@
           "town_hall": 16,
           "league": "Golem League 21",
           "donated": 0,
-          "received": 1
+          "received": 126
         },
         {
           "date": "2026-12-04",
@@ -23695,8 +23725,8 @@
     {
       "removal": {
         "CWL": {
-          "missed": 1,
-          "total": 6
+          "missed": 0,
+          "total": 5
         },
         "CW": {
           "missed": 1,
@@ -23715,7 +23745,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 10,
+          "changes": 9,
           "comparisons": 25,
           "known": true
         }
@@ -23762,7 +23792,7 @@
       "army": {
         "weight": 3156,
         "with_potions": 4536,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,120,173)",
         "potion_color": "rgb(254,31,120)"
       },
@@ -24457,7 +24487,7 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 6
+          "total": 5
         },
         "CW": {
           "missed": 1,
@@ -24465,7 +24495,7 @@
         },
         "average": {
           "value": 3.0,
-          "attacks": 6
+          "attacks": 5
         },
         "raids": {
           "missed": 1,
@@ -25052,7 +25082,7 @@
         },
         "donations": {
           "changes": 0,
-          "comparisons": 3,
+          "comparisons": 2,
           "known": false
         }
       },
@@ -25548,7 +25578,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 2,
+          "changes": 1,
           "comparisons": 25,
           "known": true
         }
@@ -25578,7 +25608,7 @@
       "army": {
         "weight": 3333,
         "with_potions": 3796,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,109,166)",
         "potion_color": "rgb(255,78,147)"
       },
@@ -26425,15 +26455,15 @@
       "removal": {
         "CWL": {
           "missed": 1,
-          "total": 7
+          "total": 6
         },
         "CW": {
           "missed": 0,
           "total": 0
         },
         "average": {
-          "value": 2.1666666666666665,
-          "attacks": 6
+          "value": 2.4,
+          "attacks": 5
         },
         "raids": {
           "missed": 3,
@@ -26444,8 +26474,8 @@
           "total": 1
         },
         "donations": {
-          "changes": 4,
-          "comparisons": 25,
+          "changes": 3,
+          "comparisons": 24,
           "known": true
         }
       },
@@ -27251,7 +27281,7 @@
         },
         "donations": {
           "changes": 19,
-          "comparisons": 24,
+          "comparisons": 25,
           "known": true
         }
       },
@@ -27328,7 +27358,7 @@
       "army": {
         "weight": 1803,
         "with_potions": 3903,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,210,228)",
         "potion_color": "rgb(255,71,143)"
       },
@@ -27338,7 +27368,7 @@
       "active": true,
       "town_hall": 15,
       "league": 17,
-      "days": 37,
+      "days": 38,
       "first_seen": "2026-10-28",
       "stats": {
         "CW": {
@@ -27903,15 +27933,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 8
+          "total": 7
         },
         "CW": {
           "missed": 0,
           "total": 9
         },
         "average": {
-          "value": 2.576923076923077,
-          "attacks": 26
+          "value": 2.56,
+          "attacks": 25
         },
         "raids": {
           "missed": 4,
@@ -27952,7 +27982,7 @@
       "army": {
         "weight": 1646,
         "with_potions": 4469,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,221,234)",
         "potion_color": "rgb(255,33,120)"
       },
@@ -27962,7 +27992,7 @@
       "active": true,
       "town_hall": 15,
       "league": 17,
-      "days": 37,
+      "days": 38,
       "first_seen": "2026-10-28",
       "stats": {
         "CW": {
@@ -28013,11 +28043,21 @@
           "opponent": "DOOMS~WORRIRS",
           "state": "inWar",
           "ended": false,
-          "attacks": 0,
+          "attacks": 1,
           "allowed": 1,
-          "stars": 0,
-          "clan_stars": 0,
-          "attack_rows": []
+          "stars": 2,
+          "clan_stars": 2,
+          "attack_rows": [
+            {
+              "stars": 2,
+              "destruction": 75.0,
+              "own_th": 15,
+              "target_th": 13,
+              "target_name": "kuranomi",
+              "contribution": 2,
+              "mirror": 0
+            }
+          ]
         },
         {
           "war_id": "d0dd1ebde2a8f509",
@@ -28590,8 +28630,8 @@
           "date": "2026-12-05",
           "town_hall": 15,
           "league": "Witch League 17",
-          "donated": 0,
-          "received": 0
+          "donated": 125,
+          "received": 78
         },
         {
           "date": "2026-12-04",
@@ -28830,15 +28870,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 6
+          "total": 5
         },
         "CW": {
           "missed": 0,
           "total": 5
         },
         "average": {
-          "value": 1.75,
-          "attacks": 16
+          "value": 1.8,
+          "attacks": 15
         },
         "raids": {
           "missed": 1,
@@ -28849,7 +28889,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 10,
+          "changes": 9,
           "comparisons": 25,
           "known": true
         }
@@ -28870,15 +28910,15 @@
         ]
       },
       "raids": {
-        "total_loot": 26258,
-        "total_attacks": 20,
+        "total_loot": 31883,
+        "total_attacks": 23,
         "count": 4,
         "latest": {
           "start": "2026-12-04T10:00:00+03:00",
           "end": "2026-12-07T10:00:00+03:00",
           "date_label": "2026-12-04",
-          "attacks": 3,
-          "loot": 5378,
+          "attacks": 6,
+          "loot": 11003,
           "allowed": 6
         },
         "history": [
@@ -28886,8 +28926,8 @@
             "start": "2026-12-04T10:00:00+03:00",
             "end": "2026-12-07T10:00:00+03:00",
             "date_label": "2026-12-04",
-            "attacks": 3,
-            "loot": 5378,
+            "attacks": 6,
+            "loot": 11003,
             "allowed": 6
           },
           {
@@ -28917,10 +28957,10 @@
         ]
       },
       "army": {
-        "weight": 1694,
+        "weight": 1704,
         "with_potions": 2412,
-        "updated": "2026-12-05 00:07",
-        "color": "rgb(255,218,232)",
+        "updated": "2026-12-05 13:40",
+        "color": "rgb(255,217,232)",
         "potion_color": "rgb(255,170,203)"
       },
       "role": "coLeader",
@@ -28929,7 +28969,7 @@
       "active": true,
       "town_hall": 11,
       "league": 8,
-      "days": 37,
+      "days": 38,
       "first_seen": "2026-10-28",
       "stats": {
         "CW": {
@@ -29601,7 +29641,7 @@
         },
         "donations": {
           "changes": 2,
-          "comparisons": 10,
+          "comparisons": 9,
           "known": true
         }
       },
@@ -29836,15 +29876,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 6
+          "total": 5
         },
         "CW": {
           "missed": 3,
           "total": 4
         },
         "average": {
-          "value": 2.142857142857143,
-          "attacks": 7
+          "value": 2.3333333333333335,
+          "attacks": 6
         },
         "raids": {
           "missed": 1,
@@ -29855,7 +29895,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 11,
+          "changes": 10,
           "comparisons": 25,
           "known": true
         }
@@ -29910,7 +29950,7 @@
       "army": {
         "weight": 2411,
         "with_potions": 2871,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,170,203)",
         "potion_color": "rgb(255,139,185)"
       },
@@ -29920,7 +29960,7 @@
       "active": true,
       "town_hall": 12,
       "league": 8,
-      "days": 37,
+      "days": 38,
       "first_seen": "2026-10-28",
       "stats": {
         "CW": {
@@ -30494,15 +30534,15 @@
       "removal": {
         "CWL": {
           "missed": 1,
-          "total": 6
+          "total": 5
         },
         "CW": {
           "missed": 2,
           "total": 2
         },
         "average": {
-          "value": 2.4,
-          "attacks": 5
+          "value": 2.5,
+          "attacks": 4
         },
         "raids": {
           "missed": 1,
@@ -30568,7 +30608,7 @@
       "army": {
         "weight": 3162,
         "with_potions": 4230,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,120,173)",
         "potion_color": "rgb(255,49,130)"
       },
@@ -31078,15 +31118,15 @@
       "removal": {
         "CWL": {
           "missed": 1,
-          "total": 6
+          "total": 5
         },
         "CW": {
           "missed": 0,
           "total": 3
         },
         "average": {
-          "value": 2.6363636363636362,
-          "attacks": 11
+          "value": 2.8,
+          "attacks": 10
         },
         "raids": {
           "missed": 4,
@@ -31097,7 +31137,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 13,
+          "changes": 12,
           "comparisons": 25,
           "known": true
         }
@@ -31127,7 +31167,7 @@
       "army": {
         "weight": 1642,
         "with_potions": 4445,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,221,234)",
         "potion_color": "rgb(255,35,121)"
       },
@@ -31711,15 +31751,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 8
+          "total": 7
         },
         "CW": {
           "missed": 0,
           "total": 0
         },
         "average": {
-          "value": 2.875,
-          "attacks": 8
+          "value": 2.857142857142857,
+          "attacks": 7
         },
         "raids": {
           "missed": 4,
@@ -31730,7 +31770,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 4,
+          "changes": 3,
           "comparisons": 25,
           "known": true
         }
@@ -31760,7 +31800,7 @@
       "army": {
         "weight": 3404,
         "with_potions": 3704,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,104,163)",
         "potion_color": "rgb(255,84,151)"
       },
@@ -32339,15 +32379,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 6
+          "total": 5
         },
         "CW": {
           "missed": 0,
           "total": 0
         },
         "average": {
-          "value": 2.5,
-          "attacks": 6
+          "value": 2.6,
+          "attacks": 5
         },
         "raids": {
           "missed": 3,
@@ -32359,7 +32399,7 @@
         },
         "donations": {
           "changes": 0,
-          "comparisons": 14,
+          "comparisons": 13,
           "known": true
         }
       },
@@ -32737,8 +32777,8 @@
     {
       "removal": {
         "CWL": {
-          "missed": 2,
-          "total": 5
+          "missed": 1,
+          "total": 4
         },
         "CW": {
           "missed": 2,
@@ -32757,7 +32797,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 13,
+          "changes": 12,
           "comparisons": 25,
           "known": true
         }
@@ -32787,7 +32827,7 @@
       "army": {
         "weight": 2837,
         "with_potions": 3342,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,142,186)",
         "potion_color": "rgb(255,108,166)"
       },
@@ -33212,15 +33252,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 6
+          "total": 5
         },
         "CW": {
           "missed": 2,
           "total": 2
         },
         "average": {
-          "value": 2.5,
-          "attacks": 6
+          "value": 2.8,
+          "attacks": 5
         },
         "raids": {
           "missed": 4,
@@ -33261,7 +33301,7 @@
       "army": {
         "weight": 1812,
         "with_potions": 1852,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,210,228)",
         "potion_color": "rgb(255,207,226)"
       },
@@ -33783,15 +33823,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 6
+          "total": 5
         },
         "CW": {
           "missed": 0,
           "total": 0
         },
         "average": {
-          "value": 2.3333333333333335,
-          "attacks": 6
+          "value": 2.6,
+          "attacks": 5
         },
         "raids": {
           "missed": 1,
@@ -33803,7 +33843,7 @@
         },
         "donations": {
           "changes": 0,
-          "comparisons": 3,
+          "comparisons": 2,
           "known": false
         }
       },
@@ -34172,8 +34212,8 @@
           "total": 0
         },
         "donations": {
-          "changes": 6,
-          "comparisons": 6,
+          "changes": 5,
+          "comparisons": 5,
           "known": false
         }
       },
@@ -34492,15 +34532,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 6
+          "total": 5
         },
         "CW": {
           "missed": 1,
           "total": 2
         },
         "average": {
-          "value": 2.375,
-          "attacks": 8
+          "value": 2.7142857142857144,
+          "attacks": 7
         },
         "raids": {
           "missed": 4,
@@ -34541,7 +34581,7 @@
       "army": {
         "weight": 1558,
         "with_potions": 2226,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,227,238)",
         "potion_color": "rgb(255,182,211)"
       },
@@ -35041,15 +35081,15 @@
       "removal": {
         "CWL": {
           "missed": 1,
-          "total": 5
+          "total": 4
         },
         "CW": {
           "missed": 0,
           "total": 1
         },
         "average": {
-          "value": 1.4,
-          "attacks": 5
+          "value": 1.75,
+          "attacks": 4
         },
         "raids": {
           "missed": 4,
@@ -35637,15 +35677,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 8
+          "total": 7
         },
         "CW": {
           "missed": 1,
           "total": 5
         },
         "average": {
-          "value": 2.466666666666667,
-          "attacks": 15
+          "value": 2.5,
+          "attacks": 14
         },
         "raids": {
           "missed": 4,
@@ -35686,7 +35726,7 @@
       "army": {
         "weight": 2422,
         "with_potions": 2422,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,169,203)",
         "potion_color": "rgb(255,169,203)"
       },
@@ -35747,11 +35787,21 @@
           "opponent": "DOOMS~WORRIRS",
           "state": "inWar",
           "ended": false,
-          "attacks": 0,
+          "attacks": 1,
           "allowed": 1,
-          "stars": 0,
-          "clan_stars": 0,
-          "attack_rows": []
+          "stars": 3,
+          "clan_stars": 3,
+          "attack_rows": [
+            {
+              "stars": 3,
+              "destruction": 100.0,
+              "own_th": 11,
+              "target_th": 10,
+              "target_name": "Durgesh Don",
+              "contribution": 3,
+              "mirror": 0
+            }
+          ]
         },
         {
           "war_id": "d0dd1ebde2a8f509",
@@ -36400,15 +36450,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 6
+          "total": 5
         },
         "CW": {
           "missed": 0,
           "total": 0
         },
         "average": {
-          "value": 2.3333333333333335,
-          "attacks": 6
+          "value": 2.8,
+          "attacks": 5
         },
         "raids": {
           "missed": 1,
@@ -36420,7 +36470,7 @@
         },
         "donations": {
           "changes": 1,
-          "comparisons": 4,
+          "comparisons": 3,
           "known": false
         }
       },
@@ -36770,15 +36820,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 6
+          "total": 5
         },
         "CW": {
           "missed": 0,
           "total": 2
         },
         "average": {
-          "value": 2.4444444444444446,
-          "attacks": 9
+          "value": 2.5,
+          "attacks": 8
         },
         "raids": {
           "missed": 3,
@@ -36789,8 +36839,8 @@
           "total": 0
         },
         "donations": {
-          "changes": 5,
-          "comparisons": 13,
+          "changes": 4,
+          "comparisons": 12,
           "known": true
         }
       },
@@ -37506,15 +37556,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 6
+          "total": 5
         },
         "CW": {
           "missed": 0,
           "total": 0
         },
         "average": {
-          "value": 1.8333333333333333,
-          "attacks": 6
+          "value": 2.2,
+          "attacks": 5
         },
         "raids": {
           "missed": 0,
@@ -37525,8 +37575,8 @@
           "total": 0
         },
         "donations": {
-          "changes": 5,
-          "comparisons": 5,
+          "changes": 4,
+          "comparisons": 4,
           "known": false
         }
       },
@@ -37844,7 +37894,7 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 6
+          "total": 5
         },
         "CW": {
           "missed": 0,
@@ -37852,7 +37902,7 @@
         },
         "average": {
           "value": 3.0,
-          "attacks": 14
+          "attacks": 13
         },
         "raids": {
           "missed": 2,
@@ -37863,8 +37913,8 @@
           "total": 0
         },
         "donations": {
-          "changes": 7,
-          "comparisons": 7,
+          "changes": 6,
+          "comparisons": 6,
           "known": true
         }
       },
@@ -38351,15 +38401,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 6
+          "total": 5
         },
         "CW": {
           "missed": 1,
           "total": 1
         },
         "average": {
-          "value": 2.5,
-          "attacks": 6
+          "value": 2.8,
+          "attacks": 5
         },
         "raids": {
           "missed": 3,
@@ -38370,8 +38420,8 @@
           "total": 0
         },
         "donations": {
-          "changes": 4,
-          "comparisons": 12,
+          "changes": 3,
+          "comparisons": 11,
           "known": true
         }
       },
@@ -38855,15 +38905,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 6
+          "total": 5
         },
         "CW": {
           "missed": 0,
           "total": 0
         },
         "average": {
-          "value": 2.5,
-          "attacks": 6
+          "value": 2.6,
+          "attacks": 5
         },
         "raids": {
           "missed": 1,
@@ -38874,8 +38924,8 @@
           "total": 0
         },
         "donations": {
-          "changes": 5,
-          "comparisons": 5,
+          "changes": 4,
+          "comparisons": 4,
           "known": false
         }
       },
@@ -39177,15 +39227,15 @@
       "removal": {
         "CWL": {
           "missed": 1,
-          "total": 6
+          "total": 5
         },
         "CW": {
           "missed": 0,
           "total": 0
         },
         "average": {
-          "value": 2.8,
-          "attacks": 5
+          "value": 2.75,
+          "attacks": 4
         },
         "raids": {
           "missed": 2,
@@ -39196,8 +39246,8 @@
           "total": 0
         },
         "donations": {
-          "changes": 4,
-          "comparisons": 18,
+          "changes": 3,
+          "comparisons": 17,
           "known": true
         }
       },
@@ -39702,8 +39752,8 @@
           "total": 0
         },
         "donations": {
-          "changes": 10,
-          "comparisons": 13,
+          "changes": 9,
+          "comparisons": 12,
           "known": true
         }
       },
@@ -39998,8 +40048,8 @@
           "total": 0
         },
         "donations": {
-          "changes": 8,
-          "comparisons": 15,
+          "changes": 7,
+          "comparisons": 14,
           "known": true
         }
       },
@@ -40293,7 +40343,7 @@
         },
         "donations": {
           "changes": 0,
-          "comparisons": 9,
+          "comparisons": 8,
           "known": true
         }
       },
@@ -40460,7 +40510,7 @@
         },
         "donations": {
           "changes": 0,
-          "comparisons": 14,
+          "comparisons": 13,
           "known": true
         }
       },
@@ -40663,8 +40713,8 @@
           "total": 0
         },
         "donations": {
-          "changes": 2,
-          "comparisons": 3,
+          "changes": 1,
+          "comparisons": 2,
           "known": false
         }
       },
@@ -40774,8 +40824,8 @@
           "total": 0
         },
         "donations": {
-          "changes": 6,
-          "comparisons": 10,
+          "changes": 5,
+          "comparisons": 9,
           "known": true
         }
       },
@@ -41133,7 +41183,7 @@
         },
         "donations": {
           "changes": 6,
-          "comparisons": 23,
+          "comparisons": 24,
           "known": true
         }
       },
@@ -41187,7 +41237,7 @@
       "army": {
         "weight": 1722,
         "with_potions": 1862,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,216,231)",
         "potion_color": "rgb(255,206,226)"
       },
@@ -41197,7 +41247,7 @@
       "active": true,
       "town_hall": 10,
       "league": 7,
-      "days": 28,
+      "days": 29,
       "first_seen": "2026-11-06",
       "stats": {
         "CW": {
@@ -41483,7 +41533,7 @@
         },
         "donations": {
           "changes": 0,
-          "comparisons": 22,
+          "comparisons": 23,
           "known": true
         }
       },
@@ -41512,7 +41562,7 @@
       "army": {
         "weight": 4701,
         "with_potions": 5291,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(247,30,124)",
         "potion_color": "rgb(225,25,139)"
       },
@@ -42032,7 +42082,7 @@
         },
         "donations": {
           "changes": 6,
-          "comparisons": 16,
+          "comparisons": 17,
           "known": true
         }
       },
@@ -42061,7 +42111,7 @@
       "army": {
         "weight": 2505,
         "with_potions": 5351,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,164,200)",
         "potion_color": "rgb(222,25,141)"
       },
@@ -42071,7 +42121,7 @@
       "active": true,
       "town_hall": 16,
       "league": 20,
-      "days": 20,
+      "days": 21,
       "first_seen": "2026-11-14",
       "stats": {
         "CW": {
@@ -42356,8 +42406,8 @@
           "total": 1
         },
         "donations": {
-          "changes": 10,
-          "comparisons": 13,
+          "changes": 11,
+          "comparisons": 14,
           "known": true
         }
       },
@@ -42395,7 +42445,7 @@
       "army": {
         "weight": 3920,
         "with_potions": 4386,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,70,142)",
         "potion_color": "rgb(255,39,124)"
       },
@@ -42405,7 +42455,7 @@
       "active": true,
       "town_hall": 14,
       "league": 17,
-      "days": 20,
+      "days": 21,
       "first_seen": "2026-11-14",
       "stats": {
         "CW": {
@@ -42456,11 +42506,21 @@
           "opponent": "DOOMS~WORRIRS",
           "state": "inWar",
           "ended": false,
-          "attacks": 0,
+          "attacks": 1,
           "allowed": 1,
-          "stars": 0,
-          "clan_stars": 0,
-          "attack_rows": []
+          "stars": 2,
+          "clan_stars": 2,
+          "attack_rows": [
+            {
+              "stars": 2,
+              "destruction": 96.0,
+              "own_th": 14,
+              "target_th": 14,
+              "target_name": "V@RÜÑ !!",
+              "contribution": 2,
+              "mirror": 0
+            }
+          ]
         },
         {
           "war_id": "d0dd1ebde2a8f509",
@@ -42790,7 +42850,7 @@
           "date": "2026-12-05",
           "town_hall": 14,
           "league": "Witch League 17",
-          "donated": 0,
+          "donated": 77,
           "received": 0
         },
         {
@@ -42945,7 +43005,7 @@
         },
         "donations": {
           "changes": 8,
-          "comparisons": 16,
+          "comparisons": 17,
           "known": true
         }
       },
@@ -42983,7 +43043,7 @@
       "army": {
         "weight": 2403,
         "with_potions": 3916,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,171,204)",
         "potion_color": "rgb(255,70,143)"
       },
@@ -42993,7 +43053,7 @@
       "active": true,
       "town_hall": 14,
       "league": 14,
-      "days": 20,
+      "days": 21,
       "first_seen": "2026-11-14",
       "stats": {
         "CW": {
@@ -43230,7 +43290,7 @@
         },
         "donations": {
           "changes": 12,
-          "comparisons": 16,
+          "comparisons": 17,
           "known": true
         }
       },
@@ -43276,7 +43336,7 @@
       "army": {
         "weight": 2558,
         "with_potions": 3091,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,160,197)",
         "potion_color": "rgb(255,125,176)"
       },
@@ -43286,7 +43346,7 @@
       "active": true,
       "town_hall": 12,
       "league": 10,
-      "days": 20,
+      "days": 21,
       "first_seen": "2026-11-14",
       "stats": {
         "CW": {
@@ -43582,7 +43642,7 @@
         },
         "donations": {
           "changes": 0,
-          "comparisons": 17,
+          "comparisons": 18,
           "known": true
         }
       },
@@ -43611,7 +43671,7 @@
       "army": {
         "weight": 1622,
         "with_potions": 1796,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,222,235)",
         "potion_color": "rgb(255,211,228)"
       },
@@ -43621,7 +43681,7 @@
       "active": true,
       "town_hall": 10,
       "league": 8,
-      "days": 20,
+      "days": 21,
       "first_seen": "2026-11-14",
       "stats": {
         "CW": {
@@ -44850,7 +44910,7 @@
         },
         "donations": {
           "changes": 2,
-          "comparisons": 11,
+          "comparisons": 12,
           "known": true
         }
       },
@@ -44879,7 +44939,7 @@
       "army": {
         "weight": 608,
         "with_potions": 2862,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,140,185)"
       },
@@ -44889,7 +44949,7 @@
       "active": true,
       "town_hall": 13,
       "league": 11,
-      "days": 14,
+      "days": 15,
       "first_seen": "2026-11-20",
       "stats": {
         "CW": {
@@ -45454,8 +45514,8 @@
           "total": 0
         },
         "donations": {
-          "changes": 7,
-          "comparisons": 9,
+          "changes": 8,
+          "comparisons": 10,
           "known": true
         }
       },
@@ -45471,11 +45531,26 @@
         ]
       },
       "raids": {
-        "total_loot": 13145,
-        "total_attacks": 11,
-        "count": 2,
-        "latest": null,
+        "total_loot": 16495,
+        "total_attacks": 16,
+        "count": 3,
+        "latest": {
+          "start": "2026-12-04T10:00:00+03:00",
+          "end": "2026-12-07T10:00:00+03:00",
+          "date_label": "2026-12-04",
+          "attacks": 5,
+          "loot": 3350,
+          "allowed": 5
+        },
         "history": [
+          {
+            "start": "2026-12-04T10:00:00+03:00",
+            "end": "2026-12-07T10:00:00+03:00",
+            "date_label": "2026-12-04",
+            "attacks": 5,
+            "loot": 3350,
+            "allowed": 5
+          },
           {
             "start": "2026-11-27T10:00:00+03:00",
             "end": "2026-11-30T10:00:00+03:00",
@@ -45495,10 +45570,10 @@
         ]
       },
       "army": {
-        "weight": 3066,
+        "weight": 3081,
         "with_potions": 4132,
-        "updated": "2026-12-05 00:07",
-        "color": "rgb(255,126,177)",
+        "updated": "2026-12-05 13:40",
+        "color": "rgb(255,125,176)",
         "potion_color": "rgb(255,56,134)"
       },
       "role": "admin",
@@ -45558,11 +45633,21 @@
           "opponent": "DOOMS~WORRIRS",
           "state": "inWar",
           "ended": false,
-          "attacks": 0,
+          "attacks": 1,
           "allowed": 1,
-          "stars": 0,
-          "clan_stars": 0,
-          "attack_rows": []
+          "stars": 2,
+          "clan_stars": 2,
+          "attack_rows": [
+            {
+              "stars": 2,
+              "destruction": 99.0,
+              "own_th": 14,
+              "target_th": 14,
+              "target_name": "maderchood",
+              "contribution": 2,
+              "mirror": 0
+            }
+          ]
         },
         {
           "war_id": "d0dd1ebde2a8f509",
@@ -45689,7 +45774,7 @@
           "town_hall": 14,
           "league": "Wizard League 12",
           "donated": 45,
-          "received": 308
+          "received": 385
         },
         {
           "date": "2026-12-04",
@@ -46233,7 +46318,7 @@
         },
         "donations": {
           "changes": 1,
-          "comparisons": 6,
+          "comparisons": 7,
           "known": true
         }
       },
@@ -46258,7 +46343,7 @@
       "army": {
         "weight": 3618,
         "with_potions": 3834,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,90,155)",
         "potion_color": "rgb(255,75,146)"
       },
@@ -46268,7 +46353,7 @@
       "active": true,
       "town_hall": 13,
       "league": 13,
-      "days": 7,
+      "days": 8,
       "first_seen": "2026-11-27",
       "stats": {
         "CW": {
@@ -46385,7 +46470,7 @@
         },
         "donations": {
           "changes": 1,
-          "comparisons": 7,
+          "comparisons": 8,
           "known": true
         }
       },
@@ -46417,9 +46502,9 @@
         ]
       },
       "army": {
-        "weight": 2639,
-        "with_potions": 3586,
-        "updated": "2026-12-05 00:07",
+        "weight": 2641,
+        "with_potions": 3588,
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,155,194)",
         "potion_color": "rgb(255,92,156)"
       },
@@ -46429,7 +46514,7 @@
       "active": true,
       "town_hall": 13,
       "league": 12,
-      "days": 7,
+      "days": 8,
       "first_seen": "2026-11-27",
       "stats": {
         "CW": {
@@ -46733,8 +46818,8 @@
         },
         "donations": {
           "changes": 0,
-          "comparisons": 6,
-          "known": false
+          "comparisons": 7,
+          "known": true
         }
       },
       "games": {
@@ -46758,7 +46843,7 @@
       "army": {
         "weight": 3081,
         "with_potions": 3546,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,125,176)",
         "potion_color": "rgb(255,95,158)"
       },
@@ -47010,7 +47095,7 @@
         },
         "donations": {
           "changes": 0,
-          "comparisons": 3,
+          "comparisons": 4,
           "known": false
         }
       },
@@ -47035,7 +47120,7 @@
       "army": {
         "weight": 3479,
         "with_potions": 3798,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,99,160)",
         "potion_color": "rgb(255,78,147)"
       },
@@ -47215,7 +47300,7 @@
         },
         "donations": {
           "changes": 2,
-          "comparisons": 3,
+          "comparisons": 4,
           "known": false
         }
       },
@@ -47240,7 +47325,7 @@
       "army": {
         "weight": 4554,
         "with_potions": 5303,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(253,31,120)",
         "potion_color": "rgb(224,25,139)"
       },
@@ -47420,7 +47505,7 @@
         },
         "donations": {
           "changes": 0,
-          "comparisons": 3,
+          "comparisons": 4,
           "known": false
         }
       },
@@ -47445,7 +47530,7 @@
       "army": {
         "weight": 3702,
         "with_potions": 4432,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,84,151)",
         "potion_color": "rgb(255,36,122)"
       },
@@ -47625,7 +47710,7 @@
         },
         "donations": {
           "changes": 0,
-          "comparisons": 3,
+          "comparisons": 4,
           "known": false
         }
       },
@@ -47650,7 +47735,7 @@
       "army": {
         "weight": 3374,
         "with_potions": 3786,
-        "updated": "2026-12-05 00:07",
+        "updated": "2026-12-05 13:40",
         "color": "rgb(255,106,165)",
         "potion_color": "rgb(255,79,148)"
       },

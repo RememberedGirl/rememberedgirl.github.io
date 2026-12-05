@@ -1,12 +1,12 @@
 {
   "season": "2026-12-01",
-  "collected_at": "2026-12-05T02:47:56+03:00",
+  "collected_at": "2026-12-05T13:42:24+03:00",
   "columns": [
     {
       "own": true,
       "day": null,
       "name": "Masters of War",
-      "total_stars": 191,
+      "total_stars": 236,
       "played": false,
       "state": "roster",
       "members": [
@@ -83,7 +83,7 @@
         {
           "th": 14,
           "stars": null,
-          "name": "GlD0FOR"
+          "name": "beka"
         },
         {
           "th": 14,
@@ -93,17 +93,7 @@
         {
           "th": 14,
           "stars": null,
-          "name": "beka"
-        },
-        {
-          "th": 14,
-          "stars": null,
           "name": "Мин Татар Малае"
-        },
-        {
-          "th": 14,
-          "stars": null,
-          "name": "SaNiA"
         },
         {
           "th": 13,
@@ -123,7 +113,7 @@
         {
           "th": 12,
           "stars": null,
-          "name": "[VIP]¥a£"
+          "name": "JetMix"
         },
         {
           "th": 12,
@@ -133,12 +123,12 @@
         {
           "th": 12,
           "stars": null,
-          "name": "Hyper_Beast"
+          "name": "al1sher"
         },
         {
           "th": 12,
           "stars": null,
-          "name": "al1sher"
+          "name": "Hyper_Beast"
         },
         {
           "th": 12,
@@ -148,7 +138,7 @@
         {
           "th": 11,
           "stars": null,
-          "name": "WinterXgorA"
+          "name": "DRAMA"
         },
         {
           "th": 11,
@@ -159,13 +149,23 @@
           "th": 10,
           "stars": null,
           "name": "Ruslan"
+        },
+        {
+          "th": 10,
+          "stars": null,
+          "name": "Yuki"
+        },
+        {
+          "th": 10,
+          "stars": null,
+          "name": "maboss"
         }
       ]
     },
     {
       "day": 1,
       "name": "Nerv Nicht",
-      "total_stars": 108,
+      "total_stars": 110,
       "played": true,
       "state": "warEnded",
       "members": [
@@ -294,7 +294,7 @@
     {
       "day": 2,
       "name": "any army",
-      "total_stars": 163,
+      "total_stars": 190,
       "played": true,
       "state": "warEnded",
       "members": [
@@ -423,9 +423,9 @@
     {
       "day": 3,
       "name": "SigmaBoy",
-      "total_stars": 51,
+      "total_stars": 59,
       "played": true,
-      "state": "inWar",
+      "state": "warEnded",
       "members": [
         {
           "th": 18,
@@ -552,7 +552,136 @@
     {
       "day": 4,
       "name": "Frogs",
-      "total_stars": 104,
+      "total_stars": 121,
+      "played": true,
+      "state": "inWar",
+      "members": [
+        {
+          "th": 19,
+          "stars": 3
+        },
+        {
+          "th": 19,
+          "stars": 0
+        },
+        {
+          "th": 16,
+          "stars": 0
+        },
+        {
+          "th": 16,
+          "stars": 0
+        },
+        {
+          "th": 15,
+          "stars": 0
+        },
+        {
+          "th": 15,
+          "stars": 0
+        },
+        {
+          "th": 15,
+          "stars": 0
+        },
+        {
+          "th": 15,
+          "stars": 0
+        },
+        {
+          "th": 15,
+          "stars": 0
+        },
+        {
+          "th": 15,
+          "stars": 0
+        },
+        {
+          "th": 16,
+          "stars": 3
+        },
+        {
+          "th": 14,
+          "stars": 1
+        },
+        {
+          "th": 15,
+          "stars": 0
+        },
+        {
+          "th": 16,
+          "stars": 3
+        },
+        {
+          "th": 16,
+          "stars": 0
+        },
+        {
+          "th": 16,
+          "stars": 0
+        },
+        {
+          "th": 14,
+          "stars": 3
+        },
+        {
+          "th": 16,
+          "stars": 0
+        },
+        {
+          "th": 15,
+          "stars": 0
+        },
+        {
+          "th": 16,
+          "stars": 1
+        },
+        {
+          "th": 15,
+          "stars": 3
+        },
+        {
+          "th": 13,
+          "stars": 3
+        },
+        {
+          "th": 11,
+          "stars": 0
+        },
+        {
+          "th": 11,
+          "stars": 3
+        },
+        {
+          "th": 10,
+          "stars": 3
+        },
+        {
+          "th": 9,
+          "stars": 0
+        },
+        {
+          "th": 8,
+          "stars": 3
+        },
+        {
+          "th": 8,
+          "stars": 0
+        },
+        {
+          "th": 8,
+          "stars": 3
+        },
+        {
+          "th": 8,
+          "stars": 3
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "name": "(주)부산사람들",
+      "total_stars": 181,
       "played": false,
       "state": "preparation",
       "members": [
@@ -565,6 +694,74 @@
           "stars": null
         },
         {
+          "th": 19,
+          "stars": null
+        },
+        {
+          "th": 19,
+          "stars": null
+        },
+        {
+          "th": 19,
+          "stars": null
+        },
+        {
+          "th": 19,
+          "stars": null
+        },
+        {
+          "th": 19,
+          "stars": null
+        },
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 18,
+          "stars": null
+        },
+        {
+          "th": 17,
+          "stars": null
+        },
+        {
+          "th": 17,
+          "stars": null
+        },
+        {
+          "th": 17,
+          "stars": null
+        },
+        {
+          "th": 17,
+          "stars": null
+        },
+        {
+          "th": 16,
+          "stars": null
+        },
+        {
           "th": 16,
           "stars": null
         },
@@ -573,23 +770,7 @@
           "stars": null
         },
         {
-          "th": 15,
-          "stars": null
-        },
-        {
-          "th": 15,
-          "stars": null
-        },
-        {
-          "th": 15,
-          "stars": null
-        },
-        {
-          "th": 15,
-          "stars": null
-        },
-        {
-          "th": 15,
+          "th": 16,
           "stars": null
         },
         {
@@ -598,82 +779,30 @@
         },
         {
           "th": 16,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 15,
           "stars": null
         },
         {
           "th": 14,
-          "stars": null
-        },
-        {
-          "th": 15,
-          "stars": null
-        },
-        {
-          "th": 16,
-          "stars": null
-        },
-        {
-          "th": 16,
-          "stars": null
-        },
-        {
-          "th": 16,
-          "stars": null
-        },
-        {
-          "th": 14,
-          "stars": null
-        },
-        {
-          "th": 16,
-          "stars": null
-        },
-        {
-          "th": 15,
-          "stars": null
-        },
-        {
-          "th": 16,
-          "stars": null
-        },
-        {
-          "th": 15,
           "stars": null
         },
         {
           "th": 13,
-          "stars": null
-        },
-        {
-          "th": 11,
-          "stars": null
-        },
-        {
-          "th": 11,
-          "stars": null
-        },
-        {
-          "th": 10,
-          "stars": null
-        },
-        {
-          "th": 9,
-          "stars": null
-        },
-        {
-          "th": 8,
-          "stars": null
-        },
-        {
-          "th": 8,
-          "stars": null
-        },
-        {
-          "th": 8,
-          "stars": null
-        },
-        {
-          "th": 8,
           "stars": null
         }
       ]
@@ -681,7 +810,7 @@
     {
       "day": null,
       "name": "l’Alliance",
-      "total_stars": 225,
+      "total_stars": 265,
       "played": false,
       "state": "unknown",
       "members": [
@@ -803,135 +932,6 @@
         },
         {
           "th": 10,
-          "stars": null
-        }
-      ]
-    },
-    {
-      "day": null,
-      "name": "(주)부산사람들",
-      "total_stars": 154,
-      "played": false,
-      "state": "unknown",
-      "members": [
-        {
-          "th": 19,
-          "stars": null
-        },
-        {
-          "th": 19,
-          "stars": null
-        },
-        {
-          "th": 19,
-          "stars": null
-        },
-        {
-          "th": 19,
-          "stars": null
-        },
-        {
-          "th": 19,
-          "stars": null
-        },
-        {
-          "th": 19,
-          "stars": null
-        },
-        {
-          "th": 19,
-          "stars": null
-        },
-        {
-          "th": 18,
-          "stars": null
-        },
-        {
-          "th": 18,
-          "stars": null
-        },
-        {
-          "th": 18,
-          "stars": null
-        },
-        {
-          "th": 18,
-          "stars": null
-        },
-        {
-          "th": 18,
-          "stars": null
-        },
-        {
-          "th": 18,
-          "stars": null
-        },
-        {
-          "th": 18,
-          "stars": null
-        },
-        {
-          "th": 17,
-          "stars": null
-        },
-        {
-          "th": 17,
-          "stars": null
-        },
-        {
-          "th": 17,
-          "stars": null
-        },
-        {
-          "th": 17,
-          "stars": null
-        },
-        {
-          "th": 16,
-          "stars": null
-        },
-        {
-          "th": 16,
-          "stars": null
-        },
-        {
-          "th": 16,
-          "stars": null
-        },
-        {
-          "th": 16,
-          "stars": null
-        },
-        {
-          "th": 15,
-          "stars": null
-        },
-        {
-          "th": 16,
-          "stars": null
-        },
-        {
-          "th": 15,
-          "stars": null
-        },
-        {
-          "th": 15,
-          "stars": null
-        },
-        {
-          "th": 15,
-          "stars": null
-        },
-        {
-          "th": 15,
-          "stars": null
-        },
-        {
-          "th": 14,
-          "stars": null
-        },
-        {
-          "th": 13,
           "stars": null
         }
       ]
@@ -939,7 +939,7 @@
     {
       "day": null,
       "name": "3СТО СПАРТАНЦЕВ",
-      "total_stars": 121,
+      "total_stars": 130,
       "played": false,
       "state": "unknown",
       "members": [
@@ -972,7 +972,7 @@
           "stars": null
         },
         {
-          "th": 13,
+          "th": 14,
           "stars": null
         },
         {
@@ -1036,11 +1036,11 @@
           "stars": null
         },
         {
-          "th": 11,
+          "th": 10,
           "stars": null
         },
         {
-          "th": 10,
+          "th": 11,
           "stars": null
         },
         {

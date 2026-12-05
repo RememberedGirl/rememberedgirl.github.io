@@ -1,12 +1,12 @@
 {
   "season": "2026-12-01",
-  "collected_at": "2026-12-05T01:57:39+03:00",
+  "collected_at": "2026-12-05T13:42:14+03:00",
   "columns": [
     {
       "own": true,
       "day": null,
       "name": "Blushing snow",
-      "total_stars": 83,
+      "total_stars": 101,
       "played": false,
       "state": "roster",
       "members": [
@@ -159,7 +159,7 @@
     {
       "day": 2,
       "name": "The Legends",
-      "total_stars": 103,
+      "total_stars": 124,
       "played": true,
       "state": "warEnded",
       "members": [
@@ -228,7 +228,7 @@
     {
       "day": 3,
       "name": "DOOMS~WORRIRS",
-      "total_stars": 53,
+      "total_stars": 75,
       "played": true,
       "state": "inWar",
       "members": [
@@ -238,7 +238,11 @@
         },
         {
           "th": 15,
-          "stars": 0
+          "stars": 3
+        },
+        {
+          "th": 14,
+          "stars": 2
         },
         {
           "th": 14,
@@ -246,15 +250,11 @@
         },
         {
           "th": 14,
-          "stars": 0
-        },
-        {
-          "th": 14,
-          "stars": 0
+          "stars": 2
         },
         {
           "th": 13,
-          "stars": 0
+          "stars": 2
         },
         {
           "th": 14,
@@ -270,7 +270,7 @@
         },
         {
           "th": 11,
-          "stars": 0
+          "stars": 3
         },
         {
           "th": 11,
@@ -282,11 +282,11 @@
         },
         {
           "th": 10,
-          "stars": 0
+          "stars": 3
         },
         {
           "th": 10,
-          "stars": 0
+          "stars": 3
         },
         {
           "th": 10,
@@ -366,7 +366,7 @@
     {
       "day": null,
       "name": "PNF",
-      "total_stars": 42,
+      "total_stars": 47,
       "played": false,
       "state": "unknown",
       "members": [
@@ -435,7 +435,7 @@
     {
       "day": null,
       "name": "LEGENDARIOS",
-      "total_stars": 68,
+      "total_stars": 77,
       "played": false,
       "state": "unknown",
       "members": [
@@ -504,7 +504,7 @@
     {
       "day": null,
       "name": "Ciruela",
-      "total_stars": 56,
+      "total_stars": 71,
       "played": false,
       "state": "unknown",
       "members": [
