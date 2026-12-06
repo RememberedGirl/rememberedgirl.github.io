@@ -1,12 +1,12 @@
 {
   "season": "2026-12-01",
-  "collected_at": "2026-12-05T13:42:24+03:00",
+  "collected_at": "2026-12-06T05:45:46+03:00",
   "columns": [
     {
       "own": true,
       "day": null,
       "name": "Masters of War",
-      "total_stars": 236,
+      "total_stars": 272,
       "played": false,
       "state": "roster",
       "members": [
@@ -14,11 +14,6 @@
           "th": 19,
           "stars": null,
           "name": "█■ONE SOUL■█"
-        },
-        {
-          "th": 18,
-          "stars": null,
-          "name": "UluĞBeĶ"
         },
         {
           "th": 17,
@@ -79,6 +74,11 @@
           "th": 14,
           "stars": null,
           "name": "vairysha"
+        },
+        {
+          "th": 14,
+          "stars": null,
+          "name": "xfazen-"
         },
         {
           "th": 14,
@@ -153,19 +153,19 @@
         {
           "th": 10,
           "stars": null,
-          "name": "Yuki"
+          "name": "maboss"
         },
         {
           "th": 10,
           "stars": null,
-          "name": "maboss"
+          "name": "Golovach-Lena"
         }
       ]
     },
     {
       "day": 1,
       "name": "Nerv Nicht",
-      "total_stars": 110,
+      "total_stars": 122,
       "played": true,
       "state": "warEnded",
       "members": [
@@ -294,7 +294,7 @@
     {
       "day": 2,
       "name": "any army",
-      "total_stars": 190,
+      "total_stars": 225,
       "played": true,
       "state": "warEnded",
       "members": [
@@ -423,7 +423,7 @@
     {
       "day": 3,
       "name": "SigmaBoy",
-      "total_stars": 59,
+      "total_stars": 67,
       "played": true,
       "state": "warEnded",
       "members": [
@@ -552,7 +552,7 @@
     {
       "day": 4,
       "name": "Frogs",
-      "total_stars": 121,
+      "total_stars": 133,
       "played": true,
       "state": "inWar",
       "members": [
@@ -566,35 +566,35 @@
         },
         {
           "th": 16,
-          "stars": 0
+          "stars": 3
         },
         {
           "th": 16,
-          "stars": 0
+          "stars": 3
         },
         {
           "th": 15,
-          "stars": 0
+          "stars": 3
         },
         {
           "th": 15,
-          "stars": 0
+          "stars": 1
         },
         {
           "th": 15,
-          "stars": 0
+          "stars": 3
         },
         {
           "th": 15,
-          "stars": 0
+          "stars": 3
         },
         {
           "th": 15,
-          "stars": 0
+          "stars": 3
         },
         {
           "th": 15,
-          "stars": 0
+          "stars": 3
         },
         {
           "th": 16,
@@ -606,7 +606,7 @@
         },
         {
           "th": 15,
-          "stars": 0
+          "stars": 2
         },
         {
           "th": 16,
@@ -618,7 +618,7 @@
         },
         {
           "th": 16,
-          "stars": 0
+          "stars": 3
         },
         {
           "th": 14,
@@ -626,11 +626,11 @@
         },
         {
           "th": 16,
-          "stars": 0
+          "stars": 3
         },
         {
           "th": 15,
-          "stars": 0
+          "stars": 3
         },
         {
           "th": 16,
@@ -658,7 +658,7 @@
         },
         {
           "th": 9,
-          "stars": 0
+          "stars": 3
         },
         {
           "th": 8,
@@ -681,7 +681,7 @@
     {
       "day": 5,
       "name": "(주)부산사람들",
-      "total_stars": 181,
+      "total_stars": 201,
       "played": false,
       "state": "preparation",
       "members": [
@@ -810,7 +810,7 @@
     {
       "day": null,
       "name": "l’Alliance",
-      "total_stars": 265,
+      "total_stars": 329,
       "played": false,
       "state": "unknown",
       "members": [
@@ -939,7 +939,7 @@
     {
       "day": null,
       "name": "3СТО СПАРТАНЦЕВ",
-      "total_stars": 130,
+      "total_stars": 154,
       "played": false,
       "state": "unknown",
       "members": [

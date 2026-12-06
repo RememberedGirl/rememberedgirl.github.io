@@ -1,12 +1,12 @@
 {
   "season": "2026-12-01",
-  "collected_at": "2026-12-05T13:42:14+03:00",
+  "collected_at": "2026-12-06T06:01:05+03:00",
   "columns": [
     {
       "own": true,
       "day": null,
       "name": "Blushing snow",
-      "total_stars": 101,
+      "total_stars": 136,
       "played": false,
       "state": "roster",
       "members": [
@@ -34,11 +34,6 @@
           "th": 14,
           "stars": null,
           "name": "ruslan"
-        },
-        {
-          "th": 15,
-          "stars": null,
-          "name": "SkOrPiOn"
         },
         {
           "th": 13,
@@ -76,14 +71,19 @@
           "name": "DarK_Knight"
         },
         {
-          "th": 10,
+          "th": 11,
           "stars": null,
-          "name": "HOAX"
+          "name": "маугли"
         },
         {
           "th": 11,
           "stars": null,
-          "name": "маугли"
+          "name": "чилен"
+        },
+        {
+          "th": 10,
+          "stars": null,
+          "name": "HOAX"
         }
       ]
     },
@@ -159,7 +159,7 @@
     {
       "day": 2,
       "name": "The Legends",
-      "total_stars": 124,
+      "total_stars": 158,
       "played": true,
       "state": "warEnded",
       "members": [
@@ -228,13 +228,13 @@
     {
       "day": 3,
       "name": "DOOMS~WORRIRS",
-      "total_stars": 75,
+      "total_stars": 86,
       "played": true,
-      "state": "inWar",
+      "state": "warEnded",
       "members": [
         {
           "th": 15,
-          "stars": 0
+          "stars": 3
         },
         {
           "th": 15,
@@ -246,7 +246,7 @@
         },
         {
           "th": 14,
-          "stars": 0
+          "stars": 3
         },
         {
           "th": 14,
@@ -258,7 +258,7 @@
         },
         {
           "th": 14,
-          "stars": 0
+          "stars": 3
         },
         {
           "th": 13,
@@ -266,7 +266,7 @@
         },
         {
           "th": 14,
-          "stars": 0
+          "stars": 3
         },
         {
           "th": 11,
@@ -274,7 +274,7 @@
         },
         {
           "th": 11,
-          "stars": 0
+          "stars": 3
         },
         {
           "th": 11,
@@ -297,12 +297,81 @@
     {
       "day": 4,
       "name": "sadat",
-      "total_stars": 57,
+      "total_stars": 69,
+      "played": true,
+      "state": "inWar",
+      "members": [
+        {
+          "th": 16,
+          "stars": 0
+        },
+        {
+          "th": 17,
+          "stars": 0
+        },
+        {
+          "th": 16,
+          "stars": 0
+        },
+        {
+          "th": 15,
+          "stars": 1
+        },
+        {
+          "th": 14,
+          "stars": 0
+        },
+        {
+          "th": 13,
+          "stars": 0
+        },
+        {
+          "th": 13,
+          "stars": 0
+        },
+        {
+          "th": 13,
+          "stars": 3
+        },
+        {
+          "th": 12,
+          "stars": 0
+        },
+        {
+          "th": 12,
+          "stars": 0
+        },
+        {
+          "th": 11,
+          "stars": 0
+        },
+        {
+          "th": 11,
+          "stars": 0
+        },
+        {
+          "th": 11,
+          "stars": 0
+        },
+        {
+          "th": 9,
+          "stars": 3
+        },
+        {
+          "th": 8,
+          "stars": 3
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "name": "Ciruela",
+      "total_stars": 99,
       "played": false,
       "state": "preparation",
       "members": [
         {
-          "th": 16,
+          "th": 18,
           "stars": null
         },
         {
@@ -318,47 +387,47 @@
           "stars": null
         },
         {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 16,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 15,
+          "stars": null
+        },
+        {
+          "th": 17,
+          "stars": null
+        },
+        {
           "th": 14,
           "stars": null
         },
         {
-          "th": 13,
+          "th": 14,
           "stars": null
         },
         {
-          "th": 13,
+          "th": 14,
           "stars": null
         },
         {
-          "th": 13,
+          "th": 14,
           "stars": null
         },
         {
-          "th": 12,
+          "th": 14,
           "stars": null
         },
         {
-          "th": 12,
-          "stars": null
-        },
-        {
-          "th": 11,
-          "stars": null
-        },
-        {
-          "th": 11,
-          "stars": null
-        },
-        {
-          "th": 11,
-          "stars": null
-        },
-        {
-          "th": 9,
-          "stars": null
-        },
-        {
-          "th": 8,
+          "th": 14,
           "stars": null
         }
       ]
@@ -435,7 +504,7 @@
     {
       "day": null,
       "name": "LEGENDARIOS",
-      "total_stars": 77,
+      "total_stars": 107,
       "played": false,
       "state": "unknown",
       "members": [
@@ -497,75 +566,6 @@
         },
         {
           "th": 16,
-          "stars": null
-        }
-      ]
-    },
-    {
-      "day": null,
-      "name": "Ciruela",
-      "total_stars": 71,
-      "played": false,
-      "state": "unknown",
-      "members": [
-        {
-          "th": 18,
-          "stars": null
-        },
-        {
-          "th": 17,
-          "stars": null
-        },
-        {
-          "th": 16,
-          "stars": null
-        },
-        {
-          "th": 15,
-          "stars": null
-        },
-        {
-          "th": 15,
-          "stars": null
-        },
-        {
-          "th": 16,
-          "stars": null
-        },
-        {
-          "th": 15,
-          "stars": null
-        },
-        {
-          "th": 15,
-          "stars": null
-        },
-        {
-          "th": 17,
-          "stars": null
-        },
-        {
-          "th": 14,
-          "stars": null
-        },
-        {
-          "th": 14,
-          "stars": null
-        },
-        {
-          "th": 14,
-          "stars": null
-        },
-        {
-          "th": 14,
-          "stars": null
-        },
-        {
-          "th": 14,
-          "stars": null
-        },
-        {
-          "th": 14,
           "stars": null
         }
       ]
