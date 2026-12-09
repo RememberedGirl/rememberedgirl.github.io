@@ -1,7 +1,7 @@
 {
   "version": 1,
   "clan_name": "Masters of War",
-  "generated": "09.12.2026, 18:03 МСК",
+  "generated": "09.12.2026, 18:06 МСК",
   "season": "2026-12",
   "players": [
     {
@@ -186,7 +186,7 @@
       "army": {
         "weight": 6909,
         "with_potions": null,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(162,13,180)",
         "potion_color": null
       },
@@ -880,7 +880,7 @@
       "army": {
         "weight": 5374,
         "with_potions": 5639,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(221,25,141)",
         "potion_color": "rgb(211,23,148)"
       },
@@ -1814,7 +1814,7 @@
       "army": {
         "weight": 5310,
         "with_potions": 6431,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(224,25,140)",
         "potion_color": "rgb(181,17,168)"
       },
@@ -2542,7 +2542,7 @@
       "army": {
         "weight": 5180,
         "with_potions": 6323,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(229,26,136)",
         "potion_color": "rgb(185,18,166)"
       },
@@ -4424,7 +4424,7 @@
       "army": {
         "weight": 4157,
         "with_potions": 4696,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(255,54,133)",
         "potion_color": "rgb(248,30,124)"
       },
@@ -5277,7 +5277,7 @@
       "army": {
         "weight": 4240,
         "with_potions": 4638,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(255,48,130)",
         "potion_color": "rgb(250,30,122)"
       },
@@ -6151,7 +6151,7 @@
       "army": {
         "weight": 4990,
         "with_potions": 5951,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(236,27,131)",
         "potion_color": "rgb(199,20,156)"
       },
@@ -6901,7 +6901,7 @@
       "army": {
         "weight": 4199,
         "with_potions": 4676,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(255,51,131)",
         "potion_color": "rgb(248,30,123)"
       },
@@ -8170,7 +8170,7 @@
       "army": {
         "weight": 3268,
         "with_potions": 4316,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(255,113,169)",
         "potion_color": "rgb(255,43,127)"
       },
@@ -9070,7 +9070,7 @@
       "army": {
         "weight": 4095,
         "with_potions": 4574,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(255,58,135)",
         "potion_color": "rgb(252,30,121)"
       },
@@ -9675,7 +9675,7 @@
       "army": {
         "weight": 3008,
         "with_potions": 3189,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(255,130,179)",
         "potion_color": "rgb(255,118,172)"
       },
@@ -10323,7 +10323,7 @@
       "army": {
         "weight": 3558,
         "with_potions": 4490,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(255,94,157)",
         "potion_color": "rgb(255,32,119)"
       },
@@ -11059,7 +11059,7 @@
       "army": {
         "weight": 3368,
         "with_potions": 4504,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(255,106,165)",
         "potion_color": "rgb(255,31,119)"
       },
@@ -12697,7 +12697,7 @@
       "army": {
         "weight": 2740,
         "with_potions": 3225,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(255,148,190)",
         "potion_color": "rgb(255,116,171)"
       },
@@ -13654,7 +13654,7 @@
       "army": {
         "weight": 2233,
         "with_potions": 3001,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(255,182,211)",
         "potion_color": "rgb(255,131,180)"
       },
@@ -15121,7 +15121,7 @@
       "army": {
         "weight": 3191,
         "with_potions": 3191,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(255,118,172)",
         "potion_color": "rgb(255,118,172)"
       },
@@ -15909,7 +15909,7 @@
       "army": {
         "weight": 2455,
         "with_potions": 3059,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(255,167,202)",
         "potion_color": "rgb(255,127,177)"
       },
@@ -16872,7 +16872,7 @@
       "army": {
         "weight": 1920,
         "with_potions": 2376,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(255,203,223)",
         "potion_color": "rgb(255,172,205)"
       },
@@ -17761,7 +17761,7 @@
       "army": {
         "weight": 1282,
         "with_potions": 1366,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(255,245,249)",
         "potion_color": "rgb(255,239,246)"
       },
@@ -18835,7 +18835,7 @@
       "army": {
         "weight": 1532,
         "with_potions": 1738,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(255,228,239)",
         "potion_color": "rgb(255,215,231)"
       },
@@ -19678,7 +19678,7 @@
       "army": {
         "weight": 968,
         "with_potions": 1168,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,253,254)"
       },
@@ -22716,7 +22716,7 @@
       "army": {
         "weight": 4477,
         "with_potions": 5993,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(255,33,120)",
         "potion_color": "rgb(198,20,157)"
       },
@@ -23378,7 +23378,7 @@
       "army": {
         "weight": 5438,
         "with_potions": 5735,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(219,24,143)",
         "potion_color": "rgb(207,22,150)"
       },
@@ -25159,7 +25159,7 @@
       "army": {
         "weight": 4941,
         "with_potions": 6791,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(238,28,130)",
         "potion_color": "rgb(167,14,177)"
       },
@@ -25792,7 +25792,7 @@
       "army": {
         "weight": 1524,
         "with_potions": 1864,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(255,229,239)",
         "potion_color": "rgb(255,206,225)"
       },
@@ -26569,7 +26569,7 @@
       "army": {
         "weight": 1706,
         "with_potions": 1842,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(255,217,232)",
         "potion_color": "rgb(255,208,226)"
       },
@@ -27185,7 +27185,7 @@
       "army": {
         "weight": 1989,
         "with_potions": 3196,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(255,198,220)",
         "potion_color": "rgb(255,118,172)"
       },
@@ -27846,7 +27846,7 @@
       "army": {
         "weight": 1860,
         "with_potions": 1860,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(255,207,226)",
         "potion_color": "rgb(255,207,226)"
       },
@@ -28819,7 +28819,7 @@
       "army": {
         "weight": 2513,
         "with_potions": 3005,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(255,163,199)",
         "potion_color": "rgb(255,131,179)"
       },
@@ -29462,7 +29462,7 @@
       "army": {
         "weight": 2084,
         "with_potions": 2436,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(255,192,217)",
         "potion_color": "rgb(255,168,202)"
       },
@@ -30167,7 +30167,7 @@
       "army": {
         "weight": 4886,
         "with_potions": 5471,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(240,28,129)",
         "potion_color": "rgb(218,24,144)"
       },
@@ -30884,7 +30884,7 @@
       "army": {
         "weight": 1250,
         "with_potions": 1312,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(255,247,250)",
         "potion_color": "rgb(255,243,248)"
       },
@@ -31275,7 +31275,7 @@
       "army": {
         "weight": 648,
         "with_potions": 1482,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,232,241)"
       },
@@ -32384,7 +32384,7 @@
       "army": {
         "weight": 438,
         "with_potions": 500,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,255,255)"
       },
@@ -33289,7 +33289,7 @@
       "army": {
         "weight": 1808,
         "with_potions": 2168,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(255,210,228)",
         "potion_color": "rgb(255,186,213)"
       },
@@ -33517,7 +33517,7 @@
       "army": {
         "weight": 502,
         "with_potions": 502,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,255,255)"
       },
@@ -33740,7 +33740,7 @@
       "army": {
         "weight": 3073,
         "with_potions": 3113,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(255,126,177)",
         "potion_color": "rgb(255,123,175)"
       },
@@ -34219,7 +34219,7 @@
       "army": {
         "weight": 3084,
         "with_potions": 4256,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(255,125,176)",
         "potion_color": "rgb(255,47,129)"
       },
@@ -34546,7 +34546,7 @@
       "army": {
         "weight": 2560,
         "with_potions": 3792,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(255,160,197)",
         "potion_color": "rgb(255,78,148)"
       },
@@ -35632,7 +35632,7 @@
       "army": {
         "weight": 3880,
         "with_potions": 4436,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(255,72,144)",
         "potion_color": "rgb(255,35,122)"
       },
@@ -35751,7 +35751,7 @@
       "army": {
         "weight": 788,
         "with_potions": 820,
-        "updated": "2026-12-09 18:01",
+        "updated": "2026-12-09 18:04",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,255,255)"
       },
