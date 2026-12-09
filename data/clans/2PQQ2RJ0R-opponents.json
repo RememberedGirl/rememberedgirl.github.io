@@ -1,12 +1,12 @@
 {
   "season": "2026-12-01",
-  "collected_at": "2026-12-09T03:06:34+03:00",
+  "collected_at": "2026-12-09T07:03:16+03:00",
   "columns": [
     {
       "own": true,
       "day": null,
       "name": "Masters of War",
-      "total_stars": 457,
+      "total_stars": 460,
       "played": false,
       "state": "roster",
       "members": [
@@ -294,7 +294,7 @@
     {
       "day": 2,
       "name": "any army",
-      "total_stars": 442,
+      "total_stars": 453,
       "played": true,
       "state": "warEnded",
       "members": [
@@ -552,7 +552,7 @@
     {
       "day": 4,
       "name": "Frogs",
-      "total_stars": 241,
+      "total_stars": 246,
       "played": true,
       "state": "warEnded",
       "members": [
@@ -810,7 +810,7 @@
     {
       "day": 6,
       "name": "l’Alliance",
-      "total_stars": 610,
+      "total_stars": 616,
       "played": true,
       "state": "warEnded",
       "members": [
@@ -939,7 +939,7 @@
     {
       "day": 7,
       "name": "3СТО СПАРТАНЦЕВ",
-      "total_stars": 278,
+      "total_stars": 280,
       "played": true,
       "state": "inWar",
       "members": [
@@ -957,7 +957,7 @@
         },
         {
           "th": 16,
-          "stars": 0
+          "stars": 3
         },
         {
           "th": 16,

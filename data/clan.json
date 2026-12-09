@@ -1,7 +1,7 @@
 {
   "version": 1,
   "clan_name": "Blushing snow",
-  "generated": "09.12.2026, 03:06 МСК",
+  "generated": "09.12.2026, 18:03 МСК",
   "season": "2026-12",
   "players": [
     {
@@ -3074,7 +3074,7 @@
       "army": {
         "weight": 1312,
         "with_potions": 2226,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(255,243,248)",
         "potion_color": "rgb(255,182,211)"
       },
@@ -3728,15 +3728,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 6
+          "total": 7
         },
         "CW": {
           "missed": 0,
           "total": 7
         },
         "average": {
-          "value": 2.65,
-          "attacks": 20
+          "value": 2.5238095238095237,
+          "attacks": 21
         },
         "raids": {
           "missed": 5,
@@ -3777,7 +3777,7 @@
       "army": {
         "weight": 1196,
         "with_potions": 2628,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(255,251,252)",
         "potion_color": "rgb(255,156,195)"
       },
@@ -3802,13 +3802,13 @@
           "success": 23
         },
         "CWL": {
-          "wars": 12,
-          "attended": 12,
+          "wars": 13,
+          "attended": 13,
           "missed": 0,
-          "attacks": 12,
+          "attacks": 13,
           "stars": 29,
           "clan_stars": 29,
-          "average": 2.4,
+          "average": 2.2,
           "attendance_rate": 100,
           "success": 10
         }
@@ -3821,8 +3821,8 @@
           "month": "2026-12",
           "date_label": "2026-12-09",
           "opponent": "LEGENDARIOS",
-          "state": "inWar",
-          "ended": false,
+          "state": "warEnded",
+          "ended": true,
           "attacks": 1,
           "allowed": 1,
           "stars": 0,
@@ -5021,9 +5021,9 @@
         ]
       },
       "army": {
-        "weight": 1008,
+        "weight": 1020,
         "with_potions": 1816,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,210,227)"
       },
@@ -6403,7 +6403,7 @@
       "army": {
         "weight": 1084,
         "with_potions": 1820,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,209,227)"
       },
@@ -6447,13 +6447,23 @@
           "month": "2026-12",
           "date_label": "2026-12-10",
           "opponent": "PNF",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
-          "attacks": 0,
+          "attacks": 1,
           "allowed": 1,
-          "stars": 0,
-          "clan_stars": 0,
-          "attack_rows": []
+          "stars": 2,
+          "clan_stars": 2,
+          "attack_rows": [
+            {
+              "stars": 2,
+              "destruction": 92.0,
+              "own_th": 11,
+              "target_th": 11,
+              "target_name": "raptor12",
+              "contribution": 2,
+              "mirror": 0
+            }
+          ]
         },
         {
           "war_id": "5ab67f746cf4f651",
@@ -10939,7 +10949,7 @@
       "army": {
         "weight": 1134,
         "with_potions": 1564,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,226,238)"
       },
@@ -13668,15 +13678,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 6
+          "total": 7
         },
         "CW": {
           "missed": 0,
           "total": 10
         },
         "average": {
-          "value": 2.576923076923077,
-          "attacks": 26
+          "value": 2.5555555555555554,
+          "attacks": 27
         },
         "raids": {
           "missed": 5,
@@ -13724,10 +13734,10 @@
         ]
       },
       "army": {
-        "weight": 1910,
+        "weight": 1925,
         "with_potions": 3912,
-        "updated": "2026-12-09 03:04",
-        "color": "rgb(255,203,224)",
+        "updated": "2026-12-09 18:01",
+        "color": "rgb(255,202,223)",
         "potion_color": "rgb(255,70,143)"
       },
       "role": "member",
@@ -13751,15 +13761,15 @@
           "success": 30
         },
         "CWL": {
-          "wars": 12,
-          "attended": 12,
+          "wars": 13,
+          "attended": 13,
           "missed": 0,
-          "attacks": 12,
-          "stars": 28,
-          "clan_stars": 28,
+          "attacks": 13,
+          "stars": 30,
+          "clan_stars": 30,
           "average": 2.3,
           "attendance_rate": 100,
-          "success": 9
+          "success": 10
         }
       },
       "wars": [
@@ -13770,13 +13780,23 @@
           "month": "2026-12",
           "date_label": "2026-12-10",
           "opponent": "PNF",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
-          "attacks": 0,
+          "attacks": 1,
           "allowed": 1,
-          "stars": 0,
-          "clan_stars": 0,
-          "attack_rows": []
+          "stars": 3,
+          "clan_stars": 3,
+          "attack_rows": [
+            {
+              "stars": 3,
+              "destruction": 100.0,
+              "own_th": 14,
+              "target_th": 12,
+              "target_name": "El matcho",
+              "contribution": 3,
+              "mirror": 0
+            }
+          ]
         },
         {
           "war_id": "7fdabdbf09c01d82",
@@ -13785,8 +13805,8 @@
           "month": "2026-12",
           "date_label": "2026-12-09",
           "opponent": "LEGENDARIOS",
-          "state": "inWar",
-          "ended": false,
+          "state": "warEnded",
+          "ended": true,
           "attacks": 1,
           "allowed": 1,
           "stars": 2,
@@ -14653,8 +14673,8 @@
           "date": "2026-12-09",
           "town_hall": 14,
           "league": "Valkyrie League 15",
-          "donated": 168,
-          "received": 378
+          "donated": 278,
+          "received": 567
         },
         {
           "date": "2026-12-08",
@@ -15424,7 +15444,7 @@
       "army": {
         "weight": 937,
         "with_potions": 2215,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,183,211)"
       },
@@ -18049,7 +18069,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 8,
+          "changes": 9,
           "comparisons": 25,
           "known": true
         }
@@ -18125,9 +18145,9 @@
         ]
       },
       "army": {
-        "weight": 1744,
+        "weight": 1746,
         "with_potions": 1866,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(255,214,230)",
         "potion_color": "rgb(255,206,225)"
       },
@@ -18137,7 +18157,7 @@
       "active": true,
       "town_hall": 10,
       "league": 5,
-      "days": 49,
+      "days": 50,
       "first_seen": "2026-10-20",
       "stats": {
         "CW": {
@@ -18498,7 +18518,7 @@
           "town_hall": 10,
           "league": "Barbarian League 5",
           "donated": 0,
-          "received": 193
+          "received": 228
         },
         {
           "date": "2026-12-08",
@@ -18894,7 +18914,7 @@
       "army": {
         "weight": 2161,
         "with_potions": 2857,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(255,187,213)",
         "potion_color": "rgb(255,140,185)"
       },
@@ -18904,7 +18924,7 @@
       "active": true,
       "town_hall": 12,
       "league": 8,
-      "days": 48,
+      "days": 49,
       "first_seen": "2026-10-21",
       "stats": {
         "CW": {
@@ -21152,10 +21172,10 @@
         ]
       },
       "army": {
-        "weight": 1544,
+        "weight": 1554,
         "with_potions": 1824,
-        "updated": "2026-12-09 03:04",
-        "color": "rgb(255,228,238)",
+        "updated": "2026-12-09 18:01",
+        "color": "rgb(255,227,238)",
         "potion_color": "rgb(255,209,227)"
       },
       "role": "admin",
@@ -21164,7 +21184,7 @@
       "active": true,
       "town_hall": 10,
       "league": 8,
-      "days": 45,
+      "days": 46,
       "first_seen": "2026-10-24",
       "stats": {
         "CW": {
@@ -21198,13 +21218,23 @@
           "month": "2026-12",
           "date_label": "2026-12-10",
           "opponent": "PNF",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
-          "attacks": 0,
+          "attacks": 1,
           "allowed": 1,
-          "stars": 0,
-          "clan_stars": 0,
-          "attack_rows": []
+          "stars": 3,
+          "clan_stars": 3,
+          "attack_rows": [
+            {
+              "stars": 3,
+              "destruction": 100.0,
+              "own_th": 10,
+              "target_th": 9,
+              "target_name": "LordPizza",
+              "contribution": 3,
+              "mirror": 0
+            }
+          ]
         },
         {
           "war_id": "5ab67f746cf4f651",
@@ -23387,15 +23417,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 5
+          "total": 6
         },
         "CW": {
           "missed": 0,
           "total": 5
         },
         "average": {
-          "value": 2.8666666666666667,
-          "attacks": 15
+          "value": 2.8125,
+          "attacks": 16
         },
         "raids": {
           "missed": 3,
@@ -23436,7 +23466,7 @@
       "army": {
         "weight": 2281,
         "with_potions": 5701,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(255,179,209)",
         "potion_color": "rgb(209,22,150)"
       },
@@ -23461,15 +23491,15 @@
           "success": 10
         },
         "CWL": {
-          "wars": 5,
-          "attended": 5,
+          "wars": 6,
+          "attended": 6,
           "missed": 0,
-          "attacks": 5,
-          "stars": 13,
-          "clan_stars": 13,
-          "average": 2.6,
+          "attacks": 6,
+          "stars": 15,
+          "clan_stars": 15,
+          "average": 2.5,
           "attendance_rate": 100,
-          "success": 4
+          "success": 5
         }
       },
       "wars": [
@@ -23480,7 +23510,7 @@
           "month": "2026-12",
           "date_label": "2026-12-10",
           "opponent": "PNF",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
           "attacks": 0,
           "allowed": 1,
@@ -23495,8 +23525,8 @@
           "month": "2026-12",
           "date_label": "2026-12-09",
           "opponent": "LEGENDARIOS",
-          "state": "inWar",
-          "ended": false,
+          "state": "warEnded",
+          "ended": true,
           "attacks": 1,
           "allowed": 1,
           "stars": 2,
@@ -23814,7 +23844,7 @@
           "date": "2026-12-09",
           "town_hall": 16,
           "league": "Golem League 21",
-          "donated": 599,
+          "donated": 601,
           "received": 224
         },
         {
@@ -24390,7 +24420,7 @@
       "army": {
         "weight": 3195,
         "with_potions": 4542,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(255,118,172)",
         "potion_color": "rgb(253,31,120)"
       },
@@ -26234,7 +26264,7 @@
       "army": {
         "weight": 3345,
         "with_potions": 3796,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(255,108,166)",
         "potion_color": "rgb(255,78,147)"
       },
@@ -27915,15 +27945,15 @@
       "removal": {
         "CWL": {
           "missed": 2,
-          "total": 4
+          "total": 5
         },
         "CW": {
           "missed": 0,
           "total": 8
         },
         "average": {
-          "value": 1.9375,
-          "attacks": 16
+          "value": 1.8235294117647058,
+          "attacks": 17
         },
         "raids": {
           "missed": 0,
@@ -28010,10 +28040,10 @@
         ]
       },
       "army": {
-        "weight": 1842,
+        "weight": 1847,
         "with_potions": 3917,
-        "updated": "2026-12-09 03:04",
-        "color": "rgb(255,208,226)",
+        "updated": "2026-12-09 18:01",
+        "color": "rgb(255,207,226)",
         "potion_color": "rgb(255,70,143)"
       },
       "role": "coLeader",
@@ -28022,7 +28052,7 @@
       "active": true,
       "town_hall": 15,
       "league": 18,
-      "days": 41,
+      "days": 42,
       "first_seen": "2026-10-28",
       "stats": {
         "CW": {
@@ -28037,14 +28067,14 @@
           "success": 9
         },
         "CWL": {
-          "wars": 4,
-          "attended": 2,
+          "wars": 5,
+          "attended": 3,
           "missed": 2,
-          "attacks": 2,
+          "attacks": 3,
           "stars": 5,
           "clan_stars": 5,
-          "average": 2.5,
-          "attendance_rate": 50,
+          "average": 1.7,
+          "attendance_rate": 60,
           "success": 2
         }
       },
@@ -28056,7 +28086,7 @@
           "month": "2026-12",
           "date_label": "2026-12-10",
           "opponent": "PNF",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
           "attacks": 0,
           "allowed": 1,
@@ -28071,8 +28101,8 @@
           "month": "2026-12",
           "date_label": "2026-12-09",
           "opponent": "LEGENDARIOS",
-          "state": "inWar",
-          "ended": false,
+          "state": "warEnded",
+          "ended": true,
           "attacks": 1,
           "allowed": 1,
           "stars": 0,
@@ -28430,7 +28460,7 @@
           "town_hall": 15,
           "league": "Witch League 18",
           "donated": 0,
-          "received": 417
+          "received": 462
         },
         {
           "date": "2026-12-08",
@@ -28655,15 +28685,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 6
+          "total": 7
         },
         "CW": {
           "missed": 0,
           "total": 9
         },
         "average": {
-          "value": 2.5416666666666665,
-          "attacks": 24
+          "value": 2.48,
+          "attacks": 25
         },
         "raids": {
           "missed": 5,
@@ -28702,11 +28732,11 @@
         "history": []
       },
       "army": {
-        "weight": 1722,
-        "with_potions": 4495,
-        "updated": "2026-12-09 03:04",
-        "color": "rgb(255,216,231)",
-        "potion_color": "rgb(255,31,119)"
+        "weight": 1727,
+        "with_potions": 4545,
+        "updated": "2026-12-09 18:01",
+        "color": "rgb(255,215,231)",
+        "potion_color": "rgb(253,31,120)"
       },
       "role": "member",
       "slug": "611789a02b5f66eb",
@@ -28714,7 +28744,7 @@
       "active": true,
       "town_hall": 15,
       "league": 17,
-      "days": 41,
+      "days": 42,
       "first_seen": "2026-10-28",
       "stats": {
         "CW": {
@@ -28729,13 +28759,13 @@
           "success": 17
         },
         "CWL": {
-          "wars": 12,
-          "attended": 12,
+          "wars": 13,
+          "attended": 13,
           "missed": 0,
-          "attacks": 12,
-          "stars": 33,
-          "clan_stars": 33,
-          "average": 2.8,
+          "attacks": 13,
+          "stars": 34,
+          "clan_stars": 34,
+          "average": 2.6,
           "attendance_rate": 100,
           "success": 12
         }
@@ -28748,8 +28778,8 @@
           "month": "2026-12",
           "date_label": "2026-12-09",
           "opponent": "LEGENDARIOS",
-          "state": "inWar",
-          "ended": false,
+          "state": "warEnded",
+          "ended": true,
           "attacks": 1,
           "allowed": 1,
           "stars": 1,
@@ -29767,10 +29797,10 @@
         ]
       },
       "army": {
-        "weight": 1724,
+        "weight": 1734,
         "with_potions": 2412,
-        "updated": "2026-12-09 03:04",
-        "color": "rgb(255,216,231)",
+        "updated": "2026-12-09 18:01",
+        "color": "rgb(255,215,231)",
         "potion_color": "rgb(255,170,203)"
       },
       "role": "coLeader",
@@ -29779,7 +29809,7 @@
       "active": true,
       "town_hall": 11,
       "league": 9,
-      "days": 41,
+      "days": 42,
       "first_seen": "2026-10-28",
       "stats": {
         "CW": {
@@ -29813,13 +29843,23 @@
           "month": "2026-12",
           "date_label": "2026-12-10",
           "opponent": "PNF",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
-          "attacks": 0,
+          "attacks": 1,
           "allowed": 1,
-          "stars": 0,
-          "clan_stars": 0,
-          "attack_rows": []
+          "stars": 2,
+          "clan_stars": 2,
+          "attack_rows": [
+            {
+              "stars": 2,
+              "destruction": 98.0,
+              "own_th": 11,
+              "target_th": 11,
+              "target_name": "Clasheur",
+              "contribution": 2,
+              "mirror": 0
+            }
+          ]
         },
         {
           "war_id": "5ab67f746cf4f651",
@@ -30231,8 +30271,8 @@
           "date": "2026-12-09",
           "town_hall": 11,
           "league": "Archer League 9",
-          "donated": 91,
-          "received": 0
+          "donated": 92,
+          "received": 67
         },
         {
           "date": "2026-12-08",
@@ -30828,7 +30868,7 @@
       "army": {
         "weight": 2411,
         "with_potions": 2871,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(255,170,203)",
         "potion_color": "rgb(255,139,185)"
       },
@@ -30838,7 +30878,7 @@
       "active": true,
       "town_hall": 12,
       "league": 8,
-      "days": 41,
+      "days": 42,
       "first_seen": "2026-10-28",
       "stats": {
         "CW": {
@@ -31529,7 +31569,7 @@
       "army": {
         "weight": 3202,
         "with_potions": 4268,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(255,117,171)",
         "potion_color": "rgb(255,47,128)"
       },
@@ -31539,7 +31579,7 @@
       "active": true,
       "town_hall": 14,
       "league": 15,
-      "days": 41,
+      "days": 42,
       "first_seen": "2026-10-28",
       "stats": {
         "CW": {
@@ -32092,15 +32132,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 2
+          "total": 3
         },
         "CW": {
           "missed": 0,
           "total": 3
         },
         "average": {
-          "value": 2.875,
-          "attacks": 8
+          "value": 2.5555555555555554,
+          "attacks": 9
         },
         "raids": {
           "missed": 5,
@@ -32141,7 +32181,7 @@
       "army": {
         "weight": 1686,
         "with_potions": 4469,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(255,218,233)",
         "potion_color": "rgb(255,33,120)"
       },
@@ -32151,7 +32191,7 @@
       "active": true,
       "town_hall": 15,
       "league": 17,
-      "days": 41,
+      "days": 42,
       "first_seen": "2026-10-28",
       "stats": {
         "CW": {
@@ -32166,14 +32206,14 @@
           "success": 8
         },
         "CWL": {
-          "wars": 8,
-          "attended": 7,
+          "wars": 9,
+          "attended": 8,
           "missed": 1,
-          "attacks": 7,
+          "attacks": 8,
           "stars": 15,
           "clan_stars": 15,
-          "average": 2.1,
-          "attendance_rate": 88,
+          "average": 1.9,
+          "attendance_rate": 89,
           "success": 5
         }
       },
@@ -32185,7 +32225,7 @@
           "month": "2026-12",
           "date_label": "2026-12-10",
           "opponent": "PNF",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
           "attacks": 0,
           "allowed": 1,
@@ -32200,8 +32240,8 @@
           "month": "2026-12",
           "date_label": "2026-12-09",
           "opponent": "LEGENDARIOS",
-          "state": "inWar",
-          "ended": false,
+          "state": "warEnded",
+          "ended": true,
           "attacks": 1,
           "allowed": 1,
           "stars": 0,
@@ -32818,15 +32858,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 6
+          "total": 7
         },
         "CW": {
           "missed": 0,
           "total": 0
         },
         "average": {
-          "value": 2.6666666666666665,
-          "attacks": 6
+          "value": 2.5714285714285716,
+          "attacks": 7
         },
         "raids": {
           "missed": 4,
@@ -32837,7 +32877,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 1,
+          "changes": 2,
           "comparisons": 25,
           "known": true
         }
@@ -32883,7 +32923,7 @@
       "army": {
         "weight": 3412,
         "with_potions": 3712,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(255,103,163)",
         "potion_color": "rgb(255,84,151)"
       },
@@ -32908,15 +32948,15 @@
           "success": 2
         },
         "CWL": {
-          "wars": 12,
-          "attended": 12,
+          "wars": 13,
+          "attended": 13,
           "missed": 0,
-          "attacks": 12,
-          "stars": 32,
-          "clan_stars": 32,
-          "average": 2.7,
+          "attacks": 13,
+          "stars": 34,
+          "clan_stars": 34,
+          "average": 2.6,
           "attendance_rate": 100,
-          "success": 11
+          "success": 12
         }
       },
       "wars": [
@@ -32927,13 +32967,23 @@
           "month": "2026-12",
           "date_label": "2026-12-10",
           "opponent": "PNF",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
-          "attacks": 0,
+          "attacks": 1,
           "allowed": 1,
-          "stars": 0,
-          "clan_stars": 0,
-          "attack_rows": []
+          "stars": 3,
+          "clan_stars": 3,
+          "attack_rows": [
+            {
+              "stars": 3,
+              "destruction": 100.0,
+              "own_th": 13,
+              "target_th": 14,
+              "target_name": "Mister33",
+              "contribution": 3,
+              "mirror": 0
+            }
+          ]
         },
         {
           "war_id": "7fdabdbf09c01d82",
@@ -32942,8 +32992,8 @@
           "month": "2026-12",
           "date_label": "2026-12-09",
           "opponent": "LEGENDARIOS",
-          "state": "inWar",
-          "ended": false,
+          "state": "warEnded",
+          "ended": true,
           "attacks": 1,
           "allowed": 1,
           "stars": 2,
@@ -33300,7 +33350,7 @@
           "date": "2026-12-09",
           "town_hall": 13,
           "league": "Unranked",
-          "donated": 67,
+          "donated": 69,
           "received": 0
         },
         {
@@ -33993,7 +34043,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 11,
+          "changes": 12,
           "comparisons": 25,
           "known": true
         }
@@ -34021,10 +34071,10 @@
         "history": []
       },
       "army": {
-        "weight": 2837,
+        "weight": 2849,
         "with_potions": 3342,
-        "updated": "2026-12-09 03:04",
-        "color": "rgb(255,142,186)",
+        "updated": "2026-12-09 18:01",
+        "color": "rgb(255,141,186)",
         "potion_color": "rgb(255,108,166)"
       },
       "role": "admin",
@@ -34201,8 +34251,8 @@
           "date": "2026-12-09",
           "town_hall": 13,
           "league": "Unranked",
-          "donated": 3,
-          "received": 124
+          "donated": 6,
+          "received": 171
         },
         {
           "date": "2026-12-08",
@@ -34525,7 +34575,7 @@
       "army": {
         "weight": 1822,
         "with_potions": 1852,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(255,209,227)",
         "potion_color": "rgb(255,207,226)"
       },
@@ -35803,7 +35853,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 6,
+          "changes": 7,
           "comparisons": 24,
           "known": true
         }
@@ -35831,10 +35881,10 @@
         "history": []
       },
       "army": {
-        "weight": 1580,
-        "with_potions": 2228,
-        "updated": "2026-12-09 03:04",
-        "color": "rgb(255,225,237)",
+        "weight": 1596,
+        "with_potions": 2234,
+        "updated": "2026-12-09 18:01",
+        "color": "rgb(255,224,236)",
         "potion_color": "rgb(255,182,211)"
       },
       "role": "admin",
@@ -35877,13 +35927,23 @@
           "month": "2026-12",
           "date_label": "2026-12-10",
           "opponent": "PNF",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
-          "attacks": 0,
+          "attacks": 1,
           "allowed": 1,
-          "stars": 0,
-          "clan_stars": 0,
-          "attack_rows": []
+          "stars": 3,
+          "clan_stars": 3,
+          "attack_rows": [
+            {
+              "stars": 3,
+              "destruction": 100.0,
+              "own_th": 11,
+              "target_th": 11,
+              "target_name": "GinTonic",
+              "contribution": 3,
+              "mirror": 0
+            }
+          ]
         },
         {
           "war_id": "366d3b7b9a096693",
@@ -36115,7 +36175,7 @@
           "date": "2026-12-09",
           "town_hall": 11,
           "league": "Barbarian League 6",
-          "donated": 20,
+          "donated": 35,
           "received": 0
         },
         {
@@ -37021,7 +37081,7 @@
       "army": {
         "weight": 2422,
         "with_potions": 2422,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(255,169,203)",
         "potion_color": "rgb(255,169,203)"
       },
@@ -37031,7 +37091,7 @@
       "active": true,
       "town_hall": 11,
       "league": 9,
-      "days": 40,
+      "days": 41,
       "first_seen": "2026-10-29",
       "stats": {
         "CW": {
@@ -42570,7 +42630,7 @@
       "army": {
         "weight": 1722,
         "with_potions": 1862,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(255,216,231)",
         "potion_color": "rgb(255,206,226)"
       },
@@ -42580,7 +42640,7 @@
       "active": true,
       "town_hall": 10,
       "league": 7,
-      "days": 32,
+      "days": 33,
       "first_seen": "2026-11-06",
       "stats": {
         "CW": {
@@ -42874,15 +42934,15 @@
       "removal": {
         "CWL": {
           "missed": 1,
-          "total": 1
+          "total": 2
         },
         "CW": {
           "missed": 0,
           "total": 0
         },
         "average": {
-          "value": null,
-          "attacks": 0
+          "value": 3.0,
+          "attacks": 1
         },
         "raids": {
           "missed": 4,
@@ -42923,7 +42983,7 @@
       "army": {
         "weight": 4701,
         "with_potions": 5291,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(247,30,124)",
         "potion_color": "rgb(225,25,139)"
       },
@@ -42948,15 +43008,15 @@
           "success": 0
         },
         "CWL": {
-          "wars": 1,
-          "attended": 0,
+          "wars": 2,
+          "attended": 1,
           "missed": 1,
-          "attacks": 0,
-          "stars": 0,
-          "clan_stars": 0,
-          "average": 0,
-          "attendance_rate": 0,
-          "success": 0
+          "attacks": 1,
+          "stars": 3,
+          "clan_stars": 3,
+          "average": 3.0,
+          "attendance_rate": 50,
+          "success": 1
         }
       },
       "wars": [
@@ -42967,8 +43027,8 @@
           "month": "2026-12",
           "date_label": "2026-12-09",
           "opponent": "LEGENDARIOS",
-          "state": "inWar",
-          "ended": false,
+          "state": "warEnded",
+          "ended": true,
           "attacks": 1,
           "allowed": 1,
           "stars": 3,
@@ -43491,8 +43551,8 @@
     {
       "removal": {
         "CWL": {
-          "missed": 0,
-          "total": 0
+          "missed": 1,
+          "total": 1
         },
         "CW": {
           "missed": 2,
@@ -43539,11 +43599,11 @@
         "history": []
       },
       "army": {
-        "weight": 2520,
-        "with_potions": 5401,
-        "updated": "2026-12-09 03:04",
-        "color": "rgb(255,163,199)",
-        "potion_color": "rgb(220,24,142)"
+        "weight": 2530,
+        "with_potions": 5441,
+        "updated": "2026-12-09 18:01",
+        "color": "rgb(255,162,199)",
+        "potion_color": "rgb(219,24,143)"
       },
       "role": "member",
       "slug": "132e9dd279d8fedf",
@@ -43551,7 +43611,7 @@
       "active": true,
       "town_hall": 16,
       "league": 20,
-      "days": 24,
+      "days": 25,
       "first_seen": "2026-11-14",
       "stats": {
         "CW": {
@@ -43566,9 +43626,9 @@
           "success": 4
         },
         "CWL": {
-          "wars": 0,
+          "wars": 1,
           "attended": 0,
-          "missed": 0,
+          "missed": 1,
           "attacks": 0,
           "stars": 0,
           "clan_stars": 0,
@@ -43585,8 +43645,8 @@
           "month": "2026-12",
           "date_label": "2026-12-09",
           "opponent": "LEGENDARIOS",
-          "state": "inWar",
-          "ended": false,
+          "state": "warEnded",
+          "ended": true,
           "attacks": 0,
           "allowed": 1,
           "stars": 0,
@@ -43859,8 +43919,8 @@
     {
       "removal": {
         "CWL": {
-          "missed": 0,
-          "total": 5
+          "missed": 1,
+          "total": 6
         },
         "CW": {
           "missed": 0,
@@ -43879,7 +43939,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 12,
+          "changes": 13,
           "comparisons": 18,
           "known": true
         }
@@ -43916,11 +43976,11 @@
         ]
       },
       "army": {
-        "weight": 3935,
-        "with_potions": 4436,
-        "updated": "2026-12-09 03:04",
-        "color": "rgb(255,69,142)",
-        "potion_color": "rgb(255,35,122)"
+        "weight": 3940,
+        "with_potions": 4486,
+        "updated": "2026-12-09 18:01",
+        "color": "rgb(255,68,142)",
+        "potion_color": "rgb(255,32,120)"
       },
       "role": "coLeader",
       "slug": "420849edbe90d96a",
@@ -43928,7 +43988,7 @@
       "active": true,
       "town_hall": 14,
       "league": 18,
-      "days": 24,
+      "days": 25,
       "first_seen": "2026-11-14",
       "stats": {
         "CW": {
@@ -43943,14 +44003,14 @@
           "success": 15
         },
         "CWL": {
-          "wars": 5,
+          "wars": 6,
           "attended": 5,
-          "missed": 0,
+          "missed": 1,
           "attacks": 5,
           "stars": 12,
           "clan_stars": 12,
           "average": 2.4,
-          "attendance_rate": 100,
+          "attendance_rate": 83,
           "success": 4
         }
       },
@@ -43962,13 +44022,23 @@
           "month": "2026-12",
           "date_label": "2026-12-10",
           "opponent": "PNF",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
-          "attacks": 0,
+          "attacks": 1,
           "allowed": 1,
-          "stars": 0,
-          "clan_stars": 0,
-          "attack_rows": []
+          "stars": 1,
+          "clan_stars": 1,
+          "attack_rows": [
+            {
+              "stars": 1,
+              "destruction": 49.0,
+              "own_th": 14,
+              "target_th": 15,
+              "target_name": "Shadoww3",
+              "contribution": 1,
+              "mirror": 0
+            }
+          ]
         },
         {
           "war_id": "7fdabdbf09c01d82",
@@ -43977,8 +44047,8 @@
           "month": "2026-12",
           "date_label": "2026-12-09",
           "opponent": "LEGENDARIOS",
-          "state": "inWar",
-          "ended": false,
+          "state": "warEnded",
+          "ended": true,
           "attacks": 0,
           "allowed": 1,
           "stars": 0,
@@ -44388,8 +44458,8 @@
           "date": "2026-12-09",
           "town_hall": 14,
           "league": "Witch League 18",
-          "donated": 83,
-          "received": 0
+          "donated": 195,
+          "received": 48
         },
         {
           "date": "2026-12-08",
@@ -44609,7 +44679,7 @@
       "army": {
         "weight": 2418,
         "with_potions": 3916,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(255,170,203)",
         "potion_color": "rgb(255,70,143)"
       },
@@ -44619,7 +44689,7 @@
       "active": true,
       "town_hall": 14,
       "league": 14,
-      "days": 24,
+      "days": 25,
       "first_seen": "2026-11-14",
       "stats": {
         "CW": {
@@ -44943,11 +45013,11 @@
         ]
       },
       "army": {
-        "weight": 2572,
-        "with_potions": 3091,
-        "updated": "2026-12-09 03:04",
-        "color": "rgb(255,159,197)",
-        "potion_color": "rgb(255,125,176)"
+        "weight": 2618,
+        "with_potions": 3131,
+        "updated": "2026-12-09 18:01",
+        "color": "rgb(255,156,195)",
+        "potion_color": "rgb(255,122,174)"
       },
       "role": "member",
       "slug": "b8b903bac140d51b",
@@ -44955,7 +45025,7 @@
       "active": true,
       "town_hall": 12,
       "league": 11,
-      "days": 24,
+      "days": 25,
       "first_seen": "2026-11-14",
       "stats": {
         "CW": {
@@ -44989,13 +45059,23 @@
           "month": "2026-12",
           "date_label": "2026-12-10",
           "opponent": "PNF",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
-          "attacks": 0,
+          "attacks": 1,
           "allowed": 1,
-          "stars": 0,
-          "clan_stars": 0,
-          "attack_rows": []
+          "stars": 3,
+          "clan_stars": 3,
+          "attack_rows": [
+            {
+              "stars": 3,
+              "destruction": 100.0,
+              "own_th": 12,
+              "target_th": 12,
+              "target_name": "Ykowyk",
+              "contribution": 3,
+              "mirror": 0
+            }
+          ]
         },
         {
           "war_id": "366d3b7b9a096693",
@@ -45323,7 +45403,7 @@
       "army": {
         "weight": 1652,
         "with_potions": 1826,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(255,220,234)",
         "potion_color": "rgb(255,209,227)"
       },
@@ -45333,7 +45413,7 @@
       "active": true,
       "town_hall": 10,
       "league": 8,
-      "days": 24,
+      "days": 25,
       "first_seen": "2026-11-14",
       "stats": {
         "CW": {
@@ -47183,15 +47263,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 5
+          "total": 6
         },
         "CW": {
           "missed": 0,
           "total": 2
         },
         "average": {
-          "value": 1.8888888888888888,
-          "attacks": 9
+          "value": 1.9,
+          "attacks": 10
         },
         "raids": {
           "missed": 0,
@@ -47258,9 +47338,9 @@
         ]
       },
       "army": {
-        "weight": 3141,
+        "weight": 3146,
         "with_potions": 4200,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(255,121,174)",
         "potion_color": "rgb(255,51,131)"
       },
@@ -47285,15 +47365,15 @@
           "success": 3
         },
         "CWL": {
-          "wars": 5,
-          "attended": 5,
+          "wars": 6,
+          "attended": 6,
           "missed": 0,
-          "attacks": 5,
-          "stars": 9,
-          "clan_stars": 9,
+          "attacks": 6,
+          "stars": 11,
+          "clan_stars": 11,
           "average": 1.8,
           "attendance_rate": 100,
-          "success": 4
+          "success": 5
         }
       },
       "wars": [
@@ -47304,8 +47384,8 @@
           "month": "2026-12",
           "date_label": "2026-12-09",
           "opponent": "LEGENDARIOS",
-          "state": "inWar",
-          "ended": false,
+          "state": "warEnded",
+          "ended": true,
           "attacks": 1,
           "allowed": 1,
           "stars": 2,
@@ -47521,7 +47601,7 @@
           "date": "2026-12-09",
           "town_hall": 14,
           "league": "Valkyrie League 14",
-          "donated": 94,
+          "donated": 184,
           "received": 462
         },
         {
@@ -48260,7 +48340,7 @@
           "total": 0
         },
         "donations": {
-          "changes": 1,
+          "changes": 2,
           "comparisons": 12,
           "known": true
         }
@@ -48308,10 +48388,10 @@
         ]
       },
       "army": {
-        "weight": 2653,
+        "weight": 2665,
         "with_potions": 3588,
-        "updated": "2026-12-09 03:04",
-        "color": "rgb(255,154,194)",
+        "updated": "2026-12-09 18:01",
+        "color": "rgb(255,153,193)",
         "potion_color": "rgb(255,92,156)"
       },
       "role": "admin",
@@ -48320,7 +48400,7 @@
       "active": true,
       "town_hall": 13,
       "league": 12,
-      "days": 11,
+      "days": 12,
       "first_seen": "2026-11-27",
       "stats": {
         "CW": {
@@ -48352,7 +48432,7 @@
           "date": "2026-12-09",
           "town_hall": 13,
           "league": "Wizard League 12",
-          "donated": 30,
+          "donated": 78,
           "received": 0
         },
         {
@@ -48677,7 +48757,7 @@
       "army": {
         "weight": 3083,
         "with_potions": 3546,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(255,125,176)",
         "potion_color": "rgb(255,95,158)"
       },
@@ -48937,15 +49017,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 5
+          "total": 6
         },
         "CW": {
           "missed": 0,
           "total": 0
         },
         "average": {
-          "value": 2.8,
-          "attacks": 5
+          "value": 2.3333333333333335,
+          "attacks": 6
         },
         "raids": {
           "missed": 0,
@@ -48998,7 +49078,7 @@
       "army": {
         "weight": 3479,
         "with_potions": 3798,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(255,99,160)",
         "potion_color": "rgb(255,78,147)"
       },
@@ -49023,13 +49103,13 @@
           "success": 0
         },
         "CWL": {
-          "wars": 5,
-          "attended": 5,
+          "wars": 6,
+          "attended": 6,
           "missed": 0,
-          "attacks": 5,
+          "attacks": 6,
           "stars": 14,
           "clan_stars": 14,
-          "average": 2.8,
+          "average": 2.3,
           "attendance_rate": 100,
           "success": 5
         }
@@ -49042,13 +49122,23 @@
           "month": "2026-12",
           "date_label": "2026-12-10",
           "opponent": "PNF",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
-          "attacks": 0,
+          "attacks": 1,
           "allowed": 1,
-          "stars": 0,
-          "clan_stars": 0,
-          "attack_rows": []
+          "stars": 1,
+          "clan_stars": 1,
+          "attack_rows": [
+            {
+              "stars": 1,
+              "destruction": 72.0,
+              "own_th": 13,
+              "target_th": 14,
+              "target_name": "Shadoww2",
+              "contribution": 1,
+              "mirror": 0
+            }
+          ]
         },
         {
           "war_id": "7fdabdbf09c01d82",
@@ -49057,8 +49147,8 @@
           "month": "2026-12",
           "date_label": "2026-12-09",
           "opponent": "LEGENDARIOS",
-          "state": "inWar",
-          "ended": false,
+          "state": "warEnded",
+          "ended": true,
           "attacks": 1,
           "allowed": 1,
           "stars": 0,
@@ -49271,15 +49361,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 5
+          "total": 6
         },
         "CW": {
           "missed": 0,
           "total": 0
         },
         "average": {
-          "value": 2.4,
-          "attacks": 5
+          "value": 2.3333333333333335,
+          "attacks": 6
         },
         "raids": {
           "missed": 0,
@@ -49332,7 +49422,7 @@
       "army": {
         "weight": 4554,
         "with_potions": 5303,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(253,31,120)",
         "potion_color": "rgb(224,25,139)"
       },
@@ -49357,15 +49447,15 @@
           "success": 0
         },
         "CWL": {
-          "wars": 5,
-          "attended": 5,
+          "wars": 6,
+          "attended": 6,
           "missed": 0,
-          "attacks": 5,
-          "stars": 12,
-          "clan_stars": 12,
-          "average": 2.4,
+          "attacks": 6,
+          "stars": 14,
+          "clan_stars": 14,
+          "average": 2.3,
           "attendance_rate": 100,
-          "success": 5
+          "success": 6
         }
       },
       "wars": [
@@ -49376,7 +49466,7 @@
           "month": "2026-12",
           "date_label": "2026-12-10",
           "opponent": "PNF",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
           "attacks": 0,
           "allowed": 1,
@@ -49391,8 +49481,8 @@
           "month": "2026-12",
           "date_label": "2026-12-09",
           "opponent": "LEGENDARIOS",
-          "state": "inWar",
-          "ended": false,
+          "state": "warEnded",
+          "ended": true,
           "attacks": 1,
           "allowed": 1,
           "stars": 2,
@@ -49605,15 +49695,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 5
+          "total": 6
         },
         "CW": {
           "missed": 0,
           "total": 0
         },
         "average": {
-          "value": 2.4,
-          "attacks": 5
+          "value": 2.3333333333333335,
+          "attacks": 6
         },
         "raids": {
           "missed": 0,
@@ -49664,9 +49754,9 @@
         ]
       },
       "army": {
-        "weight": 3702,
+        "weight": 3712,
         "with_potions": 4432,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(255,84,151)",
         "potion_color": "rgb(255,36,122)"
       },
@@ -49691,15 +49781,15 @@
           "success": 0
         },
         "CWL": {
-          "wars": 5,
-          "attended": 5,
+          "wars": 6,
+          "attended": 6,
           "missed": 0,
-          "attacks": 5,
-          "stars": 12,
-          "clan_stars": 12,
-          "average": 2.4,
+          "attacks": 6,
+          "stars": 14,
+          "clan_stars": 14,
+          "average": 2.3,
           "attendance_rate": 100,
-          "success": 5
+          "success": 6
         }
       },
       "wars": [
@@ -49710,7 +49800,7 @@
           "month": "2026-12",
           "date_label": "2026-12-10",
           "opponent": "PNF",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
           "attacks": 0,
           "allowed": 1,
@@ -49725,8 +49815,8 @@
           "month": "2026-12",
           "date_label": "2026-12-09",
           "opponent": "LEGENDARIOS",
-          "state": "inWar",
-          "ended": false,
+          "state": "warEnded",
+          "ended": true,
           "attacks": 1,
           "allowed": 1,
           "stars": 2,
@@ -49939,15 +50029,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 5
+          "total": 6
         },
         "CW": {
           "missed": 0,
           "total": 0
         },
         "average": {
-          "value": 2.6,
-          "attacks": 5
+          "value": 2.3333333333333335,
+          "attacks": 6
         },
         "raids": {
           "missed": 0,
@@ -50000,7 +50090,7 @@
       "army": {
         "weight": 3389,
         "with_potions": 3786,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(255,105,164)",
         "potion_color": "rgb(255,79,148)"
       },
@@ -50025,13 +50115,13 @@
           "success": 0
         },
         "CWL": {
-          "wars": 5,
-          "attended": 5,
+          "wars": 6,
+          "attended": 6,
           "missed": 0,
-          "attacks": 5,
-          "stars": 13,
-          "clan_stars": 13,
-          "average": 2.6,
+          "attacks": 6,
+          "stars": 14,
+          "clan_stars": 14,
+          "average": 2.3,
           "attendance_rate": 100,
           "success": 5
         }
@@ -50044,13 +50134,23 @@
           "month": "2026-12",
           "date_label": "2026-12-10",
           "opponent": "PNF",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
-          "attacks": 0,
+          "attacks": 1,
           "allowed": 1,
-          "stars": 0,
-          "clan_stars": 0,
-          "attack_rows": []
+          "stars": 3,
+          "clan_stars": 3,
+          "attack_rows": [
+            {
+              "stars": 3,
+              "destruction": 100.0,
+              "own_th": 13,
+              "target_th": 13,
+              "target_name": "Hasec",
+              "contribution": 3,
+              "mirror": 0
+            }
+          ]
         },
         {
           "war_id": "7fdabdbf09c01d82",
@@ -50059,8 +50159,8 @@
           "month": "2026-12",
           "date_label": "2026-12-09",
           "opponent": "LEGENDARIOS",
-          "state": "inWar",
-          "ended": false,
+          "state": "warEnded",
+          "ended": true,
           "attacks": 1,
           "allowed": 1,
           "stars": 1,
@@ -50318,7 +50418,7 @@
       "army": {
         "weight": 3273,
         "with_potions": 3754,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(255,113,169)",
         "potion_color": "rgb(255,81,149)"
       },
@@ -50419,10 +50519,10 @@
         "history": []
       },
       "army": {
-        "weight": 3118,
-        "with_potions": 3854,
-        "updated": "2026-12-09 03:04",
-        "color": "rgb(255,123,175)",
+        "weight": 3126,
+        "with_potions": 3860,
+        "updated": "2026-12-09 18:01",
+        "color": "rgb(255,122,175)",
         "potion_color": "rgb(255,74,145)"
       },
       "role": "admin",
@@ -50524,7 +50624,7 @@
       "army": {
         "weight": 2314,
         "with_potions": 3340,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(255,176,207)",
         "potion_color": "rgb(255,108,166)"
       },
@@ -50601,7 +50701,7 @@
           "total": 0
         },
         "donations": {
-          "changes": 0,
+          "changes": 1,
           "comparisons": 1,
           "known": false
         }
@@ -50625,10 +50725,10 @@
         "history": []
       },
       "army": {
-        "weight": 3700,
+        "weight": 3719,
         "with_potions": 3816,
-        "updated": "2026-12-09 03:04",
-        "color": "rgb(255,84,151)",
+        "updated": "2026-12-09 18:01",
+        "color": "rgb(255,83,151)",
         "potion_color": "rgb(255,77,147)"
       },
       "role": "admin",
@@ -50669,7 +50769,7 @@
           "date": "2026-12-09",
           "town_hall": 13,
           "league": "Unranked",
-          "donated": 0,
+          "donated": 48,
           "received": 0
         },
         {
@@ -50730,7 +50830,7 @@
       "army": {
         "weight": 2913,
         "with_potions": 3704,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(255,137,183)",
         "potion_color": "rgb(255,84,151)"
       },
@@ -50833,7 +50933,7 @@
       "army": {
         "weight": 3731,
         "with_potions": 4030,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(255,82,150)",
         "potion_color": "rgb(255,62,138)"
       },
@@ -50917,9 +51017,14 @@
       },
       "games": {
         "current_season": "2026-11",
-        "current": null,
-        "total": null,
-        "seasons": []
+        "current": 0,
+        "total": 0,
+        "seasons": [
+          {
+            "season": "2026-11",
+            "points": 0
+          }
+        ]
       },
       "raids": {
         "total_loot": 0,
@@ -50931,7 +51036,7 @@
       "army": {
         "weight": 3695,
         "with_potions": 5806,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(255,85,152)",
         "potion_color": "rgb(205,21,152)"
       },
@@ -51008,9 +51113,14 @@
       },
       "games": {
         "current_season": "2026-11",
-        "current": null,
-        "total": null,
-        "seasons": []
+        "current": 0,
+        "total": 0,
+        "seasons": [
+          {
+            "season": "2026-11",
+            "points": 0
+          }
+        ]
       },
       "raids": {
         "total_loot": 0,
@@ -51020,9 +51130,9 @@
         "history": []
       },
       "army": {
-        "weight": 3181,
+        "weight": 3183,
         "with_potions": 3886,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(255,119,172)",
         "potion_color": "rgb(255,72,144)"
       },
@@ -51099,9 +51209,14 @@
       },
       "games": {
         "current_season": "2026-11",
-        "current": null,
-        "total": null,
-        "seasons": []
+        "current": 0,
+        "total": 0,
+        "seasons": [
+          {
+            "season": "2026-11",
+            "points": 0
+          }
+        ]
       },
       "raids": {
         "total_loot": 0,
@@ -51113,7 +51228,7 @@
       "army": {
         "weight": 3172,
         "with_potions": 3914,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(255,119,173)",
         "potion_color": "rgb(255,70,143)"
       },
@@ -51190,9 +51305,14 @@
       },
       "games": {
         "current_season": "2026-11",
-        "current": null,
-        "total": null,
-        "seasons": []
+        "current": 0,
+        "total": 0,
+        "seasons": [
+          {
+            "season": "2026-11",
+            "points": 0
+          }
+        ]
       },
       "raids": {
         "total_loot": 0,
@@ -51204,7 +51324,7 @@
       "army": {
         "weight": 3843,
         "with_potions": 5161,
-        "updated": "2026-12-09 03:04",
+        "updated": "2026-12-09 18:01",
         "color": "rgb(255,75,146)",
         "potion_color": "rgb(230,26,136)"
       },
@@ -51245,6 +51365,188 @@
         {
           "date": "2026-12-09",
           "town_hall": 15,
+          "league": "Unranked",
+          "donated": 0,
+          "received": 0
+        }
+      ]
+    },
+    {
+      "removal": {
+        "CWL": {
+          "missed": 0,
+          "total": 0
+        },
+        "CW": {
+          "missed": 0,
+          "total": 0
+        },
+        "average": {
+          "value": null,
+          "attacks": 0
+        },
+        "raids": {
+          "missed": 0,
+          "total": 0
+        },
+        "games": {
+          "missed": 0,
+          "total": 0
+        },
+        "donations": {
+          "changes": 0,
+          "comparisons": 0,
+          "known": false
+        }
+      },
+      "games": {
+        "current_season": "2026-11",
+        "current": null,
+        "total": null,
+        "seasons": []
+      },
+      "raids": {
+        "total_loot": 0,
+        "total_attacks": 0,
+        "count": 0,
+        "latest": null,
+        "history": []
+      },
+      "army": {
+        "weight": 2451,
+        "with_potions": 3410,
+        "updated": "2026-12-09 18:01",
+        "color": "rgb(255,167,202)",
+        "potion_color": "rgb(255,104,163)"
+      },
+      "role": "admin",
+      "slug": "4250d1407c413770",
+      "name": "ilua",
+      "active": true,
+      "town_hall": 13,
+      "league": 12,
+      "days": 0,
+      "first_seen": "2026-12-09",
+      "stats": {
+        "CW": {
+          "wars": 0,
+          "attended": 0,
+          "missed": 0,
+          "attacks": 0,
+          "stars": 0,
+          "clan_stars": 0,
+          "average": 0,
+          "attendance_rate": 0,
+          "success": 0
+        },
+        "CWL": {
+          "wars": 0,
+          "attended": 0,
+          "missed": 0,
+          "attacks": 0,
+          "stars": 0,
+          "clan_stars": 0,
+          "average": 0,
+          "attendance_rate": 0,
+          "success": 0
+        }
+      },
+      "wars": [],
+      "development": [
+        {
+          "date": "2026-12-09",
+          "town_hall": 13,
+          "league": "Wizard League 12",
+          "donated": 0,
+          "received": 0
+        }
+      ]
+    },
+    {
+      "removal": {
+        "CWL": {
+          "missed": 0,
+          "total": 0
+        },
+        "CW": {
+          "missed": 0,
+          "total": 0
+        },
+        "average": {
+          "value": null,
+          "attacks": 0
+        },
+        "raids": {
+          "missed": 0,
+          "total": 0
+        },
+        "games": {
+          "missed": 0,
+          "total": 0
+        },
+        "donations": {
+          "changes": 0,
+          "comparisons": 0,
+          "known": false
+        }
+      },
+      "games": {
+        "current_season": "2026-11",
+        "current": null,
+        "total": null,
+        "seasons": []
+      },
+      "raids": {
+        "total_loot": 0,
+        "total_attacks": 0,
+        "count": 0,
+        "latest": null,
+        "history": []
+      },
+      "army": {
+        "weight": 2486,
+        "with_potions": 3512,
+        "updated": "2026-12-09 18:01",
+        "color": "rgb(255,165,200)",
+        "potion_color": "rgb(255,97,159)"
+      },
+      "role": "admin",
+      "slug": "a0447092d615801a",
+      "name": "Ярик",
+      "active": true,
+      "town_hall": 13,
+      "league": 0,
+      "days": 0,
+      "first_seen": "2026-12-09",
+      "stats": {
+        "CW": {
+          "wars": 0,
+          "attended": 0,
+          "missed": 0,
+          "attacks": 0,
+          "stars": 0,
+          "clan_stars": 0,
+          "average": 0,
+          "attendance_rate": 0,
+          "success": 0
+        },
+        "CWL": {
+          "wars": 0,
+          "attended": 0,
+          "missed": 0,
+          "attacks": 0,
+          "stars": 0,
+          "clan_stars": 0,
+          "average": 0,
+          "attendance_rate": 0,
+          "success": 0
+        }
+      },
+      "wars": [],
+      "development": [
+        {
+          "date": "2026-12-09",
+          "town_hall": 13,
           "league": "Unranked",
           "donated": 0,
           "received": 0

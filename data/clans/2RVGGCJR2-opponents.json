@@ -1,12 +1,12 @@
 {
   "season": "2026-12-01",
-  "collected_at": "2026-12-09T03:06:17+03:00",
+  "collected_at": "2026-12-09T18:02:34+03:00",
   "columns": [
     {
       "own": true,
       "day": null,
       "name": "Blushing snow",
-      "total_stars": 233,
+      "total_stars": 257,
       "played": false,
       "state": "roster",
       "members": [
@@ -159,7 +159,7 @@
     {
       "day": 2,
       "name": "The Legends",
-      "total_stars": 269,
+      "total_stars": 297,
       "played": true,
       "state": "warEnded",
       "members": [
@@ -228,7 +228,7 @@
     {
       "day": 3,
       "name": "DOOMS~WORRIRS",
-      "total_stars": 158,
+      "total_stars": 180,
       "played": true,
       "state": "warEnded",
       "members": [
@@ -366,7 +366,7 @@
     {
       "day": 5,
       "name": "Ciruela",
-      "total_stars": 164,
+      "total_stars": 171,
       "played": true,
       "state": "warEnded",
       "members": [
@@ -435,9 +435,9 @@
     {
       "day": 6,
       "name": "LEGENDARIOS",
-      "total_stars": 196,
+      "total_stars": 224,
       "played": true,
-      "state": "inWar",
+      "state": "warEnded",
       "members": [
         {
           "th": 19,
@@ -504,69 +504,69 @@
     {
       "day": 7,
       "name": "PNF",
-      "total_stars": 76,
-      "played": false,
-      "state": "preparation",
+      "total_stars": 91,
+      "played": true,
+      "state": "inWar",
       "members": [
         {
           "th": 18,
-          "stars": null
+          "stars": 0
         },
         {
           "th": 18,
-          "stars": null
+          "stars": 0
         },
         {
           "th": 15,
-          "stars": null
+          "stars": 1
         },
         {
           "th": 15,
-          "stars": null
+          "stars": 0
         },
         {
           "th": 15,
-          "stars": null
+          "stars": 0
         },
         {
           "th": 14,
-          "stars": null
+          "stars": 3
         },
         {
           "th": 14,
-          "stars": null
+          "stars": 1
         },
         {
           "th": 13,
-          "stars": null
+          "stars": 3
         },
         {
           "th": 12,
-          "stars": null
+          "stars": 0
         },
         {
           "th": 12,
-          "stars": null
+          "stars": 3
         },
         {
           "th": 12,
-          "stars": null
+          "stars": 3
         },
         {
           "th": 11,
-          "stars": null
+          "stars": 3
         },
         {
           "th": 11,
-          "stars": null
+          "stars": 2
         },
         {
           "th": 11,
-          "stars": null
+          "stars": 2
         },
         {
           "th": 9,
-          "stars": null
+          "stars": 3
         }
       ]
     }
