@@ -1,25 +1,15 @@
 {
   "season": "2026-12-01",
-  "collected_at": "2026-12-08T00:02:38+03:00",
+  "collected_at": "2026-12-09T03:06:17+03:00",
   "columns": [
     {
       "own": true,
       "day": null,
       "name": "Blushing snow",
-      "total_stars": 206,
+      "total_stars": 233,
       "played": false,
       "state": "roster",
       "members": [
-        {
-          "th": 15,
-          "stars": null,
-          "name": "_ALI.034_"
-        },
-        {
-          "th": 16,
-          "stars": null,
-          "name": "Кент"
-        },
         {
           "th": 15,
           "stars": null,
@@ -39,11 +29,6 @@
           "th": 16,
           "stars": null,
           "name": "quuu131"
-        },
-        {
-          "th": 14,
-          "stars": null,
-          "name": "ruslan"
         },
         {
           "th": 15,
@@ -68,11 +53,6 @@
         {
           "th": 15,
           "stars": null,
-          "name": "Санёчек"
-        },
-        {
-          "th": 15,
-          "stars": null,
           "name": "K1rZa"
         },
         {
@@ -81,9 +61,29 @@
           "name": "scr"
         },
         {
-          "th": 13,
+          "th": 12,
           "stars": null,
-          "name": "Машенька"
+          "name": "Хохуль"
+        },
+        {
+          "th": 11,
+          "stars": null,
+          "name": "Cent"
+        },
+        {
+          "th": 11,
+          "stars": null,
+          "name": "маугли"
+        },
+        {
+          "th": 11,
+          "stars": null,
+          "name": "чилен"
+        },
+        {
+          "th": 10,
+          "stars": null,
+          "name": "HOAX"
         }
       ]
     },
@@ -159,7 +159,7 @@
     {
       "day": 2,
       "name": "The Legends",
-      "total_stars": 228,
+      "total_stars": 269,
       "played": true,
       "state": "warEnded",
       "members": [
@@ -228,7 +228,7 @@
     {
       "day": 3,
       "name": "DOOMS~WORRIRS",
-      "total_stars": 125,
+      "total_stars": 158,
       "played": true,
       "state": "warEnded",
       "members": [
@@ -297,7 +297,7 @@
     {
       "day": 4,
       "name": "sadat",
-      "total_stars": 134,
+      "total_stars": 170,
       "played": true,
       "state": "warEnded",
       "members": [
@@ -366,9 +366,9 @@
     {
       "day": 5,
       "name": "Ciruela",
-      "total_stars": 146,
+      "total_stars": 164,
       "played": true,
-      "state": "inWar",
+      "state": "warEnded",
       "members": [
         {
           "th": 18,
@@ -435,78 +435,78 @@
     {
       "day": 6,
       "name": "LEGENDARIOS",
-      "total_stars": 156,
-      "played": false,
-      "state": "preparation",
+      "total_stars": 196,
+      "played": true,
+      "state": "inWar",
       "members": [
         {
           "th": 19,
-          "stars": null
+          "stars": 0
         },
         {
           "th": 19,
-          "stars": null
+          "stars": 2
         },
         {
           "th": 19,
-          "stars": null
+          "stars": 0
         },
         {
           "th": 19,
-          "stars": null
+          "stars": 0
         },
         {
           "th": 19,
-          "stars": null
+          "stars": 0
         },
         {
           "th": 19,
-          "stars": null
+          "stars": 0
         },
         {
           "th": 17,
-          "stars": null
+          "stars": 0
         },
         {
           "th": 18,
-          "stars": null
+          "stars": 2
         },
         {
           "th": 18,
-          "stars": null
+          "stars": 1
         },
         {
           "th": 17,
-          "stars": null
+          "stars": 2
         },
         {
           "th": 17,
-          "stars": null
+          "stars": 2
         },
         {
           "th": 18,
-          "stars": null
+          "stars": 1
         },
         {
           "th": 17,
-          "stars": null
+          "stars": 2
         },
         {
           "th": 18,
-          "stars": null
+          "stars": 2
         },
         {
           "th": 12,
-          "stars": null
+          "stars": 3
         }
       ]
     },
     {
-      "day": null,
+      "day": 7,
       "name": "PNF",
-      "total_stars": 71,
+      "total_stars": 76,
       "played": false,
-      "state": "unknown",
+      "state": "preparation",
       "members": [
         {
           "th": 18,
