@@ -1,7 +1,7 @@
 {
   "version": 1,
   "clan_name": "Masters of War",
-  "generated": "10.12.2026, 08:59 МСК",
+  "generated": "10.12.2026, 16:05 МСК",
   "season": "2026-12",
   "players": [
     {
@@ -140,7 +140,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 19,
+          "changes": 20,
           "comparisons": 24,
           "known": true
         }
@@ -186,7 +186,7 @@
       "army": {
         "weight": 6909,
         "with_potions": null,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:03",
         "color": "rgb(162,13,180)",
         "potion_color": null
       },
@@ -559,8 +559,8 @@
           "date": "2026-12-10",
           "town_hall": 19,
           "league": "Titan League 26",
-          "donated": 1078,
-          "received": 582
+          "donated": 1203,
+          "received": 641
         },
         {
           "date": "2026-12-09",
@@ -887,7 +887,7 @@
       "army": {
         "weight": 5374,
         "with_potions": 5639,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:03",
         "color": "rgb(221,25,141)",
         "potion_color": "rgb(211,23,148)"
       },
@@ -931,7 +931,7 @@
           "month": "2026-12",
           "date_label": "2026-12-11",
           "opponent": "zako2018",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
           "attacks": 0,
           "allowed": 2,
@@ -1828,7 +1828,7 @@
       "army": {
         "weight": 5310,
         "with_potions": 6431,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:03",
         "color": "rgb(224,25,140)",
         "potion_color": "rgb(181,17,168)"
       },
@@ -1872,7 +1872,7 @@
           "month": "2026-12",
           "date_label": "2026-12-11",
           "opponent": "zako2018",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
           "attacks": 0,
           "allowed": 2,
@@ -2563,7 +2563,7 @@
       "army": {
         "weight": 5180,
         "with_potions": 6323,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:03",
         "color": "rgb(229,26,136)",
         "potion_color": "rgb(185,18,166)"
       },
@@ -4382,7 +4382,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 20,
+          "changes": 21,
           "comparisons": 24,
           "known": true
         }
@@ -4450,10 +4450,10 @@
         ]
       },
       "army": {
-        "weight": 4157,
+        "weight": 4164,
         "with_potions": 4696,
-        "updated": "2026-12-10 00:00",
-        "color": "rgb(255,54,133)",
+        "updated": "2026-12-10 16:03",
+        "color": "rgb(255,53,133)",
         "potion_color": "rgb(248,30,124)"
       },
       "role": "admin",
@@ -4992,8 +4992,8 @@
           "date": "2026-12-10",
           "town_hall": 14,
           "league": "Golem League 19",
-          "donated": 427,
-          "received": 579
+          "donated": 462,
+          "received": 657
         },
         {
           "date": "2026-12-09",
@@ -5312,7 +5312,7 @@
       "army": {
         "weight": 4259,
         "with_potions": 4638,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:03",
         "color": "rgb(255,47,129)",
         "potion_color": "rgb(250,30,122)"
       },
@@ -6191,10 +6191,10 @@
         ]
       },
       "army": {
-        "weight": 4999,
+        "weight": 5024,
         "with_potions": 6005,
-        "updated": "2026-12-10 00:00",
-        "color": "rgb(236,27,132)",
+        "updated": "2026-12-10 16:03",
+        "color": "rgb(235,27,132)",
         "potion_color": "rgb(197,20,157)"
       },
       "role": "admin",
@@ -6646,7 +6646,7 @@
           "town_hall": 16,
           "league": "P.E.K.K.A League 24",
           "donated": 1677,
-          "received": 441
+          "received": 488
         },
         {
           "date": "2026-12-09",
@@ -6948,10 +6948,10 @@
         ]
       },
       "army": {
-        "weight": 4199,
+        "weight": 4209,
         "with_potions": 4676,
-        "updated": "2026-12-10 00:00",
-        "color": "rgb(255,51,131)",
+        "updated": "2026-12-10 16:03",
+        "color": "rgb(255,50,131)",
         "potion_color": "rgb(248,30,123)"
       },
       "role": "admin",
@@ -6994,7 +6994,7 @@
           "month": "2026-12",
           "date_label": "2026-12-11",
           "opponent": "zako2018",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
           "attacks": 0,
           "allowed": 2,
@@ -8226,7 +8226,7 @@
       "army": {
         "weight": 3268,
         "with_potions": 4316,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:03",
         "color": "rgb(255,113,169)",
         "potion_color": "rgb(255,43,127)"
       },
@@ -8270,7 +8270,7 @@
           "month": "2026-12",
           "date_label": "2026-12-11",
           "opponent": "zako2018",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
           "attacks": 0,
           "allowed": 2,
@@ -9103,7 +9103,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 12,
+          "changes": 13,
           "comparisons": 24,
           "known": true
         }
@@ -9133,7 +9133,7 @@
       "army": {
         "weight": 4097,
         "with_potions": 4576,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:03",
         "color": "rgb(255,58,135)",
         "potion_color": "rgb(252,30,121)"
       },
@@ -9425,8 +9425,8 @@
           "date": "2026-12-10",
           "town_hall": 14,
           "league": "Witch League 18",
-          "donated": 86,
-          "received": 266
+          "donated": 217,
+          "received": 314
         },
         {
           "date": "2026-12-09",
@@ -9745,7 +9745,7 @@
       "army": {
         "weight": 3008,
         "with_potions": 3189,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:03",
         "color": "rgb(255,130,179)",
         "potion_color": "rgb(255,118,172)"
       },
@@ -9789,7 +9789,7 @@
           "month": "2026-12",
           "date_label": "2026-12-11",
           "opponent": "zako2018",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
           "attacks": 0,
           "allowed": 2,
@@ -10400,7 +10400,7 @@
       "army": {
         "weight": 3558,
         "with_potions": 4490,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:03",
         "color": "rgb(255,94,157)",
         "potion_color": "rgb(255,32,119)"
       },
@@ -10444,7 +10444,7 @@
           "month": "2026-12",
           "date_label": "2026-12-11",
           "opponent": "zako2018",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
           "attacks": 0,
           "allowed": 2,
@@ -11143,7 +11143,7 @@
       "army": {
         "weight": 3368,
         "with_potions": 4504,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:03",
         "color": "rgb(255,106,165)",
         "potion_color": "rgb(255,31,119)"
       },
@@ -12786,10 +12786,10 @@
         ]
       },
       "army": {
-        "weight": 2740,
+        "weight": 2755,
         "with_potions": 3225,
-        "updated": "2026-12-10 00:00",
-        "color": "rgb(255,148,190)",
+        "updated": "2026-12-10 16:03",
+        "color": "rgb(255,147,190)",
         "potion_color": "rgb(255,116,171)"
       },
       "role": "coLeader",
@@ -12832,7 +12832,7 @@
           "month": "2026-12",
           "date_label": "2026-12-11",
           "opponent": "zako2018",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
           "attacks": 0,
           "allowed": 2,
@@ -13416,7 +13416,7 @@
           "date": "2026-12-10",
           "town_hall": 12,
           "league": "Valkyrie League 13",
-          "donated": 105,
+          "donated": 112,
           "received": 876
         },
         {
@@ -13750,11 +13750,11 @@
         ]
       },
       "army": {
-        "weight": 2233,
-        "with_potions": 3001,
-        "updated": "2026-12-10 00:00",
-        "color": "rgb(255,182,211)",
-        "potion_color": "rgb(255,131,180)"
+        "weight": 2237,
+        "with_potions": 3003,
+        "updated": "2026-12-10 16:03",
+        "color": "rgb(255,182,210)",
+        "potion_color": "rgb(255,131,179)"
       },
       "role": "admin",
       "slug": "441d87fb5549ea0a",
@@ -13796,7 +13796,7 @@
           "month": "2026-12",
           "date_label": "2026-12-11",
           "opponent": "zako2018",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
           "attacks": 0,
           "allowed": 2,
@@ -15226,7 +15226,7 @@
       "army": {
         "weight": 3191,
         "with_potions": 3191,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:03",
         "color": "rgb(255,118,172)",
         "potion_color": "rgb(255,118,172)"
       },
@@ -15270,7 +15270,7 @@
           "month": "2026-12",
           "date_label": "2026-12-11",
           "opponent": "zako2018",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
           "attacks": 0,
           "allowed": 2,
@@ -16019,10 +16019,10 @@
         "history": []
       },
       "army": {
-        "weight": 2457,
+        "weight": 2467,
         "with_potions": 3059,
-        "updated": "2026-12-10 00:00",
-        "color": "rgb(255,167,202)",
+        "updated": "2026-12-10 16:03",
+        "color": "rgb(255,166,201)",
         "potion_color": "rgb(255,127,177)"
       },
       "role": "admin",
@@ -16989,10 +16989,10 @@
         ]
       },
       "army": {
-        "weight": 1920,
+        "weight": 1930,
         "with_potions": 2376,
-        "updated": "2026-12-10 00:00",
-        "color": "rgb(255,203,223)",
+        "updated": "2026-12-10 16:03",
+        "color": "rgb(255,202,223)",
         "potion_color": "rgb(255,172,205)"
       },
       "role": "admin",
@@ -17887,7 +17887,7 @@
       "army": {
         "weight": 1282,
         "with_potions": 1366,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:03",
         "color": "rgb(255,245,249)",
         "potion_color": "rgb(255,239,246)"
       },
@@ -17931,7 +17931,7 @@
           "month": "2026-12",
           "date_label": "2026-12-11",
           "opponent": "zako2018",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
           "attacks": 0,
           "allowed": 2,
@@ -18906,7 +18906,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 11,
+          "changes": 12,
           "comparisons": 24,
           "known": true
         }
@@ -18966,9 +18966,9 @@
         ]
       },
       "army": {
-        "weight": 1542,
+        "weight": 1544,
         "with_potions": 1738,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:03",
         "color": "rgb(255,228,238)",
         "potion_color": "rgb(255,215,231)"
       },
@@ -19010,7 +19010,7 @@
           "date": "2026-12-10",
           "town_hall": 10,
           "league": "Archer League 8",
-          "donated": 22,
+          "donated": 81,
           "received": 66
         },
         {
@@ -19816,11 +19816,11 @@
         ]
       },
       "army": {
-        "weight": 968,
-        "with_potions": 1168,
-        "updated": "2026-12-10 00:00",
+        "weight": 998,
+        "with_potions": 1208,
+        "updated": "2026-12-10 16:03",
         "color": "rgb(255,255,255)",
-        "potion_color": "rgb(255,253,254)"
+        "potion_color": "rgb(255,250,252)"
       },
       "role": "member",
       "slug": "35e776ae4db69949",
@@ -22863,7 +22863,7 @@
       "army": {
         "weight": 4477,
         "with_potions": 5993,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:03",
         "color": "rgb(255,33,120)",
         "potion_color": "rgb(198,20,157)"
       },
@@ -23532,7 +23532,7 @@
       "army": {
         "weight": 5438,
         "with_potions": 5735,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:03",
         "color": "rgb(219,24,143)",
         "potion_color": "rgb(207,22,150)"
       },
@@ -23576,7 +23576,7 @@
           "month": "2026-12",
           "date_label": "2026-12-11",
           "opponent": "zako2018",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
           "attacks": 0,
           "allowed": 2,
@@ -25318,9 +25318,9 @@
         ]
       },
       "army": {
-        "weight": 4941,
+        "weight": 4951,
         "with_potions": 6791,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:03",
         "color": "rgb(238,28,130)",
         "potion_color": "rgb(167,14,177)"
       },
@@ -25930,7 +25930,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 12,
+          "changes": 13,
           "comparisons": 22,
           "known": true
         }
@@ -25960,7 +25960,7 @@
       "army": {
         "weight": 1524,
         "with_potions": 1864,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:03",
         "color": "rgb(255,229,239)",
         "potion_color": "rgb(255,206,225)"
       },
@@ -26004,7 +26004,7 @@
           "month": "2026-12",
           "date_label": "2026-12-11",
           "opponent": "zako2018",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
           "attacks": 0,
           "allowed": 2,
@@ -26337,8 +26337,8 @@
           "date": "2026-12-10",
           "town_hall": 10,
           "league": "Archer League 7",
-          "donated": 0,
-          "received": 468
+          "donated": 48,
+          "received": 599
         },
         {
           "date": "2026-12-09",
@@ -26744,7 +26744,7 @@
       "army": {
         "weight": 1706,
         "with_potions": 1842,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:03",
         "color": "rgb(255,217,232)",
         "potion_color": "rgb(255,208,226)"
       },
@@ -27367,7 +27367,7 @@
       "army": {
         "weight": 1989,
         "with_potions": 3196,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:03",
         "color": "rgb(255,198,220)",
         "potion_color": "rgb(255,118,172)"
       },
@@ -27377,7 +27377,7 @@
       "active": true,
       "town_hall": 13,
       "league": 12,
-      "days": 29,
+      "days": 30,
       "first_seen": "2026-11-10",
       "stats": {
         "CW": {
@@ -27411,7 +27411,7 @@
           "month": "2026-12",
           "date_label": "2026-12-11",
           "opponent": "zako2018",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
           "attacks": 0,
           "allowed": 2,
@@ -28035,7 +28035,7 @@
       "army": {
         "weight": 1860,
         "with_potions": 1860,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:03",
         "color": "rgb(255,207,226)",
         "potion_color": "rgb(255,207,226)"
       },
@@ -28045,7 +28045,7 @@
       "active": true,
       "town_hall": 10,
       "league": 6,
-      "days": 29,
+      "days": 30,
       "first_seen": "2026-11-10",
       "stats": {
         "CW": {
@@ -28079,7 +28079,7 @@
           "month": "2026-12",
           "date_label": "2026-12-11",
           "opponent": "zako2018",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
           "attacks": 0,
           "allowed": 2,
@@ -29013,11 +29013,11 @@
         ]
       },
       "army": {
-        "weight": 2513,
-        "with_potions": 3005,
-        "updated": "2026-12-10 00:00",
-        "color": "rgb(255,163,199)",
-        "potion_color": "rgb(255,131,179)"
+        "weight": 2527,
+        "with_potions": 3007,
+        "updated": "2026-12-10 16:03",
+        "color": "rgb(255,162,199)",
+        "potion_color": "rgb(255,130,179)"
       },
       "role": "member",
       "slug": "b25c371d4017fef1",
@@ -29025,7 +29025,7 @@
       "active": true,
       "town_hall": 12,
       "league": 15,
-      "days": 27,
+      "days": 28,
       "first_seen": "2026-11-12",
       "stats": {
         "CW": {
@@ -29059,7 +29059,7 @@
           "month": "2026-12",
           "date_label": "2026-12-11",
           "opponent": "zako2018",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
           "attacks": 0,
           "allowed": 2,
@@ -29663,10 +29663,10 @@
         ]
       },
       "army": {
-        "weight": 2100,
-        "with_potions": 2438,
-        "updated": "2026-12-10 00:00",
-        "color": "rgb(255,191,216)",
+        "weight": 2118,
+        "with_potions": 2440,
+        "updated": "2026-12-10 16:03",
+        "color": "rgb(255,189,215)",
         "potion_color": "rgb(255,168,202)"
       },
       "role": "admin",
@@ -29675,7 +29675,7 @@
       "active": true,
       "town_hall": 11,
       "league": 10,
-      "days": 27,
+      "days": 28,
       "first_seen": "2026-11-12",
       "stats": {
         "CW": {
@@ -30377,7 +30377,7 @@
       "army": {
         "weight": 4886,
         "with_potions": 5471,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:03",
         "color": "rgb(240,28,129)",
         "potion_color": "rgb(218,24,144)"
       },
@@ -30387,7 +30387,7 @@
       "active": true,
       "town_hall": 15,
       "league": 0,
-      "days": 27,
+      "days": 28,
       "first_seen": "2026-11-12",
       "stats": {
         "CW": {
@@ -31101,7 +31101,7 @@
       "army": {
         "weight": 1250,
         "with_potions": 1312,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:03",
         "color": "rgb(255,247,250)",
         "potion_color": "rgb(255,243,248)"
       },
@@ -31111,7 +31111,7 @@
       "active": true,
       "town_hall": 9,
       "league": 0,
-      "days": 23,
+      "days": 24,
       "first_seen": "2026-11-16",
       "stats": {
         "CW": {
@@ -31145,7 +31145,7 @@
           "month": "2026-12",
           "date_label": "2026-12-11",
           "opponent": "zako2018",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
           "attacks": 0,
           "allowed": 2,
@@ -31497,9 +31497,9 @@
         ]
       },
       "army": {
-        "weight": 662,
+        "weight": 672,
         "with_potions": 1496,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:03",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,231,240)"
       },
@@ -31543,7 +31543,7 @@
           "month": "2026-12",
           "date_label": "2026-12-11",
           "opponent": "zako2018",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
           "attacks": 0,
           "allowed": 2,
@@ -32613,9 +32613,9 @@
         "history": []
       },
       "army": {
-        "weight": 438,
+        "weight": 460,
         "with_potions": 500,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:03",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,255,255)"
       },
@@ -32659,7 +32659,7 @@
           "month": "2026-12",
           "date_label": "2026-12-11",
           "opponent": "zako2018",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
           "attacks": 0,
           "allowed": 2,
@@ -33527,7 +33527,7 @@
       "army": {
         "weight": 1808,
         "with_potions": 2168,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:03",
         "color": "rgb(255,210,228)",
         "potion_color": "rgb(255,186,213)"
       },
@@ -33571,7 +33571,7 @@
           "month": "2026-12",
           "date_label": "2026-12-11",
           "opponent": "zako2018",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
           "attacks": 0,
           "allowed": 2,
@@ -33762,7 +33762,7 @@
       "army": {
         "weight": 502,
         "with_potions": 502,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:03",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,255,255)"
       },
@@ -33806,7 +33806,7 @@
           "month": "2026-12",
           "date_label": "2026-12-11",
           "opponent": "zako2018",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
           "attacks": 0,
           "allowed": 2,
@@ -33950,7 +33950,7 @@
           "total": 0
         },
         "donations": {
-          "changes": 5,
+          "changes": 6,
           "comparisons": 10,
           "known": true
         }
@@ -33990,9 +33990,9 @@
         ]
       },
       "army": {
-        "weight": 3073,
+        "weight": 3075,
         "with_potions": 3113,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:03",
         "color": "rgb(255,126,177)",
         "potion_color": "rgb(255,123,175)"
       },
@@ -34002,7 +34002,7 @@
       "active": true,
       "town_hall": 12,
       "league": 9,
-      "days": 10,
+      "days": 11,
       "first_seen": "2026-11-29",
       "stats": {
         "CW": {
@@ -34036,7 +34036,7 @@
           "month": "2026-12",
           "date_label": "2026-12-11",
           "opponent": "zako2018",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
           "attacks": 0,
           "allowed": 2,
@@ -34126,7 +34126,7 @@
           "town_hall": 12,
           "league": "Archer League 9",
           "donated": 69,
-          "received": 583
+          "received": 625
         },
         {
           "date": "2026-12-09",
@@ -34516,7 +34516,7 @@
           "month": "2026-12",
           "date_label": "2026-12-11",
           "opponent": "zako2018",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
           "attacks": 0,
           "allowed": 2,
@@ -34837,7 +34837,7 @@
           "month": "2026-12",
           "date_label": "2026-12-11",
           "opponent": "zako2018",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
           "attacks": 0,
           "allowed": 2,
@@ -35879,7 +35879,7 @@
       "army": {
         "weight": 3880,
         "with_potions": 4436,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:03",
         "color": "rgb(255,72,144)",
         "potion_color": "rgb(255,35,122)"
       },
@@ -35923,7 +35923,7 @@
           "month": "2026-12",
           "date_label": "2026-12-11",
           "opponent": "zako2018",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
           "attacks": 0,
           "allowed": 2,
@@ -36005,7 +36005,7 @@
       "army": {
         "weight": 788,
         "with_potions": 820,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:03",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,255,255)"
       },
@@ -36049,7 +36049,7 @@
           "month": "2026-12",
           "date_label": "2026-12-11",
           "opponent": "zako2018",
-          "state": "preparation",
+          "state": "inWar",
           "ended": false,
           "attacks": 0,
           "allowed": 2,

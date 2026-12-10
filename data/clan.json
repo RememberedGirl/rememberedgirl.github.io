@@ -1,7 +1,7 @@
 {
   "version": 1,
   "clan_name": "Blushing snow",
-  "generated": "10.12.2026, 08:59 МСК",
+  "generated": "10.12.2026, 16:05 МСК",
   "season": "2026-12",
   "players": [
     {
@@ -3741,7 +3741,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 11,
+          "changes": 12,
           "comparisons": 23,
           "known": true
         }
@@ -3769,10 +3769,10 @@
         "history": []
       },
       "army": {
-        "weight": 1198,
+        "weight": 1200,
         "with_potions": 2628,
-        "updated": "2026-12-10 00:00",
-        "color": "rgb(255,251,252)",
+        "updated": "2026-12-10 16:02",
+        "color": "rgb(255,250,252)",
         "potion_color": "rgb(255,156,195)"
       },
       "role": "member",
@@ -3808,6 +3808,21 @@
         }
       },
       "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        },
         {
           "war_id": "7fdabdbf09c01d82",
           "kind": "CWL",
@@ -4581,7 +4596,7 @@
           "date": "2026-12-10",
           "town_hall": 13,
           "league": "Wizard League 11",
-          "donated": 124,
+          "donated": 125,
           "received": 0
         },
         {
@@ -5024,7 +5039,7 @@
       "army": {
         "weight": 1030,
         "with_potions": 1836,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:02",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,208,227)"
       },
@@ -5061,6 +5076,21 @@
         }
       },
       "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        },
         {
           "war_id": "366d3b7b9a096693",
           "kind": "CW",
@@ -5353,7 +5383,7 @@
           "town_hall": 11,
           "league": "Barbarian League 6",
           "donated": 0,
-          "received": 366
+          "received": 432
         },
         {
           "date": "2026-12-09",
@@ -6306,15 +6336,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 3
+          "total": 4
         },
         "CW": {
           "missed": 0,
           "total": 10
         },
         "average": {
-          "value": 2.5652173913043477,
-          "attacks": 23
+          "value": 2.5416666666666665,
+          "attacks": 24
         },
         "raids": {
           "missed": 0,
@@ -6409,9 +6439,9 @@
         ]
       },
       "army": {
-        "weight": 1084,
-        "with_potions": 1820,
-        "updated": "2026-12-10 00:00",
+        "weight": 1086,
+        "with_potions": 1822,
+        "updated": "2026-12-10 16:02",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,209,227)"
       },
@@ -6436,18 +6466,33 @@
           "success": 26
         },
         "CWL": {
-          "wars": 3,
-          "attended": 3,
+          "wars": 4,
+          "attended": 4,
           "missed": 0,
-          "attacks": 3,
-          "stars": 9,
-          "clan_stars": 9,
-          "average": 3.0,
+          "attacks": 4,
+          "stars": 11,
+          "clan_stars": 11,
+          "average": 2.8,
           "attendance_rate": 100,
-          "success": 3
+          "success": 4
         }
       },
       "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        },
         {
           "war_id": "c7917994bc58e15d",
           "kind": "CWL",
@@ -6455,8 +6500,8 @@
           "month": "2026-12",
           "date_label": "2026-12-10",
           "opponent": "PNF",
-          "state": "inWar",
-          "ended": false,
+          "state": "warEndedIncomplete",
+          "ended": true,
           "attacks": 1,
           "allowed": 1,
           "stars": 2,
@@ -10964,7 +11009,7 @@
       "army": {
         "weight": 1134,
         "with_potions": 1564,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:02",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,226,238)"
       },
@@ -11001,6 +11046,21 @@
         }
       },
       "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        },
         {
           "war_id": "366d3b7b9a096693",
           "kind": "CW",
@@ -13700,15 +13760,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 6
+          "total": 7
         },
         "CW": {
           "missed": 0,
           "total": 10
         },
         "average": {
-          "value": 2.5384615384615383,
-          "attacks": 26
+          "value": 2.5555555555555554,
+          "attacks": 27
         },
         "raids": {
           "missed": 4,
@@ -13758,7 +13818,7 @@
       "army": {
         "weight": 1925,
         "with_potions": 3912,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:02",
         "color": "rgb(255,202,223)",
         "potion_color": "rgb(255,70,143)"
       },
@@ -13783,18 +13843,33 @@
           "success": 30
         },
         "CWL": {
-          "wars": 13,
-          "attended": 13,
+          "wars": 14,
+          "attended": 14,
           "missed": 0,
-          "attacks": 13,
-          "stars": 30,
-          "clan_stars": 30,
-          "average": 2.3,
+          "attacks": 14,
+          "stars": 33,
+          "clan_stars": 33,
+          "average": 2.4,
           "attendance_rate": 100,
-          "success": 10
+          "success": 11
         }
       },
       "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        },
         {
           "war_id": "c7917994bc58e15d",
           "kind": "CWL",
@@ -13802,8 +13877,8 @@
           "month": "2026-12",
           "date_label": "2026-12-10",
           "opponent": "PNF",
-          "state": "inWar",
-          "ended": false,
+          "state": "warEndedIncomplete",
+          "ended": true,
           "attacks": 1,
           "allowed": 1,
           "stars": 3,
@@ -14695,8 +14770,8 @@
           "date": "2026-12-10",
           "town_hall": 14,
           "league": "Valkyrie League 15",
-          "donated": 329,
-          "received": 690
+          "donated": 339,
+          "received": 738
         },
         {
           "date": "2026-12-09",
@@ -15471,9 +15546,9 @@
         ]
       },
       "army": {
-        "weight": 939,
+        "weight": 949,
         "with_potions": 2217,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:02",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,183,211)"
       },
@@ -15510,6 +15585,21 @@
         }
       },
       "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        },
         {
           "war_id": "366d3b7b9a096693",
           "kind": "CW",
@@ -18944,7 +19034,7 @@
       "army": {
         "weight": 2161,
         "with_potions": 2857,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:02",
         "color": "rgb(255,187,213)",
         "potion_color": "rgb(255,140,185)"
       },
@@ -18954,7 +19044,7 @@
       "active": true,
       "town_hall": 12,
       "league": 8,
-      "days": 49,
+      "days": 50,
       "first_seen": "2026-10-21",
       "stats": {
         "CW": {
@@ -21114,15 +21204,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 2
+          "total": 3
         },
         "CW": {
           "missed": 1,
           "total": 5
         },
         "average": {
-          "value": 2.6,
-          "attacks": 10
+          "value": 2.6363636363636362,
+          "attacks": 11
         },
         "raids": {
           "missed": 0,
@@ -21211,7 +21301,7 @@
       "army": {
         "weight": 1554,
         "with_potions": 1824,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:02",
         "color": "rgb(255,227,238)",
         "potion_color": "rgb(255,209,227)"
       },
@@ -21221,7 +21311,7 @@
       "active": true,
       "town_hall": 10,
       "league": 8,
-      "days": 46,
+      "days": 47,
       "first_seen": "2026-10-24",
       "stats": {
         "CW": {
@@ -21236,18 +21326,33 @@
           "success": 10
         },
         "CWL": {
-          "wars": 2,
-          "attended": 2,
+          "wars": 3,
+          "attended": 3,
           "missed": 0,
-          "attacks": 2,
-          "stars": 6,
-          "clan_stars": 6,
+          "attacks": 3,
+          "stars": 9,
+          "clan_stars": 9,
           "average": 3.0,
           "attendance_rate": 100,
-          "success": 2
+          "success": 3
         }
       },
       "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        },
         {
           "war_id": "c7917994bc58e15d",
           "kind": "CWL",
@@ -21255,8 +21360,8 @@
           "month": "2026-12",
           "date_label": "2026-12-10",
           "opponent": "PNF",
-          "state": "inWar",
-          "ended": false,
+          "state": "warEndedIncomplete",
+          "ended": true,
           "attacks": 1,
           "allowed": 1,
           "stars": 3,
@@ -23461,15 +23566,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 6
+          "total": 7
         },
         "CW": {
           "missed": 0,
           "total": 5
         },
         "average": {
-          "value": 2.8125,
-          "attacks": 16
+          "value": 2.823529411764706,
+          "attacks": 17
         },
         "raids": {
           "missed": 3,
@@ -23508,10 +23613,10 @@
         "history": []
       },
       "army": {
-        "weight": 2295,
+        "weight": 2305,
         "with_potions": 5725,
-        "updated": "2026-12-10 00:00",
-        "color": "rgb(255,178,208)",
+        "updated": "2026-12-10 16:02",
+        "color": "rgb(255,177,208)",
         "potion_color": "rgb(208,22,150)"
       },
       "role": "leader",
@@ -23535,18 +23640,33 @@
           "success": 10
         },
         "CWL": {
-          "wars": 6,
-          "attended": 6,
+          "wars": 7,
+          "attended": 7,
           "missed": 0,
-          "attacks": 6,
-          "stars": 15,
-          "clan_stars": 15,
-          "average": 2.5,
+          "attacks": 7,
+          "stars": 18,
+          "clan_stars": 18,
+          "average": 2.6,
           "attendance_rate": 100,
-          "success": 5
+          "success": 6
         }
       },
       "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        },
         {
           "war_id": "c7917994bc58e15d",
           "kind": "CWL",
@@ -23554,8 +23674,8 @@
           "month": "2026-12",
           "date_label": "2026-12-10",
           "opponent": "PNF",
-          "state": "inWar",
-          "ended": false,
+          "state": "warEndedIncomplete",
+          "ended": true,
           "attacks": 1,
           "allowed": 1,
           "stars": 3,
@@ -23899,7 +24019,7 @@
           "town_hall": 16,
           "league": "Golem League 21",
           "donated": 660,
-          "received": 277
+          "received": 360
         },
         {
           "date": "2026-12-09",
@@ -24481,7 +24601,7 @@
       "army": {
         "weight": 3195,
         "with_potions": 4542,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:02",
         "color": "rgb(255,118,172)",
         "potion_color": "rgb(253,31,120)"
       },
@@ -24518,6 +24638,21 @@
         }
       },
       "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        },
         {
           "war_id": "d29c2be9ab5d6a8f",
           "kind": "CW",
@@ -26332,7 +26467,7 @@
       "army": {
         "weight": 3345,
         "with_potions": 3796,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:02",
         "color": "rgb(255,108,166)",
         "potion_color": "rgb(255,78,147)"
       },
@@ -28020,15 +28155,15 @@
       "removal": {
         "CWL": {
           "missed": 2,
-          "total": 5
+          "total": 6
         },
         "CW": {
           "missed": 0,
           "total": 8
         },
         "average": {
-          "value": 1.8235294117647058,
-          "attacks": 17
+          "value": 1.8333333333333333,
+          "attacks": 18
         },
         "raids": {
           "missed": 0,
@@ -28117,7 +28252,7 @@
       "army": {
         "weight": 1862,
         "with_potions": 3917,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:02",
         "color": "rgb(255,206,226)",
         "potion_color": "rgb(255,70,143)"
       },
@@ -28127,7 +28262,7 @@
       "active": true,
       "town_hall": 15,
       "league": 18,
-      "days": 42,
+      "days": 43,
       "first_seen": "2026-10-28",
       "stats": {
         "CW": {
@@ -28142,18 +28277,33 @@
           "success": 9
         },
         "CWL": {
-          "wars": 5,
-          "attended": 3,
+          "wars": 6,
+          "attended": 4,
           "missed": 2,
-          "attacks": 3,
-          "stars": 5,
-          "clan_stars": 5,
-          "average": 1.7,
-          "attendance_rate": 60,
-          "success": 2
+          "attacks": 4,
+          "stars": 7,
+          "clan_stars": 7,
+          "average": 1.8,
+          "attendance_rate": 67,
+          "success": 3
         }
       },
       "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        },
         {
           "war_id": "c7917994bc58e15d",
           "kind": "CWL",
@@ -28161,8 +28311,8 @@
           "month": "2026-12",
           "date_label": "2026-12-10",
           "opponent": "PNF",
-          "state": "inWar",
-          "ended": false,
+          "state": "warEndedIncomplete",
+          "ended": true,
           "attacks": 1,
           "allowed": 1,
           "stars": 2,
@@ -28544,7 +28694,7 @@
           "date": "2026-12-10",
           "town_hall": 15,
           "league": "Witch League 18",
-          "donated": 0,
+          "donated": 55,
           "received": 509
         },
         {
@@ -28824,11 +28974,11 @@
         "history": []
       },
       "army": {
-        "weight": 1737,
-        "with_potions": 4545,
-        "updated": "2026-12-10 00:00",
-        "color": "rgb(255,215,231)",
-        "potion_color": "rgb(253,31,120)"
+        "weight": 1752,
+        "with_potions": 4605,
+        "updated": "2026-12-10 16:02",
+        "color": "rgb(255,214,230)",
+        "potion_color": "rgb(251,30,122)"
       },
       "role": "member",
       "slug": "611789a02b5f66eb",
@@ -28836,7 +28986,7 @@
       "active": true,
       "town_hall": 15,
       "league": 17,
-      "days": 42,
+      "days": 43,
       "first_seen": "2026-10-28",
       "stats": {
         "CW": {
@@ -28863,6 +29013,21 @@
         }
       },
       "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        },
         {
           "war_id": "7fdabdbf09c01d82",
           "kind": "CWL",
@@ -29809,15 +29974,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 1
+          "total": 2
         },
         "CW": {
           "missed": 0,
           "total": 5
         },
         "average": {
-          "value": 1.4545454545454546,
-          "attacks": 11
+          "value": 1.5,
+          "attacks": 12
         },
         "raids": {
           "missed": 1,
@@ -29828,7 +29993,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 7,
+          "changes": 8,
           "comparisons": 25,
           "known": true
         }
@@ -29896,11 +30061,11 @@
         ]
       },
       "army": {
-        "weight": 1734,
-        "with_potions": 2412,
-        "updated": "2026-12-10 00:00",
-        "color": "rgb(255,215,231)",
-        "potion_color": "rgb(255,170,203)"
+        "weight": 1762,
+        "with_potions": 2430,
+        "updated": "2026-12-10 16:02",
+        "color": "rgb(255,213,230)",
+        "potion_color": "rgb(255,169,203)"
       },
       "role": "coLeader",
       "slug": "349fe1fa1adde91c",
@@ -29908,7 +30073,7 @@
       "active": true,
       "town_hall": 11,
       "league": 9,
-      "days": 42,
+      "days": 43,
       "first_seen": "2026-10-28",
       "stats": {
         "CW": {
@@ -29923,18 +30088,33 @@
           "success": 8
         },
         "CWL": {
-          "wars": 8,
-          "attended": 8,
+          "wars": 9,
+          "attended": 9,
           "missed": 0,
-          "attacks": 8,
-          "stars": 19,
-          "clan_stars": 19,
-          "average": 2.4,
+          "attacks": 9,
+          "stars": 21,
+          "clan_stars": 21,
+          "average": 2.3,
           "attendance_rate": 100,
-          "success": 6
+          "success": 7
         }
       },
       "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        },
         {
           "war_id": "c7917994bc58e15d",
           "kind": "CWL",
@@ -29942,8 +30122,8 @@
           "month": "2026-12",
           "date_label": "2026-12-10",
           "opponent": "PNF",
-          "state": "inWar",
-          "ended": false,
+          "state": "warEndedIncomplete",
+          "ended": true,
           "attacks": 1,
           "allowed": 1,
           "stars": 2,
@@ -30371,7 +30551,7 @@
           "town_hall": 11,
           "league": "Archer League 9",
           "donated": 92,
-          "received": 67
+          "received": 199
         },
         {
           "date": "2026-12-09",
@@ -31599,7 +31779,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 10,
+          "changes": 11,
           "comparisons": 25,
           "known": true
         }
@@ -31669,7 +31849,7 @@
       "army": {
         "weight": 3204,
         "with_potions": 4268,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:02",
         "color": "rgb(255,117,171)",
         "potion_color": "rgb(255,47,128)"
       },
@@ -31957,7 +32137,7 @@
           "date": "2026-12-10",
           "town_hall": 14,
           "league": "Valkyrie League 15",
-          "donated": 54,
+          "donated": 64,
           "received": 0
         },
         {
@@ -32238,8 +32418,8 @@
     {
       "removal": {
         "CWL": {
-          "missed": 0,
-          "total": 2
+          "missed": 1,
+          "total": 3
         },
         "CW": {
           "missed": 0,
@@ -32258,7 +32438,7 @@
           "total": 1
         },
         "donations": {
-          "changes": 8,
+          "changes": 9,
           "comparisons": 25,
           "known": true
         }
@@ -32288,7 +32468,7 @@
       "army": {
         "weight": 1686,
         "with_potions": 4469,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:02",
         "color": "rgb(255,218,233)",
         "potion_color": "rgb(255,33,120)"
       },
@@ -32313,14 +32493,14 @@
           "success": 8
         },
         "CWL": {
-          "wars": 9,
+          "wars": 10,
           "attended": 8,
-          "missed": 1,
+          "missed": 2,
           "attacks": 8,
           "stars": 15,
           "clan_stars": 15,
           "average": 1.9,
-          "attendance_rate": 89,
+          "attendance_rate": 80,
           "success": 5
         }
       },
@@ -32332,8 +32512,8 @@
           "month": "2026-12",
           "date_label": "2026-12-10",
           "opponent": "PNF",
-          "state": "inWar",
-          "ended": false,
+          "state": "warEndedIncomplete",
+          "ended": true,
           "attacks": 0,
           "allowed": 1,
           "stars": 0,
@@ -32697,7 +32877,7 @@
           "date": "2026-12-10",
           "town_hall": 15,
           "league": "Witch League 17",
-          "donated": 28,
+          "donated": 69,
           "received": 0
         },
         {
@@ -32972,15 +33152,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 6
+          "total": 7
         },
         "CW": {
           "missed": 0,
           "total": 0
         },
         "average": {
-          "value": 2.5,
-          "attacks": 6
+          "value": 2.5714285714285716,
+          "attacks": 7
         },
         "raids": {
           "missed": 3,
@@ -33035,9 +33215,9 @@
         ]
       },
       "army": {
-        "weight": 3412,
+        "weight": 3422,
         "with_potions": 3712,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:02",
         "color": "rgb(255,103,163)",
         "potion_color": "rgb(255,84,151)"
       },
@@ -33062,18 +33242,33 @@
           "success": 2
         },
         "CWL": {
-          "wars": 13,
-          "attended": 13,
+          "wars": 14,
+          "attended": 14,
           "missed": 0,
-          "attacks": 13,
-          "stars": 34,
-          "clan_stars": 34,
+          "attacks": 14,
+          "stars": 37,
+          "clan_stars": 37,
           "average": 2.6,
           "attendance_rate": 100,
-          "success": 12
+          "success": 13
         }
       },
       "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        },
         {
           "war_id": "c7917994bc58e15d",
           "kind": "CWL",
@@ -33081,8 +33276,8 @@
           "month": "2026-12",
           "date_label": "2026-12-10",
           "opponent": "PNF",
-          "state": "inWar",
-          "ended": false,
+          "state": "warEndedIncomplete",
+          "ended": true,
           "attacks": 1,
           "allowed": 1,
           "stars": 3,
@@ -34194,7 +34389,7 @@
       "army": {
         "weight": 2849,
         "with_potions": 3342,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:02",
         "color": "rgb(255,141,186)",
         "potion_color": "rgb(255,108,166)"
       },
@@ -34231,6 +34426,21 @@
         }
       },
       "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        },
         {
           "war_id": "d0dd1ebde2a8f509",
           "kind": "CWL",
@@ -35956,7 +36166,7 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 0
+          "total": 1
         },
         "CW": {
           "missed": 1,
@@ -35964,7 +36174,7 @@
         },
         "average": {
           "value": 3.0,
-          "attacks": 2
+          "attacks": 3
         },
         "raids": {
           "missed": 4,
@@ -36005,7 +36215,7 @@
       "army": {
         "weight": 1596,
         "with_potions": 2234,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:02",
         "color": "rgb(255,224,236)",
         "potion_color": "rgb(255,182,211)"
       },
@@ -36030,15 +36240,15 @@
           "success": 2
         },
         "CWL": {
-          "wars": 7,
-          "attended": 7,
+          "wars": 8,
+          "attended": 8,
           "missed": 0,
-          "attacks": 7,
-          "stars": 13,
-          "clan_stars": 13,
-          "average": 1.9,
+          "attacks": 8,
+          "stars": 16,
+          "clan_stars": 16,
+          "average": 2.0,
           "attendance_rate": 100,
-          "success": 4
+          "success": 5
         }
       },
       "wars": [
@@ -36049,8 +36259,8 @@
           "month": "2026-12",
           "date_label": "2026-12-10",
           "opponent": "PNF",
-          "state": "inWar",
-          "ended": false,
+          "state": "warEndedIncomplete",
+          "ended": true,
           "attacks": 1,
           "allowed": 1,
           "stars": 3,
@@ -37210,7 +37420,7 @@
       "army": {
         "weight": 2422,
         "with_potions": 2422,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:02",
         "color": "rgb(255,169,203)",
         "potion_color": "rgb(255,169,203)"
       },
@@ -37220,7 +37430,7 @@
       "active": true,
       "town_hall": 11,
       "league": 9,
-      "days": 41,
+      "days": 42,
       "first_seen": "2026-10-29",
       "stats": {
         "CW": {
@@ -37247,6 +37457,21 @@
         }
       },
       "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        },
         {
           "war_id": "5ab67f746cf4f651",
           "kind": "CWL",
@@ -43111,9 +43336,9 @@
         "history": []
       },
       "army": {
-        "weight": 4701,
+        "weight": 4703,
         "with_potions": 5291,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:02",
         "color": "rgb(247,30,124)",
         "potion_color": "rgb(225,25,139)"
       },
@@ -43738,7 +43963,7 @@
       "army": {
         "weight": 2530,
         "with_potions": 5441,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:02",
         "color": "rgb(255,162,199)",
         "potion_color": "rgb(219,24,143)"
       },
@@ -43748,7 +43973,7 @@
       "active": true,
       "town_hall": 16,
       "league": 20,
-      "days": 25,
+      "days": 26,
       "first_seen": "2026-11-14",
       "stats": {
         "CW": {
@@ -43775,6 +44000,21 @@
         }
       },
       "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        },
         {
           "war_id": "7fdabdbf09c01d82",
           "kind": "CWL",
@@ -44064,15 +44304,15 @@
       "removal": {
         "CWL": {
           "missed": 1,
-          "total": 6
+          "total": 7
         },
         "CW": {
           "missed": 0,
           "total": 8
         },
         "average": {
-          "value": 2.4761904761904763,
-          "attacks": 21
+          "value": 2.409090909090909,
+          "attacks": 22
         },
         "raids": {
           "missed": 3,
@@ -44122,7 +44362,7 @@
       "army": {
         "weight": 3940,
         "with_potions": 4486,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:02",
         "color": "rgb(255,68,142)",
         "potion_color": "rgb(255,32,120)"
       },
@@ -44132,7 +44372,7 @@
       "active": true,
       "town_hall": 14,
       "league": 18,
-      "days": 25,
+      "days": 26,
       "first_seen": "2026-11-14",
       "stats": {
         "CW": {
@@ -44147,18 +44387,33 @@
           "success": 15
         },
         "CWL": {
-          "wars": 6,
-          "attended": 5,
+          "wars": 7,
+          "attended": 6,
           "missed": 1,
-          "attacks": 5,
-          "stars": 12,
-          "clan_stars": 12,
-          "average": 2.4,
-          "attendance_rate": 83,
+          "attacks": 6,
+          "stars": 13,
+          "clan_stars": 13,
+          "average": 2.2,
+          "attendance_rate": 86,
           "success": 4
         }
       },
       "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        },
         {
           "war_id": "c7917994bc58e15d",
           "kind": "CWL",
@@ -44166,8 +44421,8 @@
           "month": "2026-12",
           "date_label": "2026-12-10",
           "opponent": "PNF",
-          "state": "inWar",
-          "ended": false,
+          "state": "warEndedIncomplete",
+          "ended": true,
           "attacks": 1,
           "allowed": 1,
           "stars": 1,
@@ -44830,7 +45085,7 @@
       "army": {
         "weight": 2418,
         "with_potions": 3916,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:02",
         "color": "rgb(255,170,203)",
         "potion_color": "rgb(255,70,143)"
       },
@@ -44840,7 +45095,7 @@
       "active": true,
       "town_hall": 14,
       "league": 14,
-      "days": 25,
+      "days": 26,
       "first_seen": "2026-11-14",
       "stats": {
         "CW": {
@@ -44867,6 +45122,21 @@
         }
       },
       "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        },
         {
           "war_id": "f96e1dbe74bcf538",
           "kind": "CW",
@@ -45092,7 +45362,7 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 0
+          "total": 1
         },
         "CW": {
           "missed": 1,
@@ -45100,7 +45370,7 @@
         },
         "average": {
           "value": 3.0,
-          "attacks": 5
+          "attacks": 6
         },
         "raids": {
           "missed": 0,
@@ -45192,15 +45462,15 @@
           "success": 5
         },
         "CWL": {
-          "wars": 0,
-          "attended": 0,
+          "wars": 1,
+          "attended": 1,
           "missed": 0,
-          "attacks": 0,
-          "stars": 0,
-          "clan_stars": 0,
-          "average": 0,
-          "attendance_rate": 0,
-          "success": 0
+          "attacks": 1,
+          "stars": 3,
+          "clan_stars": 3,
+          "average": 3.0,
+          "attendance_rate": 100,
+          "success": 1
         }
       },
       "wars": [
@@ -45211,8 +45481,8 @@
           "month": "2026-12",
           "date_label": "2026-12-10",
           "opponent": "PNF",
-          "state": "inWar",
-          "ended": false,
+          "state": "warEndedIncomplete",
+          "ended": true,
           "attacks": 1,
           "allowed": 1,
           "stars": 3,
@@ -45555,7 +45825,7 @@
       "army": {
         "weight": 1652,
         "with_potions": 1826,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:02",
         "color": "rgb(255,220,234)",
         "potion_color": "rgb(255,209,227)"
       },
@@ -45565,7 +45835,7 @@
       "active": true,
       "town_hall": 10,
       "league": 8,
-      "days": 25,
+      "days": 26,
       "first_seen": "2026-11-14",
       "stats": {
         "CW": {
@@ -48543,7 +48813,7 @@
       "army": {
         "weight": 2665,
         "with_potions": 3588,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:02",
         "color": "rgb(255,153,193)",
         "potion_color": "rgb(255,92,156)"
       },
@@ -48553,7 +48823,7 @@
       "active": true,
       "town_hall": 13,
       "league": 12,
-      "days": 12,
+      "days": 13,
       "first_seen": "2026-11-27",
       "stats": {
         "CW": {
@@ -48579,7 +48849,23 @@
           "success": 0
         }
       },
-      "wars": [],
+      "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        }
+      ],
       "development": [
         {
           "date": "2026-12-10",
@@ -48917,7 +49203,7 @@
       "army": {
         "weight": 3083,
         "with_potions": 3546,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:02",
         "color": "rgb(255,125,176)",
         "potion_color": "rgb(255,95,158)"
       },
@@ -49184,15 +49470,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 6
+          "total": 7
         },
         "CW": {
           "missed": 0,
           "total": 0
         },
         "average": {
-          "value": 2.3333333333333335,
-          "attacks": 6
+          "value": 2.142857142857143,
+          "attacks": 7
         },
         "raids": {
           "missed": 0,
@@ -49245,7 +49531,7 @@
       "army": {
         "weight": 3479,
         "with_potions": 3798,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:02",
         "color": "rgb(255,99,160)",
         "potion_color": "rgb(255,78,147)"
       },
@@ -49270,18 +49556,33 @@
           "success": 0
         },
         "CWL": {
-          "wars": 6,
-          "attended": 6,
+          "wars": 7,
+          "attended": 7,
           "missed": 0,
-          "attacks": 6,
-          "stars": 14,
-          "clan_stars": 14,
-          "average": 2.3,
+          "attacks": 7,
+          "stars": 15,
+          "clan_stars": 15,
+          "average": 2.1,
           "attendance_rate": 100,
           "success": 5
         }
       },
       "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        },
         {
           "war_id": "c7917994bc58e15d",
           "kind": "CWL",
@@ -49289,8 +49590,8 @@
           "month": "2026-12",
           "date_label": "2026-12-10",
           "opponent": "PNF",
-          "state": "inWar",
-          "ended": false,
+          "state": "warEndedIncomplete",
+          "ended": true,
           "attacks": 1,
           "allowed": 1,
           "stars": 1,
@@ -49535,15 +49836,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 6
+          "total": 7
         },
         "CW": {
           "missed": 0,
           "total": 0
         },
         "average": {
-          "value": 2.3333333333333335,
-          "attacks": 6
+          "value": 2.2857142857142856,
+          "attacks": 7
         },
         "raids": {
           "missed": 0,
@@ -49594,10 +49895,10 @@
         ]
       },
       "army": {
-        "weight": 4554,
+        "weight": 4564,
         "with_potions": 5303,
-        "updated": "2026-12-10 00:00",
-        "color": "rgb(253,31,120)",
+        "updated": "2026-12-10 16:02",
+        "color": "rgb(253,31,121)",
         "potion_color": "rgb(224,25,139)"
       },
       "role": "member",
@@ -49621,18 +49922,33 @@
           "success": 0
         },
         "CWL": {
-          "wars": 6,
-          "attended": 6,
+          "wars": 7,
+          "attended": 7,
           "missed": 0,
-          "attacks": 6,
-          "stars": 14,
-          "clan_stars": 14,
+          "attacks": 7,
+          "stars": 16,
+          "clan_stars": 16,
           "average": 2.3,
           "attendance_rate": 100,
-          "success": 6
+          "success": 7
         }
       },
       "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        },
         {
           "war_id": "c7917994bc58e15d",
           "kind": "CWL",
@@ -49640,8 +49956,8 @@
           "month": "2026-12",
           "date_label": "2026-12-10",
           "opponent": "PNF",
-          "state": "inWar",
-          "ended": false,
+          "state": "warEndedIncomplete",
+          "ended": true,
           "attacks": 1,
           "allowed": 1,
           "stars": 2,
@@ -49814,7 +50130,7 @@
           "date": "2026-12-10",
           "town_hall": 15,
           "league": "Unranked",
-          "donated": 331,
+          "donated": 381,
           "received": 0
         },
         {
@@ -49886,15 +50202,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 6
+          "total": 7
         },
         "CW": {
           "missed": 0,
           "total": 0
         },
         "average": {
-          "value": 2.3333333333333335,
-          "attacks": 6
+          "value": 2.2857142857142856,
+          "attacks": 7
         },
         "raids": {
           "missed": 0,
@@ -49947,7 +50263,7 @@
       "army": {
         "weight": 3712,
         "with_potions": 4432,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:02",
         "color": "rgb(255,84,151)",
         "potion_color": "rgb(255,36,122)"
       },
@@ -49972,18 +50288,33 @@
           "success": 0
         },
         "CWL": {
-          "wars": 6,
-          "attended": 6,
+          "wars": 7,
+          "attended": 7,
           "missed": 0,
-          "attacks": 6,
-          "stars": 14,
-          "clan_stars": 14,
+          "attacks": 7,
+          "stars": 16,
+          "clan_stars": 16,
           "average": 2.3,
           "attendance_rate": 100,
-          "success": 6
+          "success": 7
         }
       },
       "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        },
         {
           "war_id": "c7917994bc58e15d",
           "kind": "CWL",
@@ -49991,8 +50322,8 @@
           "month": "2026-12",
           "date_label": "2026-12-10",
           "opponent": "PNF",
-          "state": "inWar",
-          "ended": false,
+          "state": "warEndedIncomplete",
+          "ended": true,
           "attacks": 1,
           "allowed": 1,
           "stars": 2,
@@ -50237,15 +50568,15 @@
       "removal": {
         "CWL": {
           "missed": 0,
-          "total": 6
+          "total": 7
         },
         "CW": {
           "missed": 0,
           "total": 0
         },
         "average": {
-          "value": 2.3333333333333335,
-          "attacks": 6
+          "value": 2.4285714285714284,
+          "attacks": 7
         },
         "raids": {
           "missed": 0,
@@ -50296,10 +50627,10 @@
         ]
       },
       "army": {
-        "weight": 3389,
+        "weight": 3399,
         "with_potions": 3786,
-        "updated": "2026-12-10 00:00",
-        "color": "rgb(255,105,164)",
+        "updated": "2026-12-10 16:02",
+        "color": "rgb(255,104,164)",
         "potion_color": "rgb(255,79,148)"
       },
       "role": "member",
@@ -50323,18 +50654,33 @@
           "success": 0
         },
         "CWL": {
-          "wars": 6,
-          "attended": 6,
+          "wars": 7,
+          "attended": 7,
           "missed": 0,
-          "attacks": 6,
-          "stars": 14,
-          "clan_stars": 14,
-          "average": 2.3,
+          "attacks": 7,
+          "stars": 17,
+          "clan_stars": 17,
+          "average": 2.4,
           "attendance_rate": 100,
-          "success": 5
+          "success": 6
         }
       },
       "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        },
         {
           "war_id": "c7917994bc58e15d",
           "kind": "CWL",
@@ -50342,8 +50688,8 @@
           "month": "2026-12",
           "date_label": "2026-12-10",
           "opponent": "PNF",
-          "state": "inWar",
-          "ended": false,
+          "state": "warEndedIncomplete",
+          "ended": true,
           "attacks": 1,
           "allowed": 1,
           "stars": 3,
@@ -50633,7 +50979,7 @@
       "army": {
         "weight": 3289,
         "with_potions": 3768,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:02",
         "color": "rgb(255,112,168)",
         "potion_color": "rgb(255,80,149)"
       },
@@ -50669,7 +51015,23 @@
           "success": 0
         }
       },
-      "wars": [],
+      "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        }
+      ],
       "development": [
         {
           "date": "2026-12-10",
@@ -50741,10 +51103,10 @@
         "history": []
       },
       "army": {
-        "weight": 3126,
+        "weight": 3128,
         "with_potions": 3860,
-        "updated": "2026-12-10 00:00",
-        "color": "rgb(255,122,175)",
+        "updated": "2026-12-10 16:02",
+        "color": "rgb(255,122,174)",
         "potion_color": "rgb(255,74,145)"
       },
       "role": "admin",
@@ -50779,7 +51141,23 @@
           "success": 0
         }
       },
-      "wars": [],
+      "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        }
+      ],
       "development": [
         {
           "date": "2026-12-10",
@@ -50853,7 +51231,7 @@
       "army": {
         "weight": 2314,
         "with_potions": 3340,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:02",
         "color": "rgb(255,176,207)",
         "potion_color": "rgb(255,108,166)"
       },
@@ -50961,10 +51339,10 @@
         "history": []
       },
       "army": {
-        "weight": 3727,
+        "weight": 3739,
         "with_potions": 3818,
-        "updated": "2026-12-10 00:00",
-        "color": "rgb(255,83,150)",
+        "updated": "2026-12-10 16:02",
+        "color": "rgb(255,82,150)",
         "potion_color": "rgb(255,76,147)"
       },
       "role": "admin",
@@ -50999,13 +51377,29 @@
           "success": 0
         }
       },
-      "wars": [],
+      "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        }
+      ],
       "development": [
         {
           "date": "2026-12-10",
           "town_hall": 13,
           "league": "Unranked",
-          "donated": 83,
+          "donated": 150,
           "received": 0
         },
         {
@@ -51070,20 +51464,14 @@
         "latest": null,
         "history": []
       },
-      "army": {
-        "weight": 2913,
-        "with_potions": 3704,
-        "updated": "2026-12-10 00:00",
-        "color": "rgb(255,137,183)",
-        "potion_color": "rgb(255,84,151)"
-      },
+      "army": null,
       "role": "admin",
       "slug": "cf53178269d36601",
       "name": "shokh_sss",
-      "active": true,
+      "active": false,
       "town_hall": 13,
-      "league": 0,
-      "days": 2,
+      "league": null,
+      "days": null,
       "first_seen": "2026-12-08",
       "stats": {
         "CW": {
@@ -51157,7 +51545,7 @@
           "total": 0
         },
         "donations": {
-          "changes": 1,
+          "changes": 2,
           "comparisons": 2,
           "known": false
         }
@@ -51183,7 +51571,7 @@
       "army": {
         "weight": 3731,
         "with_potions": 4030,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:02",
         "color": "rgb(255,82,150)",
         "potion_color": "rgb(255,62,138)"
       },
@@ -51219,13 +51607,29 @@
           "success": 0
         }
       },
-      "wars": [],
+      "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        }
+      ],
       "development": [
         {
           "date": "2026-12-10",
           "town_hall": 13,
           "league": "Unranked",
-          "donated": 48,
+          "donated": 113,
           "received": 0
         },
         {
@@ -51267,7 +51671,7 @@
           "total": 0
         },
         "donations": {
-          "changes": 0,
+          "changes": 1,
           "comparisons": 1,
           "known": false
         }
@@ -51291,10 +51695,10 @@
         "history": []
       },
       "army": {
-        "weight": 3695,
-        "with_potions": 5806,
-        "updated": "2026-12-10 00:00",
-        "color": "rgb(255,85,152)",
+        "weight": 3697,
+        "with_potions": 5808,
+        "updated": "2026-12-10 16:02",
+        "color": "rgb(255,85,151)",
         "potion_color": "rgb(205,21,152)"
       },
       "role": "admin",
@@ -51329,13 +51733,29 @@
           "success": 0
         }
       },
-      "wars": [],
+      "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        }
+      ],
       "development": [
         {
           "date": "2026-12-10",
           "town_hall": 16,
           "league": "Golem League 20",
-          "donated": 0,
+          "donated": 30,
           "received": 0
         },
         {
@@ -51396,7 +51816,7 @@
       "army": {
         "weight": 3183,
         "with_potions": 3886,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:02",
         "color": "rgb(255,119,172)",
         "potion_color": "rgb(255,72,144)"
       },
@@ -51499,7 +51919,7 @@
       "army": {
         "weight": 3174,
         "with_potions": 3916,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:02",
         "color": "rgb(255,119,173)",
         "potion_color": "rgb(255,70,143)"
       },
@@ -51535,7 +51955,23 @@
           "success": 0
         }
       },
-      "wars": [],
+      "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        }
+      ],
       "development": [
         {
           "date": "2026-12-10",
@@ -51602,7 +52038,7 @@
       "army": {
         "weight": 3853,
         "with_potions": 5161,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:02",
         "color": "rgb(255,74,145)",
         "potion_color": "rgb(230,26,136)"
       },
@@ -51703,11 +52139,11 @@
         "history": []
       },
       "army": {
-        "weight": 2465,
-        "with_potions": 3410,
-        "updated": "2026-12-10 00:00",
+        "weight": 2469,
+        "with_potions": 3414,
+        "updated": "2026-12-10 16:02",
         "color": "rgb(255,166,201)",
-        "potion_color": "rgb(255,104,163)"
+        "potion_color": "rgb(255,103,163)"
       },
       "role": "admin",
       "slug": "4250d1407c413770",
@@ -51741,7 +52177,23 @@
           "success": 0
         }
       },
-      "wars": [],
+      "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        }
+      ],
       "development": [
         {
           "date": "2026-12-10",
@@ -51808,7 +52260,7 @@
       "army": {
         "weight": 2486,
         "with_potions": 3512,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:02",
         "color": "rgb(255,165,200)",
         "potion_color": "rgb(255,97,159)"
       },
@@ -51844,7 +52296,23 @@
           "success": 0
         }
       },
-      "wars": [],
+      "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        }
+      ],
       "development": [
         {
           "date": "2026-12-10",
@@ -51892,9 +52360,14 @@
       },
       "games": {
         "current_season": "2026-11",
-        "current": null,
-        "total": null,
-        "seasons": []
+        "current": 0,
+        "total": 0,
+        "seasons": [
+          {
+            "season": "2026-11",
+            "points": 0
+          }
+        ]
       },
       "raids": {
         "total_loot": 0,
@@ -51904,9 +52377,9 @@
         "history": []
       },
       "army": {
-        "weight": 2765,
+        "weight": 2767,
         "with_potions": 3830,
-        "updated": "2026-12-10 00:00",
+        "updated": "2026-12-10 16:02",
         "color": "rgb(255,146,189)",
         "potion_color": "rgb(255,76,146)"
       },
@@ -51942,13 +52415,441 @@
           "success": 0
         }
       },
-      "wars": [],
+      "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        }
+      ],
       "development": [
         {
           "date": "2026-12-10",
           "town_hall": 13,
           "league": "Unranked",
           "donated": 8,
+          "received": 0
+        }
+      ]
+    },
+    {
+      "removal": {
+        "CWL": {
+          "missed": 0,
+          "total": 0
+        },
+        "CW": {
+          "missed": 0,
+          "total": 0
+        },
+        "average": {
+          "value": null,
+          "attacks": 0
+        },
+        "raids": {
+          "missed": 0,
+          "total": 0
+        },
+        "games": {
+          "missed": 0,
+          "total": 0
+        },
+        "donations": {
+          "changes": 0,
+          "comparisons": 0,
+          "known": false
+        }
+      },
+      "games": {
+        "current_season": "2026-11",
+        "current": null,
+        "total": null,
+        "seasons": []
+      },
+      "raids": {
+        "total_loot": 0,
+        "total_attacks": 0,
+        "count": 0,
+        "latest": null,
+        "history": []
+      },
+      "army": {
+        "weight": 3163,
+        "with_potions": 3686,
+        "updated": "2026-12-10 16:02",
+        "color": "rgb(255,120,173)",
+        "potion_color": "rgb(255,85,152)"
+      },
+      "role": "member",
+      "slug": "36765d5850649791",
+      "name": "ВОИН",
+      "active": true,
+      "town_hall": 13,
+      "league": 13,
+      "days": 0,
+      "first_seen": "2026-12-10",
+      "stats": {
+        "CW": {
+          "wars": 0,
+          "attended": 0,
+          "missed": 0,
+          "attacks": 0,
+          "stars": 0,
+          "clan_stars": 0,
+          "average": 0,
+          "attendance_rate": 0,
+          "success": 0
+        },
+        "CWL": {
+          "wars": 0,
+          "attended": 0,
+          "missed": 0,
+          "attacks": 0,
+          "stars": 0,
+          "clan_stars": 0,
+          "average": 0,
+          "attendance_rate": 0,
+          "success": 0
+        }
+      },
+      "wars": [],
+      "development": [
+        {
+          "date": "2026-12-10",
+          "town_hall": 13,
+          "league": "Valkyrie League 13",
+          "donated": 0,
+          "received": 0
+        }
+      ]
+    },
+    {
+      "removal": {
+        "CWL": {
+          "missed": 0,
+          "total": 0
+        },
+        "CW": {
+          "missed": 0,
+          "total": 0
+        },
+        "average": {
+          "value": null,
+          "attacks": 0
+        },
+        "raids": {
+          "missed": 0,
+          "total": 0
+        },
+        "games": {
+          "missed": 0,
+          "total": 0
+        },
+        "donations": {
+          "changes": 0,
+          "comparisons": 0,
+          "known": false
+        }
+      },
+      "games": {
+        "current_season": "2026-11",
+        "current": null,
+        "total": null,
+        "seasons": []
+      },
+      "raids": {
+        "total_loot": 0,
+        "total_attacks": 0,
+        "count": 0,
+        "latest": null,
+        "history": []
+      },
+      "army": {
+        "weight": 2779,
+        "with_potions": 3628,
+        "updated": "2026-12-10 16:02",
+        "color": "rgb(255,146,189)",
+        "potion_color": "rgb(255,89,154)"
+      },
+      "role": "member",
+      "slug": "dcb4d72eeb370115",
+      "name": "сосуза100руб",
+      "active": true,
+      "town_hall": 13,
+      "league": 11,
+      "days": 0,
+      "first_seen": "2026-12-10",
+      "stats": {
+        "CW": {
+          "wars": 0,
+          "attended": 0,
+          "missed": 0,
+          "attacks": 0,
+          "stars": 0,
+          "clan_stars": 0,
+          "average": 0,
+          "attendance_rate": 0,
+          "success": 0
+        },
+        "CWL": {
+          "wars": 0,
+          "attended": 0,
+          "missed": 0,
+          "attacks": 0,
+          "stars": 0,
+          "clan_stars": 0,
+          "average": 0,
+          "attendance_rate": 0,
+          "success": 0
+        }
+      },
+      "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        }
+      ],
+      "development": [
+        {
+          "date": "2026-12-10",
+          "town_hall": 13,
+          "league": "Wizard League 11",
+          "donated": 0,
+          "received": 0
+        }
+      ]
+    },
+    {
+      "removal": {
+        "CWL": {
+          "missed": 0,
+          "total": 0
+        },
+        "CW": {
+          "missed": 0,
+          "total": 0
+        },
+        "average": {
+          "value": null,
+          "attacks": 0
+        },
+        "raids": {
+          "missed": 0,
+          "total": 0
+        },
+        "games": {
+          "missed": 0,
+          "total": 0
+        },
+        "donations": {
+          "changes": 0,
+          "comparisons": 0,
+          "known": false
+        }
+      },
+      "games": {
+        "current_season": "2026-11",
+        "current": null,
+        "total": null,
+        "seasons": []
+      },
+      "raids": {
+        "total_loot": 0,
+        "total_attacks": 0,
+        "count": 0,
+        "latest": null,
+        "history": []
+      },
+      "army": {
+        "weight": 3769,
+        "with_potions": 3852,
+        "updated": "2026-12-10 16:02",
+        "color": "rgb(255,80,149)",
+        "potion_color": "rgb(255,74,145)"
+      },
+      "role": "member",
+      "slug": "ec1397d236ecb9ea",
+      "name": "Баглан",
+      "active": true,
+      "town_hall": 13,
+      "league": 11,
+      "days": 0,
+      "first_seen": "2026-12-10",
+      "stats": {
+        "CW": {
+          "wars": 0,
+          "attended": 0,
+          "missed": 0,
+          "attacks": 0,
+          "stars": 0,
+          "clan_stars": 0,
+          "average": 0,
+          "attendance_rate": 0,
+          "success": 0
+        },
+        "CWL": {
+          "wars": 0,
+          "attended": 0,
+          "missed": 0,
+          "attacks": 0,
+          "stars": 0,
+          "clan_stars": 0,
+          "average": 0,
+          "attendance_rate": 0,
+          "success": 0
+        }
+      },
+      "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        }
+      ],
+      "development": [
+        {
+          "date": "2026-12-10",
+          "town_hall": 13,
+          "league": "Wizard League 11",
+          "donated": 0,
+          "received": 0
+        }
+      ]
+    },
+    {
+      "removal": {
+        "CWL": {
+          "missed": 0,
+          "total": 0
+        },
+        "CW": {
+          "missed": 0,
+          "total": 0
+        },
+        "average": {
+          "value": null,
+          "attacks": 0
+        },
+        "raids": {
+          "missed": 0,
+          "total": 0
+        },
+        "games": {
+          "missed": 0,
+          "total": 0
+        },
+        "donations": {
+          "changes": 0,
+          "comparisons": 0,
+          "known": false
+        }
+      },
+      "games": {
+        "current_season": "2026-11",
+        "current": null,
+        "total": null,
+        "seasons": []
+      },
+      "raids": {
+        "total_loot": 0,
+        "total_attacks": 0,
+        "count": 0,
+        "latest": null,
+        "history": []
+      },
+      "army": {
+        "weight": 2958,
+        "with_potions": 3538,
+        "updated": "2026-12-10 16:02",
+        "color": "rgb(255,134,181)",
+        "potion_color": "rgb(255,95,158)"
+      },
+      "role": "member",
+      "slug": "da75d89b42773c96",
+      "name": "[King]Demon]",
+      "active": true,
+      "town_hall": 13,
+      "league": 0,
+      "days": 0,
+      "first_seen": "2026-12-10",
+      "stats": {
+        "CW": {
+          "wars": 0,
+          "attended": 0,
+          "missed": 0,
+          "attacks": 0,
+          "stars": 0,
+          "clan_stars": 0,
+          "average": 0,
+          "attendance_rate": 0,
+          "success": 0
+        },
+        "CWL": {
+          "wars": 0,
+          "attended": 0,
+          "missed": 0,
+          "attacks": 0,
+          "stars": 0,
+          "clan_stars": 0,
+          "average": 0,
+          "attendance_rate": 0,
+          "success": 0
+        }
+      },
+      "wars": [
+        {
+          "war_id": "ee386108247d121e",
+          "kind": "CW",
+          "end": "2026-12-12T14:31:29+03:00",
+          "month": "2026-12",
+          "date_label": "2026-12-12",
+          "opponent": "Northeast Gen Z",
+          "state": "preparation",
+          "ended": false,
+          "attacks": 0,
+          "allowed": 2,
+          "stars": 0,
+          "clan_stars": 0,
+          "attack_rows": []
+        }
+      ],
+      "development": [
+        {
+          "date": "2026-12-10",
+          "town_hall": 13,
+          "league": "Unranked",
+          "donated": 0,
           "received": 0
         }
       ]
