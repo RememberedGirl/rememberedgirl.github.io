@@ -1,7 +1,7 @@
 {
   "version": 1,
   "clan_name": "Blushing snow",
-  "generated": "10.12.2026, 16:05 МСК",
+  "generated": "11.12.2026, 00:02 МСК",
   "season": "2026-12",
   "players": [
     {
@@ -3769,9 +3769,9 @@
         "history": []
       },
       "army": {
-        "weight": 1200,
+        "weight": 1202,
         "with_potions": 2628,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,250,252)",
         "potion_color": "rgb(255,156,195)"
       },
@@ -4593,6 +4593,13 @@
       ],
       "development": [
         {
+          "date": "2026-12-11",
+          "town_hall": 13,
+          "league": "Wizard League 11",
+          "donated": 125,
+          "received": 0
+        },
+        {
           "date": "2026-12-10",
           "town_hall": 13,
           "league": "Wizard League 11",
@@ -5039,7 +5046,7 @@
       "army": {
         "weight": 1030,
         "with_potions": 1836,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,208,227)"
       },
@@ -5378,6 +5385,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 11,
+          "league": "Barbarian League 6",
+          "donated": 0,
+          "received": 432
+        },
         {
           "date": "2026-12-10",
           "town_hall": 11,
@@ -6441,7 +6455,7 @@
       "army": {
         "weight": 1086,
         "with_potions": 1822,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,209,227)"
       },
@@ -7139,6 +7153,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 11,
+          "league": "Barbarian League 6",
+          "donated": 193,
+          "received": 73
+        },
         {
           "date": "2026-12-10",
           "town_hall": 11,
@@ -11009,7 +11030,7 @@
       "army": {
         "weight": 1134,
         "with_potions": 1564,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,226,238)"
       },
@@ -11471,6 +11492,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 10,
+          "league": "Barbarian League 6",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-10",
           "town_hall": 10,
@@ -13816,11 +13844,11 @@
         ]
       },
       "army": {
-        "weight": 1925,
-        "with_potions": 3912,
-        "updated": "2026-12-10 16:02",
-        "color": "rgb(255,202,223)",
-        "potion_color": "rgb(255,70,143)"
+        "weight": 1968,
+        "with_potions": 4000,
+        "updated": "2026-12-11 00:00",
+        "color": "rgb(255,199,221)",
+        "potion_color": "rgb(255,64,139)"
       },
       "role": "member",
       "slug": "c156c13de2b04a12",
@@ -14767,6 +14795,13 @@
       ],
       "development": [
         {
+          "date": "2026-12-11",
+          "town_hall": 14,
+          "league": "Valkyrie League 15",
+          "donated": 429,
+          "received": 833
+        },
+        {
           "date": "2026-12-10",
           "town_hall": 14,
           "league": "Valkyrie League 15",
@@ -15548,7 +15583,7 @@
       "army": {
         "weight": 949,
         "with_potions": 2217,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,255,255)",
         "potion_color": "rgb(255,183,211)"
       },
@@ -15916,6 +15951,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 12,
+          "league": "Archer League 8",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-10",
           "town_hall": 12,
@@ -19034,7 +19076,7 @@
       "army": {
         "weight": 2161,
         "with_potions": 2857,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,187,213)",
         "potion_color": "rgb(255,140,185)"
       },
@@ -19326,6 +19368,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 12,
+          "league": "Archer League 8",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-10",
           "town_hall": 12,
@@ -21301,7 +21350,7 @@
       "army": {
         "weight": 1554,
         "with_potions": 1824,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,227,238)",
         "potion_color": "rgb(255,209,227)"
       },
@@ -21674,6 +21723,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 10,
+          "league": "Archer League 8",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-10",
           "town_hall": 10,
@@ -23615,7 +23671,7 @@
       "army": {
         "weight": 2305,
         "with_potions": 5725,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,177,208)",
         "potion_color": "rgb(208,22,150)"
       },
@@ -23625,7 +23681,7 @@
       "active": true,
       "town_hall": 16,
       "league": 21,
-      "days": 45,
+      "days": 46,
       "first_seen": "2026-10-25",
       "stats": {
         "CW": {
@@ -24014,6 +24070,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 16,
+          "league": "Golem League 21",
+          "donated": 660,
+          "received": 360
+        },
         {
           "date": "2026-12-10",
           "town_hall": 16,
@@ -24599,9 +24662,9 @@
         ]
       },
       "army": {
-        "weight": 3195,
+        "weight": 3200,
         "with_potions": 4542,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,118,172)",
         "potion_color": "rgb(253,31,120)"
       },
@@ -24611,7 +24674,7 @@
       "active": true,
       "town_hall": 14,
       "league": 14,
-      "days": 45,
+      "days": 46,
       "first_seen": "2026-10-25",
       "stats": {
         "CW": {
@@ -25039,6 +25102,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 14,
+          "league": "Valkyrie League 14",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-10",
           "town_hall": 14,
@@ -26467,7 +26537,7 @@
       "army": {
         "weight": 3345,
         "with_potions": 3796,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,108,166)",
         "potion_color": "rgb(255,78,147)"
       },
@@ -26477,7 +26547,7 @@
       "active": true,
       "town_hall": 13,
       "league": 12,
-      "days": 44,
+      "days": 45,
       "first_seen": "2026-10-27",
       "stats": {
         "CW": {
@@ -26570,6 +26640,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 13,
+          "league": "Wizard League 12",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-10",
           "town_hall": 13,
@@ -28252,7 +28329,7 @@
       "army": {
         "weight": 1862,
         "with_potions": 3917,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,206,226)",
         "potion_color": "rgb(255,70,143)"
       },
@@ -28691,6 +28768,13 @@
       ],
       "development": [
         {
+          "date": "2026-12-11",
+          "town_hall": 15,
+          "league": "Witch League 18",
+          "donated": 55,
+          "received": 509
+        },
+        {
           "date": "2026-12-10",
           "town_hall": 15,
           "league": "Witch League 18",
@@ -28976,7 +29060,7 @@
       "army": {
         "weight": 1752,
         "with_potions": 4605,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,214,230)",
         "potion_color": "rgb(251,30,122)"
       },
@@ -29696,6 +29780,13 @@
       ],
       "development": [
         {
+          "date": "2026-12-11",
+          "town_hall": 15,
+          "league": "Witch League 17",
+          "donated": 253,
+          "received": 312
+        },
+        {
           "date": "2026-12-10",
           "town_hall": 15,
           "league": "Witch League 17",
@@ -30063,7 +30154,7 @@
       "army": {
         "weight": 1762,
         "with_potions": 2430,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,213,230)",
         "potion_color": "rgb(255,169,203)"
       },
@@ -30546,6 +30637,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 11,
+          "league": "Archer League 9",
+          "donated": 92,
+          "received": 199
+        },
         {
           "date": "2026-12-10",
           "town_hall": 11,
@@ -31849,7 +31947,7 @@
       "army": {
         "weight": 3204,
         "with_potions": 4268,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,117,171)",
         "potion_color": "rgb(255,47,128)"
       },
@@ -31859,7 +31957,7 @@
       "active": true,
       "town_hall": 14,
       "league": 15,
-      "days": 42,
+      "days": 43,
       "first_seen": "2026-10-28",
       "stats": {
         "CW": {
@@ -32133,6 +32231,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 14,
+          "league": "Valkyrie League 15",
+          "donated": 64,
+          "received": 0
+        },
         {
           "date": "2026-12-10",
           "town_hall": 14,
@@ -32468,7 +32573,7 @@
       "army": {
         "weight": 1686,
         "with_potions": 4469,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,218,233)",
         "potion_color": "rgb(255,33,120)"
       },
@@ -32478,7 +32583,7 @@
       "active": true,
       "town_hall": 15,
       "league": 17,
-      "days": 42,
+      "days": 43,
       "first_seen": "2026-10-28",
       "stats": {
         "CW": {
@@ -32874,6 +32979,13 @@
       ],
       "development": [
         {
+          "date": "2026-12-11",
+          "town_hall": 15,
+          "league": "Witch League 17",
+          "donated": 69,
+          "received": 0
+        },
+        {
           "date": "2026-12-10",
           "town_hall": 15,
           "league": "Witch League 17",
@@ -33217,7 +33329,7 @@
       "army": {
         "weight": 3422,
         "with_potions": 3712,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,103,163)",
         "potion_color": "rgb(255,84,151)"
       },
@@ -33227,7 +33339,7 @@
       "active": true,
       "town_hall": 13,
       "league": 0,
-      "days": 42,
+      "days": 43,
       "first_seen": "2026-10-28",
       "stats": {
         "CW": {
@@ -33655,6 +33767,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 13,
+          "league": "Unranked",
+          "donated": 69,
+          "received": 0
+        },
         {
           "date": "2026-12-10",
           "town_hall": 13,
@@ -34389,7 +34508,7 @@
       "army": {
         "weight": 2849,
         "with_potions": 3342,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,141,186)",
         "potion_color": "rgb(255,108,166)"
       },
@@ -34399,7 +34518,7 @@
       "active": true,
       "town_hall": 13,
       "league": 0,
-      "days": 42,
+      "days": 43,
       "first_seen": "2026-10-28",
       "stats": {
         "CW": {
@@ -34578,6 +34697,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 13,
+          "league": "Unranked",
+          "donated": 6,
+          "received": 293
+        },
         {
           "date": "2026-12-10",
           "town_hall": 13,
@@ -36215,7 +36341,7 @@
       "army": {
         "weight": 1596,
         "with_potions": 2234,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,224,236)",
         "potion_color": "rgb(255,182,211)"
       },
@@ -36503,6 +36629,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 11,
+          "league": "Barbarian League 6",
+          "donated": 35,
+          "received": 0
+        },
         {
           "date": "2026-12-10",
           "town_hall": 11,
@@ -37420,7 +37553,7 @@
       "army": {
         "weight": 2422,
         "with_potions": 2422,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,169,203)",
         "potion_color": "rgb(255,169,203)"
       },
@@ -37925,6 +38058,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 11,
+          "league": "Archer League 9",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-10",
           "town_hall": 11,
@@ -43338,7 +43478,7 @@
       "army": {
         "weight": 4703,
         "with_potions": 5291,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(247,30,124)",
         "potion_color": "rgb(225,25,139)"
       },
@@ -43417,6 +43557,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 15,
+          "league": "Unranked",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-10",
           "town_hall": 15,
@@ -43963,7 +44110,7 @@
       "army": {
         "weight": 2530,
         "with_potions": 5441,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,162,199)",
         "potion_color": "rgb(219,24,143)"
       },
@@ -44130,6 +44277,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 16,
+          "league": "Golem League 20",
+          "donated": 0,
+          "received": 7
+        },
         {
           "date": "2026-12-10",
           "town_hall": 16,
@@ -44360,11 +44514,11 @@
         ]
       },
       "army": {
-        "weight": 3940,
-        "with_potions": 4486,
-        "updated": "2026-12-10 16:02",
-        "color": "rgb(255,68,142)",
-        "potion_color": "rgb(255,32,120)"
+        "weight": 3948,
+        "with_potions": 4494,
+        "updated": "2026-12-11 00:00",
+        "color": "rgb(255,68,141)",
+        "potion_color": "rgb(255,32,119)"
       },
       "role": "coLeader",
       "slug": "420849edbe90d96a",
@@ -44854,6 +45008,13 @@
       ],
       "development": [
         {
+          "date": "2026-12-11",
+          "town_hall": 14,
+          "league": "Witch League 18",
+          "donated": 195,
+          "received": 48
+        },
+        {
           "date": "2026-12-10",
           "town_hall": 14,
           "league": "Witch League 18",
@@ -45085,7 +45246,7 @@
       "army": {
         "weight": 2418,
         "with_potions": 3916,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,170,203)",
         "potion_color": "rgb(255,70,143)"
       },
@@ -45188,6 +45349,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 14,
+          "league": "Valkyrie League 14",
+          "donated": 9,
+          "received": 0
+        },
         {
           "date": "2026-12-10",
           "town_hall": 14,
@@ -45825,7 +45993,7 @@
       "army": {
         "weight": 1652,
         "with_potions": 1826,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,220,234)",
         "potion_color": "rgb(255,209,227)"
       },
@@ -46102,6 +46270,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 10,
+          "league": "Archer League 8",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-10",
           "town_hall": 10,
@@ -47766,14 +47941,20 @@
           }
         ]
       },
-      "army": null,
-      "role": "admin",
+      "army": {
+        "weight": 3156,
+        "with_potions": 4206,
+        "updated": "2026-12-11 00:00",
+        "color": "rgb(255,120,173)",
+        "potion_color": "rgb(255,51,131)"
+      },
+      "role": "member",
       "slug": "a7a25aaf4035b1c7",
       "name": "ruslan",
-      "active": false,
+      "active": true,
       "town_hall": 14,
-      "league": null,
-      "days": null,
+      "league": 14,
+      "days": 17,
       "first_seen": "2026-11-23",
       "stats": {
         "CW": {
@@ -48020,6 +48201,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 14,
+          "league": "Valkyrie League 14",
+          "donated": 47,
+          "received": 0
+        },
         {
           "date": "2026-12-09",
           "town_hall": 14,
@@ -48811,10 +48999,10 @@
         ]
       },
       "army": {
-        "weight": 2665,
+        "weight": 2675,
         "with_potions": 3588,
-        "updated": "2026-12-10 16:02",
-        "color": "rgb(255,153,193)",
+        "updated": "2026-12-11 00:00",
+        "color": "rgb(255,152,193)",
         "potion_color": "rgb(255,92,156)"
       },
       "role": "admin",
@@ -48867,6 +49055,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 13,
+          "league": "Wizard League 12",
+          "donated": 78,
+          "received": 2
+        },
         {
           "date": "2026-12-10",
           "town_hall": 13,
@@ -49203,7 +49398,7 @@
       "army": {
         "weight": 3083,
         "with_potions": 3546,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,125,176)",
         "potion_color": "rgb(255,95,158)"
       },
@@ -49213,7 +49408,7 @@
       "active": true,
       "town_hall": 13,
       "league": 0,
-      "days": 11,
+      "days": 12,
       "first_seen": "2026-11-28",
       "stats": {
         "CW": {
@@ -49241,6 +49436,13 @@
       },
       "wars": [],
       "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 13,
+          "league": "Unranked",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-10",
           "town_hall": 13,
@@ -49531,7 +49733,7 @@
       "army": {
         "weight": 3479,
         "with_potions": 3798,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,99,160)",
         "potion_color": "rgb(255,78,147)"
       },
@@ -49541,7 +49743,7 @@
       "active": true,
       "town_hall": 13,
       "league": 0,
-      "days": 8,
+      "days": 9,
       "first_seen": "2026-12-01",
       "stats": {
         "CW": {
@@ -49761,6 +49963,13 @@
       ],
       "development": [
         {
+          "date": "2026-12-11",
+          "town_hall": 13,
+          "league": "Unranked",
+          "donated": 0,
+          "received": 0
+        },
+        {
           "date": "2026-12-10",
           "town_hall": 13,
           "league": "Unranked",
@@ -49897,7 +50106,7 @@
       "army": {
         "weight": 4564,
         "with_potions": 5303,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(253,31,121)",
         "potion_color": "rgb(224,25,139)"
       },
@@ -49907,7 +50116,7 @@
       "active": true,
       "town_hall": 15,
       "league": 0,
-      "days": 8,
+      "days": 9,
       "first_seen": "2026-12-01",
       "stats": {
         "CW": {
@@ -50127,6 +50336,13 @@
       ],
       "development": [
         {
+          "date": "2026-12-11",
+          "town_hall": 15,
+          "league": "Unranked",
+          "donated": 411,
+          "received": 0
+        },
+        {
           "date": "2026-12-10",
           "town_hall": 15,
           "league": "Unranked",
@@ -50263,7 +50479,7 @@
       "army": {
         "weight": 3712,
         "with_potions": 4432,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,84,151)",
         "potion_color": "rgb(255,36,122)"
       },
@@ -50273,7 +50489,7 @@
       "active": true,
       "town_hall": 14,
       "league": 0,
-      "days": 8,
+      "days": 9,
       "first_seen": "2026-12-01",
       "stats": {
         "CW": {
@@ -50493,6 +50709,13 @@
       ],
       "development": [
         {
+          "date": "2026-12-11",
+          "town_hall": 14,
+          "league": "Unranked",
+          "donated": 0,
+          "received": 0
+        },
+        {
           "date": "2026-12-10",
           "town_hall": 14,
           "league": "Unranked",
@@ -50629,7 +50852,7 @@
       "army": {
         "weight": 3399,
         "with_potions": 3786,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,104,164)",
         "potion_color": "rgb(255,79,148)"
       },
@@ -50639,7 +50862,7 @@
       "active": true,
       "town_hall": 13,
       "league": 0,
-      "days": 8,
+      "days": 9,
       "first_seen": "2026-12-01",
       "stats": {
         "CW": {
@@ -50859,6 +51082,13 @@
       ],
       "development": [
         {
+          "date": "2026-12-11",
+          "town_hall": 13,
+          "league": "Unranked",
+          "donated": 0,
+          "received": 0
+        },
+        {
           "date": "2026-12-10",
           "town_hall": 13,
           "league": "Unranked",
@@ -50979,7 +51209,7 @@
       "army": {
         "weight": 3289,
         "with_potions": 3768,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,112,168)",
         "potion_color": "rgb(255,80,149)"
       },
@@ -50989,7 +51219,7 @@
       "active": true,
       "town_hall": 13,
       "league": 13,
-      "days": 2,
+      "days": 3,
       "first_seen": "2026-12-08",
       "stats": {
         "CW": {
@@ -51033,6 +51263,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 13,
+          "league": "Valkyrie League 13",
+          "donated": 95,
+          "received": 0
+        },
         {
           "date": "2026-12-10",
           "town_hall": 13,
@@ -51105,7 +51342,7 @@
       "army": {
         "weight": 3128,
         "with_potions": 3860,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,122,174)",
         "potion_color": "rgb(255,74,145)"
       },
@@ -51115,7 +51352,7 @@
       "active": true,
       "town_hall": 13,
       "league": 12,
-      "days": 2,
+      "days": 3,
       "first_seen": "2026-12-08",
       "stats": {
         "CW": {
@@ -51159,6 +51396,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 13,
+          "league": "Wizard League 12",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-10",
           "town_hall": 13,
@@ -51231,7 +51475,7 @@
       "army": {
         "weight": 2314,
         "with_potions": 3340,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,176,207)",
         "potion_color": "rgb(255,108,166)"
       },
@@ -51241,7 +51485,7 @@
       "active": true,
       "town_hall": 13,
       "league": 11,
-      "days": 2,
+      "days": 3,
       "first_seen": "2026-12-08",
       "stats": {
         "CW": {
@@ -51269,6 +51513,13 @@
       },
       "wars": [],
       "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 13,
+          "league": "Wizard League 11",
+          "donated": 47,
+          "received": 0
+        },
         {
           "date": "2026-12-10",
           "town_hall": 13,
@@ -51341,7 +51592,7 @@
       "army": {
         "weight": 3739,
         "with_potions": 3818,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,82,150)",
         "potion_color": "rgb(255,76,147)"
       },
@@ -51351,7 +51602,7 @@
       "active": true,
       "town_hall": 13,
       "league": 0,
-      "days": 2,
+      "days": 3,
       "first_seen": "2026-12-08",
       "stats": {
         "CW": {
@@ -51395,6 +51646,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 13,
+          "league": "Unranked",
+          "donated": 150,
+          "received": 0
+        },
         {
           "date": "2026-12-10",
           "town_hall": 13,
@@ -51571,7 +51829,7 @@
       "army": {
         "weight": 3731,
         "with_potions": 4030,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,82,150)",
         "potion_color": "rgb(255,62,138)"
       },
@@ -51581,7 +51839,7 @@
       "active": true,
       "town_hall": 13,
       "league": 0,
-      "days": 2,
+      "days": 3,
       "first_seen": "2026-12-08",
       "stats": {
         "CW": {
@@ -51625,6 +51883,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 13,
+          "league": "Unranked",
+          "donated": 113,
+          "received": 0
+        },
         {
           "date": "2026-12-10",
           "town_hall": 13,
@@ -51697,7 +51962,7 @@
       "army": {
         "weight": 3697,
         "with_potions": 5808,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,85,151)",
         "potion_color": "rgb(205,21,152)"
       },
@@ -51751,6 +52016,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 16,
+          "league": "Golem League 20",
+          "donated": 30,
+          "received": 0
+        },
         {
           "date": "2026-12-10",
           "town_hall": 16,
@@ -51816,7 +52088,7 @@
       "army": {
         "weight": 3183,
         "with_potions": 3886,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,119,172)",
         "potion_color": "rgb(255,72,144)"
       },
@@ -51854,6 +52126,13 @@
       },
       "wars": [],
       "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 13,
+          "league": "Unranked",
+          "donated": 3,
+          "received": 0
+        },
         {
           "date": "2026-12-10",
           "town_hall": 13,
@@ -51917,10 +52196,10 @@
         "history": []
       },
       "army": {
-        "weight": 3174,
+        "weight": 3184,
         "with_potions": 3916,
-        "updated": "2026-12-10 16:02",
-        "color": "rgb(255,119,173)",
+        "updated": "2026-12-11 00:00",
+        "color": "rgb(255,119,172)",
         "potion_color": "rgb(255,70,143)"
       },
       "role": "admin",
@@ -51973,6 +52252,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 13,
+          "league": "Unranked",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-10",
           "town_hall": 13,
@@ -52038,7 +52324,7 @@
       "army": {
         "weight": 3853,
         "with_potions": 5161,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,74,145)",
         "potion_color": "rgb(230,26,136)"
       },
@@ -52076,6 +52362,13 @@
       },
       "wars": [],
       "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 15,
+          "league": "Unranked",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-10",
           "town_hall": 15,
@@ -52139,9 +52432,9 @@
         "history": []
       },
       "army": {
-        "weight": 2469,
+        "weight": 2471,
         "with_potions": 3414,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,166,201)",
         "potion_color": "rgb(255,103,163)"
       },
@@ -52151,7 +52444,7 @@
       "active": true,
       "town_hall": 13,
       "league": 12,
-      "days": 0,
+      "days": 1,
       "first_seen": "2026-12-09",
       "stats": {
         "CW": {
@@ -52195,6 +52488,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 13,
+          "league": "Wizard League 12",
+          "donated": 95,
+          "received": 0
+        },
         {
           "date": "2026-12-10",
           "town_hall": 13,
@@ -52260,7 +52560,7 @@
       "army": {
         "weight": 2486,
         "with_potions": 3512,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,165,200)",
         "potion_color": "rgb(255,97,159)"
       },
@@ -52270,7 +52570,7 @@
       "active": true,
       "town_hall": 13,
       "league": 0,
-      "days": 0,
+      "days": 1,
       "first_seen": "2026-12-09",
       "stats": {
         "CW": {
@@ -52314,6 +52614,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 13,
+          "league": "Unranked",
+          "donated": 0,
+          "received": 0
+        },
         {
           "date": "2026-12-10",
           "town_hall": 13,
@@ -52379,7 +52686,7 @@
       "army": {
         "weight": 2767,
         "with_potions": 3830,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,146,189)",
         "potion_color": "rgb(255,76,146)"
       },
@@ -52389,7 +52696,7 @@
       "active": true,
       "town_hall": 13,
       "league": 0,
-      "days": 0,
+      "days": 1,
       "first_seen": "2026-12-10",
       "stats": {
         "CW": {
@@ -52433,6 +52740,13 @@
         }
       ],
       "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 13,
+          "league": "Unranked",
+          "donated": 8,
+          "received": 0
+        },
         {
           "date": "2026-12-10",
           "town_hall": 13,
@@ -52483,20 +52797,14 @@
         "latest": null,
         "history": []
       },
-      "army": {
-        "weight": 3163,
-        "with_potions": 3686,
-        "updated": "2026-12-10 16:02",
-        "color": "rgb(255,120,173)",
-        "potion_color": "rgb(255,85,152)"
-      },
+      "army": null,
       "role": "member",
       "slug": "36765d5850649791",
       "name": "ВОИН",
-      "active": true,
+      "active": false,
       "town_hall": 13,
-      "league": 13,
-      "days": 0,
+      "league": null,
+      "days": null,
       "first_seen": "2026-12-10",
       "stats": {
         "CW": {
@@ -52563,9 +52871,14 @@
       },
       "games": {
         "current_season": "2026-11",
-        "current": null,
-        "total": null,
-        "seasons": []
+        "current": 0,
+        "total": 0,
+        "seasons": [
+          {
+            "season": "2026-11",
+            "points": 0
+          }
+        ]
       },
       "raids": {
         "total_loot": 0,
@@ -52577,7 +52890,7 @@
       "army": {
         "weight": 2779,
         "with_potions": 3628,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,146,189)",
         "potion_color": "rgb(255,89,154)"
       },
@@ -52632,6 +52945,13 @@
       ],
       "development": [
         {
+          "date": "2026-12-11",
+          "town_hall": 13,
+          "league": "Wizard League 11",
+          "donated": 0,
+          "received": 0
+        },
+        {
           "date": "2026-12-10",
           "town_hall": 13,
           "league": "Wizard League 11",
@@ -52670,9 +52990,14 @@
       },
       "games": {
         "current_season": "2026-11",
-        "current": null,
-        "total": null,
-        "seasons": []
+        "current": 0,
+        "total": 0,
+        "seasons": [
+          {
+            "season": "2026-11",
+            "points": 0
+          }
+        ]
       },
       "raids": {
         "total_loot": 0,
@@ -52684,7 +53009,7 @@
       "army": {
         "weight": 3769,
         "with_potions": 3852,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,80,149)",
         "potion_color": "rgb(255,74,145)"
       },
@@ -52739,6 +53064,13 @@
       ],
       "development": [
         {
+          "date": "2026-12-11",
+          "town_hall": 13,
+          "league": "Wizard League 11",
+          "donated": 0,
+          "received": 0
+        },
+        {
           "date": "2026-12-10",
           "town_hall": 13,
           "league": "Wizard League 11",
@@ -52777,9 +53109,14 @@
       },
       "games": {
         "current_season": "2026-11",
-        "current": null,
-        "total": null,
-        "seasons": []
+        "current": 0,
+        "total": 0,
+        "seasons": [
+          {
+            "season": "2026-11",
+            "points": 0
+          }
+        ]
       },
       "raids": {
         "total_loot": 0,
@@ -52791,7 +53128,7 @@
       "army": {
         "weight": 2958,
         "with_potions": 3538,
-        "updated": "2026-12-10 16:02",
+        "updated": "2026-12-11 00:00",
         "color": "rgb(255,134,181)",
         "potion_color": "rgb(255,95,158)"
       },
@@ -52846,9 +53183,198 @@
       ],
       "development": [
         {
+          "date": "2026-12-11",
+          "town_hall": 13,
+          "league": "Unranked",
+          "donated": 0,
+          "received": 0
+        },
+        {
           "date": "2026-12-10",
           "town_hall": 13,
           "league": "Unranked",
+          "donated": 0,
+          "received": 0
+        }
+      ]
+    },
+    {
+      "removal": {
+        "CWL": {
+          "missed": 0,
+          "total": 0
+        },
+        "CW": {
+          "missed": 0,
+          "total": 0
+        },
+        "average": {
+          "value": null,
+          "attacks": 0
+        },
+        "raids": {
+          "missed": 0,
+          "total": 0
+        },
+        "games": {
+          "missed": 0,
+          "total": 0
+        },
+        "donations": {
+          "changes": 0,
+          "comparisons": 0,
+          "known": false
+        }
+      },
+      "games": {
+        "current_season": "2026-11",
+        "current": null,
+        "total": null,
+        "seasons": []
+      },
+      "raids": {
+        "total_loot": 0,
+        "total_attacks": 0,
+        "count": 0,
+        "latest": null,
+        "history": []
+      },
+      "army": {
+        "weight": 4154,
+        "with_potions": 4536,
+        "updated": "2026-12-11 00:00",
+        "color": "rgb(255,54,133)",
+        "potion_color": "rgb(254,31,120)"
+      },
+      "role": "member",
+      "slug": "fe184d66d20fbda2",
+      "name": "volgistr",
+      "active": true,
+      "town_hall": 14,
+      "league": 18,
+      "days": 0,
+      "first_seen": "2026-12-11",
+      "stats": {
+        "CW": {
+          "wars": 0,
+          "attended": 0,
+          "missed": 0,
+          "attacks": 0,
+          "stars": 0,
+          "clan_stars": 0,
+          "average": 0,
+          "attendance_rate": 0,
+          "success": 0
+        },
+        "CWL": {
+          "wars": 0,
+          "attended": 0,
+          "missed": 0,
+          "attacks": 0,
+          "stars": 0,
+          "clan_stars": 0,
+          "average": 0,
+          "attendance_rate": 0,
+          "success": 0
+        }
+      },
+      "wars": [],
+      "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 14,
+          "league": "Witch League 18",
+          "donated": 48,
+          "received": 0
+        }
+      ]
+    },
+    {
+      "removal": {
+        "CWL": {
+          "missed": 0,
+          "total": 0
+        },
+        "CW": {
+          "missed": 0,
+          "total": 0
+        },
+        "average": {
+          "value": null,
+          "attacks": 0
+        },
+        "raids": {
+          "missed": 0,
+          "total": 0
+        },
+        "games": {
+          "missed": 0,
+          "total": 0
+        },
+        "donations": {
+          "changes": 0,
+          "comparisons": 0,
+          "known": false
+        }
+      },
+      "games": {
+        "current_season": "2026-11",
+        "current": null,
+        "total": null,
+        "seasons": []
+      },
+      "raids": {
+        "total_loot": 0,
+        "total_attacks": 0,
+        "count": 0,
+        "latest": null,
+        "history": []
+      },
+      "army": {
+        "weight": 2337,
+        "with_potions": 3698,
+        "updated": "2026-12-11 00:00",
+        "color": "rgb(255,175,206)",
+        "potion_color": "rgb(255,84,151)"
+      },
+      "role": "member",
+      "slug": "3815553d8ff1fa33",
+      "name": "Ліля",
+      "active": true,
+      "town_hall": 13,
+      "league": 16,
+      "days": 0,
+      "first_seen": "2026-12-11",
+      "stats": {
+        "CW": {
+          "wars": 0,
+          "attended": 0,
+          "missed": 0,
+          "attacks": 0,
+          "stars": 0,
+          "clan_stars": 0,
+          "average": 0,
+          "attendance_rate": 0,
+          "success": 0
+        },
+        "CWL": {
+          "wars": 0,
+          "attended": 0,
+          "missed": 0,
+          "attacks": 0,
+          "stars": 0,
+          "clan_stars": 0,
+          "average": 0,
+          "attendance_rate": 0,
+          "success": 0
+        }
+      },
+      "wars": [],
+      "development": [
+        {
+          "date": "2026-12-11",
+          "town_hall": 13,
+          "league": "Witch League 16",
           "donated": 0,
           "received": 0
         }
